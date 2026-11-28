@@ -233555,8 +233555,8 @@
     "text": "",
     "createdAt": "2026-11-28T07:11:48.275Z",
     "replyCount": 0,
-    "repostCount": 142,
-    "likeCount": 570,
+    "repostCount": 144,
+    "likeCount": 577,
     "indexedAt": "2026-11-28T07:11:55.954Z",
     "embed": {
       "images": [
@@ -233615,6 +233615,36 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-11-28T11:53:08.654Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3fnjkl4nb2i": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3fnjkl4nb2i",
+    "cid": "bafyreieypmfoqq5tztrzkjixv4r2qapi47xtguvrmndrho4ivqvi6acmge",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "田村ゆかりの乙女心♡症候群 第489回聴取終了。",
+    "createdAt": "2026-11-28T21:29:26.534168Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-11-28T21:29:27.256Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3flwkwifc2g": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3flwkwifc2g",
+    "cid": "bafyreib47r4he2ane3ulnrh5v3qb2egjdmvtemztwmgeo4q45lntxqqxsi",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "おはよ",
+    "createdAt": "2026-11-28T21:00:55.668734Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 2,
+    "indexedAt": "2026-11-28T21:00:56.254Z",
     "embed": null,
     "isRepost": false
   }
