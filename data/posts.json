@@ -233554,9 +233554,9 @@
     "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
     "text": "",
     "createdAt": "2026-11-28T07:11:48.275Z",
-    "replyCount": 0,
-    "repostCount": 144,
-    "likeCount": 577,
+    "replyCount": 1,
+    "repostCount": 147,
+    "likeCount": 587,
     "indexedAt": "2026-11-28T07:11:55.954Z",
     "embed": {
       "images": [
@@ -233645,6 +233645,21 @@
     "repostCount": 0,
     "likeCount": 2,
     "indexedAt": "2026-11-28T21:00:56.254Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3fqpd2mej2j": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3fqpd2mej2j",
+    "cid": "bafyreigvzjxarnmcn6r6evzsyxsevmgc3exvvsdpf66wtp5hwcx2jafmyq",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "F1カタールGP FP3見る",
+    "createdAt": "2026-11-28T22:26:21.224542Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-11-28T22:26:22.054Z",
     "embed": null,
     "isRepost": false
   }
