@@ -233555,8 +233555,8 @@
     "text": "",
     "createdAt": "2026-11-28T07:11:48.275Z",
     "replyCount": 1,
-    "repostCount": 147,
-    "likeCount": 587,
+    "repostCount": 150,
+    "likeCount": 593,
     "indexedAt": "2026-11-28T07:11:55.954Z",
     "embed": {
       "images": [
@@ -233660,6 +233660,21 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-11-28T22:26:22.054Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3fv7cu62b2b": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3fv7cu62b2b",
+    "cid": "bafyreibkajakyt2l2nstbbtkczp6wkvuf4u2mqrvyzyyvjox3gxb2jgiqq",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "F1カタールGP 予選見る",
+    "createdAt": "2026-11-28T23:46:52.867823Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-11-28T23:46:53.456Z",
     "embed": null,
     "isRepost": false
   }
