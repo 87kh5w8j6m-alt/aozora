@@ -233015,7 +233015,7 @@
     "createdAt": "2026-11-26T22:18:23.654Z",
     "replyCount": 0,
     "repostCount": 115,
-    "likeCount": 514,
+    "likeCount": 515,
     "indexedAt": "2026-11-26T22:18:29.060Z",
     "embed": {
       "images": [
@@ -233556,7 +233556,7 @@
     "createdAt": "2026-11-28T07:11:48.275Z",
     "replyCount": 1,
     "repostCount": 154,
-    "likeCount": 616,
+    "likeCount": 617,
     "indexedAt": "2026-11-28T07:11:55.954Z",
     "embed": {
       "images": [
@@ -233687,8 +233687,8 @@
     "text": "",
     "createdAt": "2026-11-29T03:41:58.407Z",
     "replyCount": 0,
-    "repostCount": 83,
-    "likeCount": 273,
+    "repostCount": 87,
+    "likeCount": 305,
     "indexedAt": "2026-11-29T03:42:08.154Z",
     "embed": {
       "images": [
@@ -233718,6 +233718,44 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-11-29T06:49:01.955Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3gpezsg7k22": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3gpezsg7k22",
+    "cid": "bafyreietcf3ap235xiv6ohejnx3qtz56k2zg6xi25h45fqvjd2iozdkfaa",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "【#ホロじゃん】できるだけ難しい用語使わずに！ホロじゃんやるよ～！ www.youtube.com/live/YSVHBh_...",
+    "createdAt": "2026-11-29T07:35:22.447Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-11-29T07:35:24.255Z",
+    "embed": {
+      "external": {
+        "uri": "https://www.youtube.com/live/YSVHBh_umtg?si=_-nfcTTNhfE5aGUv",
+        "title": "【#ホロじゃん】できるだけ難しい用語使わずに！ホロじゃんやるよ～！",
+        "description": "YouTube video by 咲乃もこ【SakinoMoco】",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreicl6rdkvt4la2or2cbuqbety4g36ined6txtacmsudts76n6pudmu"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3gorbjh5222": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3gorbjh5222",
+    "cid": "bafyreiathcdktr2x22ctukhv26oxk4mf2hl653afz4wuzr2vnon46hl2qa",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "casementのタッチ操作が右クリック判定になってしまう問題、iPhone Duoの画面タッチやApple Pencilだからかと思っていたが、BTマウスを接続しても左クリックが右クリック判定になってしまって困りんす",
+    "createdAt": "2026-11-29T07:24:19.453Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-11-29T07:24:20.155Z",
     "embed": null,
     "isRepost": false
   }
