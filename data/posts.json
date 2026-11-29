@@ -228383,7 +228383,7 @@
     "createdAt": "2026-11-08T02:26:15.231Z",
     "replyCount": 2,
     "repostCount": 209,
-    "likeCount": 653,
+    "likeCount": 654,
     "indexedAt": "2026-11-08T02:26:19.963Z",
     "embed": {
       "images": [
@@ -233556,7 +233556,7 @@
     "createdAt": "2026-11-28T07:11:48.275Z",
     "replyCount": 1,
     "repostCount": 154,
-    "likeCount": 618,
+    "likeCount": 620,
     "indexedAt": "2026-11-28T07:11:55.954Z",
     "embed": {
       "images": [
@@ -233687,8 +233687,8 @@
     "text": "",
     "createdAt": "2026-11-29T03:41:58.407Z",
     "replyCount": 0,
-    "repostCount": 92,
-    "likeCount": 336,
+    "repostCount": 101,
+    "likeCount": 361,
     "indexedAt": "2026-11-29T03:42:08.154Z",
     "embed": {
       "images": [
@@ -233792,6 +233792,29 @@
         "title": "お台場で迷子の外国人観光客を救った「Galaxy Z Fold8」の通訳アプリ　デュアル画面と地図分割が神連携だった",
         "description": "東京・お台場エリアで道に迷う韓国人観光客に対し、筆者が所持する「Galaxy Z Fold8」のGalaxy AI通訳アプリを活用して道案内を行った体験をレポートする。クイック設定パネルからの素早い起動や、折りたたみ構造を生かしたデュアル画面モード、Googleマップとのマルチウィンドウ連携がシームレスな対話を実現した。オフラインでも動作するオンデバイスAIの信頼性を含め、対面コミュニケーションの...",
         "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreics64hozyv5w2zhuiegknvebdew23n6x7gvakkzlyvge2pwgxugjy"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3gtqmilrc22": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3gtqmilrc22",
+    "cid": "bafyreigcccjowxioyt6a4sipt2slossjy5xmsdsjbvbcl546w2iu3wthpq",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "楽園追放 -The Stellar Angel- 買った game.rakuen-tsuiho.com",
+    "createdAt": "2026-11-29T08:53:26.114Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-11-29T08:53:27.555Z",
+    "embed": {
+      "external": {
+        "uri": "https://game.rakuen-tsuiho.com",
+        "title": "『楽園追放 The Stellar Angel』",
+        "description": "『楽園追放 The Stellar Angel』公式サイト。Nintendo Switch、Steamで好評発売中。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreib6jftj5ehtlni2chcqdtwamphngzz6rn6vpsq4hujx6o7imgyyny"
       },
       "$type": "app.bsky.embed.external#view"
     },
