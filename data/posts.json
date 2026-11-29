@@ -233556,7 +233556,7 @@
     "createdAt": "2026-11-28T07:11:48.275Z",
     "replyCount": 1,
     "repostCount": 154,
-    "likeCount": 617,
+    "likeCount": 618,
     "indexedAt": "2026-11-28T07:11:55.954Z",
     "embed": {
       "images": [
@@ -233687,8 +233687,8 @@
     "text": "",
     "createdAt": "2026-11-29T03:41:58.407Z",
     "replyCount": 0,
-    "repostCount": 87,
-    "likeCount": 305,
+    "repostCount": 92,
+    "likeCount": 336,
     "indexedAt": "2026-11-29T03:42:08.154Z",
     "embed": {
       "images": [
@@ -233757,6 +233757,44 @@
     "likeCount": 0,
     "indexedAt": "2026-11-29T07:24:20.155Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3gtkxuktc2n": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3gtkxuktc2n",
+    "cid": "bafyreic3fgeq5j3zcvihvltwfgd2ipyasqzafxn5w5gmvgqrfr2klvqlsm",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "手帳サイズのiPhone DuoはRSS読むのにちょうど良い",
+    "createdAt": "2026-11-29T08:50:16.714Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-11-29T08:50:17.356Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3gtdwwa5k2n": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3gtdwwa5k2n",
+    "cid": "bafyreidclxvsojs7y6h7yl6picbnkgafngszbpeczktnsjalre7imhbz4a",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "お台場で迷子の外国人観光客を救った「Galaxy Z Fold8」の通訳アプリ　デュアル画面と地図分割が神連携だった www.itmedia.co.jp/mobile/artic...",
+    "createdAt": "2026-11-29T08:46:20.837Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-11-29T08:46:22.457Z",
+    "embed": {
+      "external": {
+        "uri": "https://www.itmedia.co.jp/mobile/articles/2611/29/news004.html",
+        "title": "お台場で迷子の外国人観光客を救った「Galaxy Z Fold8」の通訳アプリ　デュアル画面と地図分割が神連携だった",
+        "description": "東京・お台場エリアで道に迷う韓国人観光客に対し、筆者が所持する「Galaxy Z Fold8」のGalaxy AI通訳アプリを活用して道案内を行った体験をレポートする。クイック設定パネルからの素早い起動や、折りたたみ構造を生かしたデュアル画面モード、Googleマップとのマルチウィンドウ連携がシームレスな対話を実現した。オフラインでも動作するオンデバイスAIの信頼性を含め、対面コミュニケーションの...",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreics64hozyv5w2zhuiegknvebdew23n6x7gvakkzlyvge2pwgxugjy"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
     "isRepost": false
   }
 }
