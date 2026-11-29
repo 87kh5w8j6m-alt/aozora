@@ -230444,7 +230444,7 @@
     "createdAt": "2026-11-17T21:39:20.756Z",
     "replyCount": 0,
     "repostCount": 128,
-    "likeCount": 527,
+    "likeCount": 528,
     "indexedAt": "2026-11-17T21:39:27.456Z",
     "embed": {
       "images": [
@@ -230995,7 +230995,7 @@
     "createdAt": "2026-11-20T21:45:36.372Z",
     "replyCount": 1,
     "repostCount": 161,
-    "likeCount": 588,
+    "likeCount": 589,
     "indexedAt": "2026-11-20T21:45:50.253Z",
     "embed": {
       "images": [
@@ -233556,7 +233556,7 @@
     "createdAt": "2026-11-28T07:11:48.275Z",
     "replyCount": 1,
     "repostCount": 154,
-    "likeCount": 615,
+    "likeCount": 616,
     "indexedAt": "2026-11-28T07:11:55.954Z",
     "embed": {
       "images": [
@@ -233675,6 +233675,49 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-11-28T23:46:53.456Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n3gcdoj3u225": {
+    "uri": "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n3gcdoj3u225",
+    "cid": "bafyreidvne3vbei6jw7wdwb5q245v5puc7nsgzlhq5ufoy7kxddrneqiam",
+    "author": "jyagi.bsky.social",
+    "authorName": "じゃぎ",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
+    "text": "",
+    "createdAt": "2026-11-29T03:41:58.407Z",
+    "replyCount": 0,
+    "repostCount": 83,
+    "likeCount": 273,
+    "indexedAt": "2026-11-29T03:42:08.154Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreidbdqp7b4kod4cxh5xts4oyjaup3pvewdgrvw63kqc6nbg2jmrgdi",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreidbdqp7b4kod4cxh5xts4oyjaup3pvewdgrvw63kqc6nbg2jmrgdi",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1391,
+            "width": 861
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3gms5pyms2x": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3gms5pyms2x",
+    "cid": "bafyreibsqfmvlcywke6s4cvarnmch4bzm3gxssa5weanqgrzl7smqokkqy",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "日本一本を売る書店員が教える本を死ぬほど面白がるコツ 読了。読み易いのでちょっと読んだだけで「もうこんなに読んだ」と思えてそのまま一息に読み終えてしまった。そうそうと頷くところも多かったし書店に行こうと思える一冊だった。",
+    "createdAt": "2026-11-29T06:49:01.543Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-11-29T06:49:01.955Z",
     "embed": null,
     "isRepost": false
   }
