@@ -233556,7 +233556,7 @@
     "createdAt": "2026-11-28T07:11:48.275Z",
     "replyCount": 1,
     "repostCount": 156,
-    "likeCount": 636,
+    "likeCount": 637,
     "indexedAt": "2026-11-28T07:11:55.954Z",
     "embed": {
       "images": [
@@ -233687,8 +233687,8 @@
     "text": "",
     "createdAt": "2026-11-29T03:41:58.407Z",
     "replyCount": 1,
-    "repostCount": 129,
-    "likeCount": 518,
+    "repostCount": 130,
+    "likeCount": 521,
     "indexedAt": "2026-11-29T03:42:08.154Z",
     "embed": {
       "images": [
@@ -233857,8 +233857,8 @@
     "text": "『うみねこのなく頃に』新作アニメーションが制作決定！\nhttps://news.denfaminicogamer.jp/news/261129g",
     "createdAt": "2026-11-29T11:10:49+00:00",
     "replyCount": 0,
-    "repostCount": 144,
-    "likeCount": 114,
+    "repostCount": 145,
+    "likeCount": 115,
     "indexedAt": "2026-11-29T11:10:51.459Z",
     "embed": {
       "images": [
@@ -233871,5 +233871,35 @@
       "$type": "app.bsky.embed.images#view"
     },
     "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3ifkd37nd2k": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3ifkd37nd2k",
+    "cid": "bafyreiefsfkjhborizsnyraok2aiwurhebazg73lqj6h3zzvsni5k7cszi",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "F1カタールGP 決勝レース見た。アントネッリ持ってる、ラッセル持ってなくて今シーズンずっとこれ。",
+    "createdAt": "2026-11-29T23:44:40.197035Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-11-29T23:44:42.058Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3ifijp3rg26": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3ifijp3rg26",
+    "cid": "bafyreigq5utvsnetz3l5dnvklc73zwkpfk7jqe5vxqwbbw5sh3jtaiqqy4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "おはよ",
+    "createdAt": "2026-11-29T23:43:41.198649Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-11-29T23:43:41.957Z",
+    "embed": null,
+    "isRepost": false
   }
 }
