@@ -233687,8 +233687,8 @@
     "text": "",
     "createdAt": "2026-11-29T03:41:58.407Z",
     "replyCount": 0,
-    "repostCount": 120,
-    "likeCount": 461,
+    "repostCount": 121,
+    "likeCount": 468,
     "indexedAt": "2026-11-29T03:42:08.154Z",
     "embed": {
       "images": [
@@ -233842,6 +233842,30 @@
             "height": 2048,
             "width": 1443
           }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:pboxaqj7pofc32h3n27kbupw/app.bsky.feed.post/3n3h3gcplqg2l": {
+    "uri": "at://did:plc:pboxaqj7pofc32h3n27kbupw/app.bsky.feed.post/3n3h3gcplqg2l",
+    "cid": "bafyreidvzxzr5k2xacsznihh6namg2nylglxxxdw73iws35qschdhrqn3y",
+    "author": "denfaminicogame.bsky.social",
+    "authorName": "電ファミニコゲーマー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:pboxaqj7pofc32h3n27kbupw/bafkreiho55zfkr4esunao3dfzvqviiok4ilfxy72s33wumfbu25da5nc5e",
+    "text": "『うみねこのなく頃に』新作アニメーションが制作決定！\nhttps://news.denfaminicogamer.jp/news/261129g",
+    "createdAt": "2026-11-29T11:10:49+00:00",
+    "replyCount": 0,
+    "repostCount": 137,
+    "likeCount": 103,
+    "indexedAt": "2026-11-29T11:10:51.459Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:pboxaqj7pofc32h3n27kbupw/bafkreihl7uxj2kdybfivxt2ocrxr2gikpwgmfndbpr3ycfcumu3n5p7beu",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:pboxaqj7pofc32h3n27kbupw/bafkreihl7uxj2kdybfivxt2ocrxr2gikpwgmfndbpr3ycfcumu3n5p7beu",
+          "alt": ""
         }
       ],
       "$type": "app.bsky.embed.images#view"
