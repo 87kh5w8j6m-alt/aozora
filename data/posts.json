@@ -233687,8 +233687,8 @@
     "text": "",
     "createdAt": "2026-11-29T03:41:58.407Z",
     "replyCount": 1,
-    "repostCount": 136,
-    "likeCount": 539,
+    "repostCount": 137,
+    "likeCount": 540,
     "indexedAt": "2026-11-29T03:42:08.154Z",
     "embed": {
       "images": [
@@ -233914,6 +233914,64 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-11-30T03:30:25.656Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3jrfq74zk2e": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3jrfq74zk2e",
+    "cid": "bafyreihoypsp3gqr4duapndptxdppyvzozwsiun7poc4c4gc3iujfaonia",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "ほっちゃんのスクールカレンダーをめくり。メリクリほっちゃんかわいすぎ！",
+    "createdAt": "2026-11-30T12:49:32.630Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-11-30T12:49:33.158Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:5ttg43yfww3kidboxtclpxct/app.bsky.feed.post/3n3jlcmel452d": {
+    "uri": "at://did:plc:5ttg43yfww3kidboxtclpxct/app.bsky.feed.post/3n3jlcmel452d",
+    "cid": "bafyreih2cc5bsektzjd2liks5oerhl3mxmlrk5u5jco3riqq2hs4pq2eke",
+    "author": "comic.natalie.mu",
+    "authorName": "コミックナタリー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:5ttg43yfww3kidboxtclpxct/bafkreieeb7ggvw2ftc7ao2dl2cbdjzdcqubug5m5hii5khe7xsnxcgyd4e",
+    "text": "「ヱヴァンゲリヲン新劇場版」シリーズ4作品、Netflixで12月18日より世界配信\r\nhttps://natalie.mu/comic/news/700340?utm_source=bluesky&utm_medium=social",
+    "createdAt": "2026-11-30T20:00:23+09:00",
+    "replyCount": 2,
+    "repostCount": 11,
+    "likeCount": 13,
+    "indexedAt": "2026-11-30T11:00:26.354Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5ttg43yfww3kidboxtclpxct/bafkreie7a6ztzd4tud3t7gyjvb5nr3lggy22q6dirwz5d43t3qchz6fzl4",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:5ttg43yfww3kidboxtclpxct/bafkreie7a6ztzd4tud3t7gyjvb5nr3lggy22q6dirwz5d43t3qchz6fzl4",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1200,
+            "width": 960
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3jplytvjk2t": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3jplytvjk2t",
+    "cid": "bafyreib4rp5igtbdt6rarvnppnjr7uri3277zf7z3wapoh7rejhxhetcw4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "もやもやするー",
+    "createdAt": "2026-11-30T12:17:15.542Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-11-30T12:17:15.756Z",
     "embed": null,
     "isRepost": false
   }
