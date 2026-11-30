@@ -233687,8 +233687,8 @@
     "text": "",
     "createdAt": "2026-11-29T03:41:58.407Z",
     "replyCount": 1,
-    "repostCount": 138,
-    "likeCount": 543,
+    "repostCount": 140,
+    "likeCount": 546,
     "indexedAt": "2026-11-29T03:42:08.154Z",
     "embed": {
       "images": [
@@ -233941,8 +233941,8 @@
     "text": "「ヱヴァンゲリヲン新劇場版」シリーズ4作品、Netflixで12月18日より世界配信\r\nhttps://natalie.mu/comic/news/700340?utm_source=bluesky&utm_medium=social",
     "createdAt": "2026-11-30T20:00:23+09:00",
     "replyCount": 2,
-    "repostCount": 14,
-    "likeCount": 25,
+    "repostCount": 15,
+    "likeCount": 27,
     "indexedAt": "2026-11-30T11:00:26.354Z",
     "embed": {
       "images": [
@@ -233973,6 +233973,87 @@
     "likeCount": 1,
     "indexedAt": "2026-11-30T12:17:15.756Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3kstpavlh2y": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3kstpavlh2y",
+    "cid": "bafyreihswy475pk475cklrgvz3rcig4u64ehk5fxoydkn3ixtcezicyfey",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "12月かー。もう今週から忘年会入ってるし年末",
+    "createdAt": "2026-11-30T22:47:54.199513Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-11-30T22:47:54.959Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n3kr7bddns2v": {
+    "uri": "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n3kr7bddns2v",
+    "cid": "bafyreicti2de5oni4lnfow5wh6paei6nxhpqazzp44ia6hdffcsdpuusze",
+    "author": "jyagi.bsky.social",
+    "authorName": "じゃぎ",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
+    "text": "",
+    "createdAt": "2026-11-30T22:18:35.449Z",
+    "replyCount": 0,
+    "repostCount": 31,
+    "likeCount": 98,
+    "indexedAt": "2026-11-30T22:18:40.659Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreih4i4jcr3zgvfbicvu3id5zf7fkrd5o42glteqtnhkwuklgmet7ua",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreih4i4jcr3zgvfbicvu3id5zf7fkrd5o42glteqtnhkwuklgmet7ua",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1391,
+            "width": 861
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3krakfdkc2j": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3krakfdkc2j",
+    "cid": "bafyreietrdxmz6ifqpqis6vw6mq2pf4fq6o3u5fnfjqhpk2trb25f3bszy",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "おはよ",
+    "createdAt": "2026-11-30T22:19:18.038398Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-11-30T22:19:18.558Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3kra4ooq626": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3kra4ooq626",
+    "cid": "bafyreigxyf7crxcgwfxetydm4qwzxrcj72ej6agjw4ir5zz5qeecq64cde",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "J SPORTSオンデマンド | 決勝 第6戦 富士6時間耐久レース FIA 世界耐久選手権(WEC) 2026 https://jod.jsports.co.jp/p/motor/wec/111749-V",
+    "createdAt": "2026-11-30T22:19:03.610344Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-11-30T22:19:04.657Z",
+    "embed": {
+      "external": {
+        "uri": "https://jod.jsports.co.jp/p/motor/wec/111749-V",
+        "title": "決勝 第6戦 富士6時間耐久レース FIA 世界耐久選手権(WEC) 2026｜視聴画面｜J SPORTSオンデマンド【公式】",
+        "description": "決勝 第6戦 富士6時間耐久レース FIA 世界耐久選手権(WEC) 2026を楽しむなら、J SPORTS（ジェイスポーツ）オンデマンドで。PC、スマホ、タブレット、スマートテレビ（Chromecastなど）で、スポーツをいつでもどこでも楽しもう。登録無料のJ SPORTS IDで今すぐログイン。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreicms6duw4jo5g3k4bucrewwezcao4aqgrgnyvqp6ijdwpzmnnbidi"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
     "isRepost": false
   }
 }
