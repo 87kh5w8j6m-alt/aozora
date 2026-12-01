@@ -233688,7 +233688,7 @@
     "createdAt": "2026-11-29T03:41:58.407Z",
     "replyCount": 1,
     "repostCount": 141,
-    "likeCount": 558,
+    "likeCount": 559,
     "indexedAt": "2026-11-29T03:42:08.154Z",
     "embed": {
       "images": [
@@ -233999,8 +233999,8 @@
     "text": "",
     "createdAt": "2026-11-30T22:18:35.449Z",
     "replyCount": 0,
-    "repostCount": 105,
-    "likeCount": 413,
+    "repostCount": 107,
+    "likeCount": 416,
     "indexedAt": "2026-11-30T22:18:40.659Z",
     "embed": {
       "images": [
@@ -234125,8 +234125,8 @@
     "text": "",
     "createdAt": "2026-12-01T21:38:51.342Z",
     "replyCount": 0,
-    "repostCount": 43,
-    "likeCount": 158,
+    "repostCount": 60,
+    "likeCount": 226,
     "indexedAt": "2026-12-01T21:38:58.053Z",
     "embed": {
       "images": [
@@ -234143,5 +234143,43 @@
       "$type": "app.bsky.embed.images#view"
     },
     "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3ngd7dqfw2l": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3ngd7dqfw2l",
+    "cid": "bafyreiektt7mzbipc6qiwewl3aoyy7v2xf3gziazifjnzbapgqdljyvpsm",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "今期1本も見てないのに冬クールのアニメはチェック",
+    "createdAt": "2026-12-01T23:41:52.820650Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-01T23:41:55.755Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3nf3q5zmc2e": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3nf3q5zmc2e",
+    "cid": "bafyreidcfo5d7c7il7t2hvybeuac7mjch4t3hidb35miiscr3wkf3xpvv4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "【海外F1記者の視点】「メキシコやブラジルと、どちらが危険だ？」カタールでの発言がまたも物議。FIA会長ベン・スレイエムの資質を改めて考える jp.motorsport.com/f1/news/who-...",
+    "createdAt": "2026-12-01T23:19:51.101Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-01T23:20:08.360Z",
+    "embed": {
+      "external": {
+        "uri": "https://jp.motorsport.com/f1/news/who-slept-worst-last-night-mohammed-ben-sulayem/10879537/?utm_source=RSS",
+        "title": "【海外F1記者の視点】「メキシコやブラジルと、どちらが危険だ？」カタールでの発言がまたも物議。FIA会長ベン・スレイエムの資質を改めて考える",
+        "description": "FIA会長モハメド・ベン・スレイエムのカタールでの発言が波紋を呼んだ。彼はたびたび奇妙な状況に陥っているが、最大の敵は自分自身なのかもしれない。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreigizzhvifli37mqxbr3yutaxan4xtqo7z6hxvu257cmwzoyg76umm"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
   }
 }
