@@ -233556,7 +233556,7 @@
     "createdAt": "2026-11-28T07:11:48.275Z",
     "replyCount": 1,
     "repostCount": 161,
-    "likeCount": 653,
+    "likeCount": 654,
     "indexedAt": "2026-11-28T07:11:55.954Z",
     "embed": {
       "images": [
@@ -234125,8 +234125,8 @@
     "text": "",
     "createdAt": "2026-12-01T21:38:51.342Z",
     "replyCount": 1,
-    "repostCount": 107,
-    "likeCount": 417,
+    "repostCount": 109,
+    "likeCount": 421,
     "indexedAt": "2026-12-01T21:38:58.053Z",
     "embed": {
       "images": [
@@ -234210,6 +234210,35 @@
     "likeCount": 0,
     "indexedAt": "2026-12-02T09:51:31.354Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3ojon3aqr2h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3ojon3aqr2h",
+    "cid": "bafyreidzqp2ypi5kl37ebbhx5alf2ocat6wd47j2wdxbytnxw2w2r7msfq",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "初めての森薫通信！",
+    "createdAt": "2026-12-02T10:14:39.643418Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-02T10:14:40.757Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreic5rreltvu2sax7spzjnr6l7vdkjbshn4t2husg3ah7cd7yhwp5ry",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreic5rreltvu2sax7spzjnr6l7vdkjbshn4t2husg3ah7cd7yhwp5ry",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 3000,
+            "width": 4000
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
     "isRepost": false
   }
 }
