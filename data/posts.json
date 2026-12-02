@@ -232847,7 +232847,7 @@
     "createdAt": "2026-11-25T21:39:21.998Z",
     "replyCount": 0,
     "repostCount": 135,
-    "likeCount": 516,
+    "likeCount": 517,
     "indexedAt": "2026-11-25T21:39:28.454Z",
     "embed": {
       "images": [
@@ -234126,7 +234126,7 @@
     "createdAt": "2026-12-01T21:38:51.342Z",
     "replyCount": 1,
     "repostCount": 113,
-    "likeCount": 472,
+    "likeCount": 474,
     "indexedAt": "2026-12-01T21:38:58.053Z",
     "embed": {
       "images": [
@@ -234253,6 +234253,59 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-02T14:01:43.358Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3psu67fda2d": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3psu67fda2d",
+    "cid": "bafyreieqx3jojsoozic5pdzqabujkeaofjok2lyukkvdcqxpywjfkpss6e",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "佐倉綾音 論理×ロンリー 第88回聴取終了",
+    "createdAt": "2026-12-02T22:31:28.717662Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-02T22:31:29.357Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3pr2p3d322e": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3pr2p3d322e",
+    "cid": "bafyreidgaupp3beeggqdo5pnoscfwcvruyykuie36w63uzo2umyjlcyr6u",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "フェルスタッペン、今度はデイトナ24時間に初参戦へ。メルセデスAMGで激戦区GTDプロクラスに挑む www.as-web.jp/f1/1380091",
+    "createdAt": "2026-12-02T21:59:20.789Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-02T21:59:23.059Z",
+    "embed": {
+      "external": {
+        "uri": "https://www.as-web.jp/f1/1380091",
+        "title": "フェルスタッペン、今度はデイトナ24時間に初参戦へ。メルセデスAMGで激戦区GTDプロクラスに挑む | ニュース | autosport web",
+        "description": "マックス・フェルスタッペンは、2027年1月28～31日に開催される『ロレックス24・アット・デイトナ（デイトナ24時間レース）』でIMSAウェザーテック・ス",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreiebiw2feqhet7jc6aogrmnkpwc5ihknegcdh3fqtsiusyljxglvqq"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3pqsihiai2m": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3pqsihiai2m",
+    "cid": "bafyreif7hszitgg5s3pypdi46j6dmkdb4ejfaa3ztotp4scbdnmczwwhbi",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "おはよ",
+    "createdAt": "2026-12-02T21:54:44.962092Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 2,
+    "indexedAt": "2026-12-02T21:54:45.459Z",
     "embed": null,
     "isRepost": false
   }
