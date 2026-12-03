@@ -234126,7 +234126,7 @@
     "createdAt": "2026-12-01T21:38:51.342Z",
     "replyCount": 1,
     "repostCount": 116,
-    "likeCount": 480,
+    "likeCount": 481,
     "indexedAt": "2026-12-01T21:38:58.053Z",
     "embed": {
       "images": [
@@ -234318,8 +234318,8 @@
     "text": "",
     "createdAt": "2026-12-02T21:39:26.546Z",
     "replyCount": 0,
-    "repostCount": 129,
-    "likeCount": 467,
+    "repostCount": 130,
+    "likeCount": 472,
     "indexedAt": "2026-12-02T21:39:32.064Z",
     "embed": {
       "images": [
@@ -234376,8 +234376,8 @@
     "text": "シャンプー🍥\n#らんま2分の1",
     "createdAt": "2026-12-03T11:07:04.112Z",
     "replyCount": 0,
-    "repostCount": 17,
-    "likeCount": 44,
+    "repostCount": 22,
+    "likeCount": 70,
     "indexedAt": "2026-12-03T11:07:08.356Z",
     "embed": {
       "images": [
@@ -234416,6 +234416,21 @@
       },
       "$type": "app.bsky.embed.external#view"
     },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3rfo4kk4j2l": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3rfo4kk4j2l",
+    "cid": "bafyreihikeacjsf2iguhpxpnwxbyq6xhk6imfvsirioxspwti6fdjpofyu",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "「生活道路」における自動車の法定速度が60km/hから30km/hに引き下げになっての問題に切り込んでいてよかった https://tver.jp/episodes/ep1d19u66o",
+    "createdAt": "2026-12-03T13:40:46.543755Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-03T13:40:47.159Z",
+    "embed": null,
     "isRepost": false
   }
 }
