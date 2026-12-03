@@ -234318,8 +234318,8 @@
     "text": "",
     "createdAt": "2026-12-02T21:39:26.546Z",
     "replyCount": 0,
-    "repostCount": 137,
-    "likeCount": 494,
+    "repostCount": 138,
+    "likeCount": 498,
     "indexedAt": "2026-12-02T21:39:32.064Z",
     "embed": {
       "images": [
@@ -234377,7 +234377,7 @@
     "createdAt": "2026-12-03T11:07:04.112Z",
     "replyCount": 0,
     "repostCount": 34,
-    "likeCount": 121,
+    "likeCount": 126,
     "indexedAt": "2026-12-03T11:07:08.356Z",
     "embed": {
       "images": [
@@ -234430,6 +234430,51 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-03T13:40:47.159Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3saknyyag2j": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3saknyyag2j",
+    "cid": "bafyreiakh6fogagfesccmcsjceolelgwhxnmlz22czbqpjmvkuhaz3c23u",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "浅野真澄・堀江由衣のHappy Birthday わたしたち 第58回聴取終了。",
+    "createdAt": "2026-12-03T21:42:01.583064Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-03T21:42:02.253Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3sajhaefz2a": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3sajhaefz2a",
+    "cid": "bafyreibemtnd5bx7hlywxuhhwseuwqdksjigq2fyhyuxr2kgoxw56erve4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "iPhone 16 Proを初期化した",
+    "createdAt": "2026-12-03T21:41:20.887422Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-03T21:41:21.558Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3s6j2qvi52l": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3s6j2qvi52l",
+    "cid": "bafyreiaqzcrqk3ex43cw6y5fhvojla5ssi63tx3ubzi36pjalf4t2pawzy",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "おはよ",
+    "createdAt": "2026-12-03T21:05:20.441735Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-03T21:05:20.961Z",
     "embed": null,
     "isRepost": false
   }
