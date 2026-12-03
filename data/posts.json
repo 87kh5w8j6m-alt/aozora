@@ -234318,8 +234318,8 @@
     "text": "",
     "createdAt": "2026-12-02T21:39:26.546Z",
     "replyCount": 0,
-    "repostCount": 122,
-    "likeCount": 441,
+    "repostCount": 126,
+    "likeCount": 453,
     "indexedAt": "2026-12-02T21:39:32.064Z",
     "embed": {
       "images": [
@@ -234350,6 +234350,72 @@
     "likeCount": 1,
     "indexedAt": "2026-12-03T04:23:22.054Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3r7ltwxcc27": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3r7ltwxcc27",
+    "cid": "bafyreiae4wvugeb5zu2qfcje4eflni23fvz3r7vuhre75zljskldbchwyu",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "シャンプーは、いいよな。",
+    "createdAt": "2026-12-03T11:52:08.438Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-03T11:52:08.754Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:sa7k3nsbwtzw2sowyiiglzhe/app.bsky.feed.post/3n3r53aviw22n": {
+    "uri": "at://did:plc:sa7k3nsbwtzw2sowyiiglzhe/app.bsky.feed.post/3n3r53aviw22n",
+    "cid": "bafyreif2lmcoyrozm4nh7vxb6ff3bv6dxfpzoxxk7p35gxo6whbkatodua",
+    "author": "tatejimauri.bsky.social",
+    "authorName": "たてじまうり🐿️",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:sa7k3nsbwtzw2sowyiiglzhe/bafkreifjs2ltywiala5bdhuwbxpbopkcpq2fjwk4a6p5yelvgfgvgqhr5a",
+    "text": "シャンプー🍥\n#らんま2分の1",
+    "createdAt": "2026-12-03T11:07:04.112Z",
+    "replyCount": 0,
+    "repostCount": 9,
+    "likeCount": 24,
+    "indexedAt": "2026-12-03T11:07:08.356Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:sa7k3nsbwtzw2sowyiiglzhe/bafkreihvzp4yhcbffykkm4jbuxs33izlbze22ewvzwnvse45i2gohntcry",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:sa7k3nsbwtzw2sowyiiglzhe/bafkreihvzp4yhcbffykkm4jbuxs33izlbze22ewvzwnvse45i2gohntcry",
+          "alt": "",
+          "aspectRatio": {
+            "height": 3000,
+            "width": 2121
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3r5ajxvq227": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3r5ajxvq227",
+    "cid": "bafyreibyemhykdn6v4jckyvw4vjtm6fm76g5i6q3digd46qw2pkmt3lxpe",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "『マツダ787B』ル・マン優勝35周年記念トークショーが12月19日開催。寺田陽次郎や当時の開発陣が登壇 www.as-web.jp/sports-car/1... 配信してほしいなあ",
+    "createdAt": "2026-12-03T11:10:01.399Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-03T11:10:07.455Z",
+    "embed": {
+      "external": {
+        "uri": "https://www.as-web.jp/sports-car/1380278",
+        "title": "『マツダ787B』ル・マン優勝35周年記念トークショーが12月19日開催。寺田陽次郎や当時の開発陣が登壇 | インフォメーション | autosport web",
+        "description": "MZRacingは12月2日、マツダの協力のもと、12月19日（土）に広島県府中町のマツダ本社ショールームにおいて『ルマントークショー』を開催すると発表した。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreicy2gqcyahajr2lu62pb5pz23bkmyzb3syy6x7e2k7susovsaod2e"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
     "isRepost": false
   }
 }
