@@ -234125,8 +234125,8 @@
     "text": "",
     "createdAt": "2026-12-01T21:38:51.342Z",
     "replyCount": 1,
-    "repostCount": 119,
-    "likeCount": 487,
+    "repostCount": 120,
+    "likeCount": 488,
     "indexedAt": "2026-12-01T21:38:58.053Z",
     "embed": {
       "images": [
@@ -234318,8 +234318,8 @@
     "text": "",
     "createdAt": "2026-12-02T21:39:26.546Z",
     "replyCount": 0,
-    "repostCount": 145,
-    "likeCount": 514,
+    "repostCount": 146,
+    "likeCount": 515,
     "indexedAt": "2026-12-02T21:39:32.064Z",
     "embed": {
       "images": [
@@ -234377,7 +234377,7 @@
     "createdAt": "2026-12-03T11:07:04.112Z",
     "replyCount": 0,
     "repostCount": 34,
-    "likeCount": 136,
+    "likeCount": 137,
     "indexedAt": "2026-12-03T11:07:08.356Z",
     "embed": {
       "images": [
@@ -234488,7 +234488,7 @@
     "createdAt": "2026-12-03T22:15:39.362Z",
     "replyCount": 0,
     "repostCount": 120,
-    "likeCount": 467,
+    "likeCount": 478,
     "indexedAt": "2026-12-03T22:15:45.062Z",
     "embed": {
       "images": [
@@ -234518,6 +234518,21 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-04T03:31:21.355Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3tqqsqw7l2e": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3tqqsqw7l2e",
+    "cid": "bafyreihirukpe7q4hmkmzg556rqbvulp3mp4qk2lhmip6ix44egauegb7u",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "今年一発目の忘年会でヨッパ",
+    "createdAt": "2026-12-04T12:04:27.487890Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-04T12:04:28.156Z",
     "embed": null,
     "isRepost": false
   }
