@@ -234319,7 +234319,7 @@
     "createdAt": "2026-12-02T21:39:26.546Z",
     "replyCount": 0,
     "repostCount": 146,
-    "likeCount": 516,
+    "likeCount": 517,
     "indexedAt": "2026-12-02T21:39:32.064Z",
     "embed": {
       "images": [
@@ -234488,7 +234488,7 @@
     "createdAt": "2026-12-03T22:15:39.362Z",
     "replyCount": 0,
     "repostCount": 129,
-    "likeCount": 534,
+    "likeCount": 535,
     "indexedAt": "2026-12-03T22:15:45.062Z",
     "embed": {
       "images": [
@@ -234620,8 +234620,8 @@
     "text": "",
     "createdAt": "2026-12-05T00:16:33.763Z",
     "replyCount": 2,
-    "repostCount": 113,
-    "likeCount": 462,
+    "repostCount": 114,
+    "likeCount": 470,
     "indexedAt": "2026-12-05T00:16:40.053Z",
     "embed": {
       "images": [
@@ -234897,6 +234897,64 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-05T12:15:08.355Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:3qcxyhk62khekfliri6jwmsm/app.bsky.feed.post/3n3we2tmdtc2g": {
+    "uri": "at://did:plc:3qcxyhk62khekfliri6jwmsm/app.bsky.feed.post/3n3we2tmdtc2g",
+    "cid": "bafyreib4szdlsocuw7zxsvk4gmrxrsopbgi24yddnxuflnfbow2zpy7xze",
+    "author": "unasaka0309.bsky.social",
+    "authorName": "うなさか",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3qcxyhk62khekfliri6jwmsm/bafkreig5mkjftq3rzvrh7jpossbpppp65pywvalk6osbizpp63b6iyw624",
+    "text": "4日ぶりにロードスター乗ったけど良い\nノーマルでもハンドリング良いのに車高調入れたの乗らせてもらったら更に回頭性良くなってて気持ちよかった",
+    "createdAt": "2026-12-05T12:55:25.057Z",
+    "replyCount": 0,
+    "repostCount": 1,
+    "likeCount": 14,
+    "indexedAt": "2026-12-05T12:55:33.753Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3qcxyhk62khekfliri6jwmsm/bafkreia6ucppds45s3gmadzffh4hkki3wvjlbnp22t3zvsvdobomtokgem",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:3qcxyhk62khekfliri6jwmsm/bafkreia6ucppds45s3gmadzffh4hkki3wvjlbnp22t3zvsvdobomtokgem",
+          "alt": "",
+          "aspectRatio": {
+            "height": 2250,
+            "width": 4000
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3wf457vnz2d": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3wf457vnz2d",
+    "cid": "bafyreid6el2yofun45bf7smmjk5xamxha7udhz6tjtjn6rxhcvjsqoms4y",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "今年あんまりmngしてないみたいなこと言ったけれど、振り返ってみたら除湿機とかスキャナーとか全然買ってた。",
+    "createdAt": "2026-12-05T13:14:01.874235Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-05T13:14:02.554Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3wf2ccyjo2d": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3wf2ccyjo2d",
+    "cid": "bafyreiaxp3g3ioo7jeoisgulpjakg2my3rxn2g4it644czcnlzs4nmsup4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "何気に今日は17,000歩弱歩いてた。",
+    "createdAt": "2026-12-05T13:13:00.220942Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-05T13:13:00.756Z",
     "embed": null,
     "isRepost": false
   }
