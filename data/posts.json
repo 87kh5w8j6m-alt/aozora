@@ -234620,8 +234620,8 @@
     "text": "",
     "createdAt": "2026-12-05T00:16:33.763Z",
     "replyCount": 2,
-    "repostCount": 109,
-    "likeCount": 436,
+    "repostCount": 111,
+    "likeCount": 442,
     "indexedAt": "2026-12-05T00:16:40.053Z",
     "embed": {
       "images": [
@@ -234792,6 +234792,36 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-05T08:17:24.854Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3w3snve6i2o": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3w3snve6i2o",
+    "cid": "bafyreihb7pbsfkngm5eks7e4jn3g5njjiy3crdvhqglndiw2r7tc5aqnsq",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "浅野真澄・堀江由衣のHappy Birthday わたしたち　Happy大感謝祭2026 第2部 観た。今回はほっちゃん側の最前でずっとお顔を拝めて幸せ！ザクハピも絵本買ったから帰ってから食べるのも読むのも楽しみ！\n#浅野堀江 #堀江由衣",
+    "createdAt": "2026-12-05T10:27:40.094809Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-05T10:27:40.855Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3w3rpvxpp2d": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3w3rpvxpp2d",
+    "cid": "bafyreiboinsoa6kv3itexlbey2fgofkzupxle323ybl2krgekkbel4rqua",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "浅野真澄・堀江由衣のHappy Birthday わたしたち Happy大感謝祭2026 第1部 観た。人間以外に優しい浅野さん、もぐもぐほっちゃん、生声くぎみーのハッピーになるトーク最高でした！\n#浅野堀江 #堀江由衣",
+    "createdAt": "2026-12-05T10:27:08.690656Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-05T10:27:09.356Z",
     "embed": null,
     "isRepost": false
   }
