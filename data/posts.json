@@ -230967,7 +230967,7 @@
     "createdAt": "2026-11-19T23:38:25.478Z",
     "replyCount": 0,
     "repostCount": 115,
-    "likeCount": 453,
+    "likeCount": 454,
     "indexedAt": "2026-11-19T23:38:33.158Z",
     "embed": {
       "images": [
@@ -234488,7 +234488,7 @@
     "createdAt": "2026-12-03T22:15:39.362Z",
     "replyCount": 0,
     "repostCount": 129,
-    "likeCount": 533,
+    "likeCount": 534,
     "indexedAt": "2026-12-03T22:15:45.062Z",
     "embed": {
       "images": [
@@ -234620,8 +234620,8 @@
     "text": "",
     "createdAt": "2026-12-05T00:16:33.763Z",
     "replyCount": 2,
-    "repostCount": 112,
-    "likeCount": 450,
+    "repostCount": 113,
+    "likeCount": 462,
     "indexedAt": "2026-12-05T00:16:40.053Z",
     "embed": {
       "images": [
@@ -234882,6 +234882,21 @@
     "repostCount": 0,
     "likeCount": 2,
     "indexedAt": "2026-12-05T11:08:28.656Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3wbssqcya2e": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3wbssqcya2e",
+    "cid": "bafyreigbql4ut7u4veguwfpt7ua5t3y4wutzwk5zyc2zp3rwbwahfe27w4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "iPhone 16 Proを満額シュートしてからのmng、午後は浅野さんとほっちゃんのラジオイベント昼夜参戦して無事帰宅！",
+    "createdAt": "2026-12-05T12:15:07.753218Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-05T12:15:08.355Z",
     "embed": null,
     "isRepost": false
   }
