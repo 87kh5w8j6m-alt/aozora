@@ -234377,7 +234377,7 @@
     "createdAt": "2026-12-03T11:07:04.112Z",
     "replyCount": 0,
     "repostCount": 36,
-    "likeCount": 145,
+    "likeCount": 146,
     "indexedAt": "2026-12-03T11:07:08.356Z",
     "embed": {
       "images": [
@@ -234488,7 +234488,7 @@
     "createdAt": "2026-12-03T22:15:39.362Z",
     "replyCount": 0,
     "repostCount": 128,
-    "likeCount": 521,
+    "likeCount": 524,
     "indexedAt": "2026-12-03T22:15:45.062Z",
     "embed": {
       "images": [
@@ -234595,5 +234595,48 @@
     "indexedAt": "2026-12-04T21:17:35.659Z",
     "embed": null,
     "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3v6dujw3k2e": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3v6dujw3k2e",
+    "cid": "bafyreic4joihy7ebetk5ggac74hmornj7qymlu4mzkdp655c2gwfwfba44",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "開店直後を狙って行ったのに担当者は朝一いないからまた後で来てって言われて出鼻をくじかれてスタバ。",
+    "createdAt": "2026-12-05T01:40:25.237527Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-05T01:40:25.954Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n3uznvlcp223": {
+    "uri": "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n3uznvlcp223",
+    "cid": "bafyreiaie2p3qrpifi72c3ga5k6zfk7zlgqj2r4rmydynbzy7lgythuypy",
+    "author": "jyagi.bsky.social",
+    "authorName": "じゃぎ",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
+    "text": "",
+    "createdAt": "2026-12-05T00:16:33.763Z",
+    "replyCount": 2,
+    "repostCount": 65,
+    "likeCount": 212,
+    "indexedAt": "2026-12-05T00:16:40.053Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreigbwmsmmhd32hkwfzg5ia4d7f3l4nd75cfy3aiurukvps2qvaaevm",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreigbwmsmmhd32hkwfzg5ia4d7f3l4nd75cfy3aiurukvps2qvaaevm",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1391,
+            "width": 861
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
   }
 }
