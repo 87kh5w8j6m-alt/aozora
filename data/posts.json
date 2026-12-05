@@ -234621,7 +234621,7 @@
     "createdAt": "2026-12-05T00:16:33.763Z",
     "replyCount": 3,
     "repostCount": 116,
-    "likeCount": 490,
+    "likeCount": 491,
     "indexedAt": "2026-12-05T00:16:40.053Z",
     "embed": {
       "images": [
@@ -234910,7 +234910,7 @@
     "createdAt": "2026-12-05T12:55:25.057Z",
     "replyCount": 0,
     "repostCount": 2,
-    "likeCount": 26,
+    "likeCount": 27,
     "indexedAt": "2026-12-05T12:55:33.753Z",
     "embed": {
       "images": [
@@ -234955,6 +234955,51 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-05T13:13:00.756Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3xbgbaxyb2a": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3xbgbaxyb2a",
+    "cid": "bafyreifxsn3ngaavotj35seevsu6j4hlf2ihtujvyjlrdrzlxzbdeb5l4i",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "F1アブダビGP FP1見る",
+    "createdAt": "2026-12-05T21:40:46.533458Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-05T21:40:47.060Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3xawsrtzz2b": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3xawsrtzz2b",
+    "cid": "bafyreif5odhhfgalew5w5cpexksvmsccoe23axhcq6tarw3zbk5b7vsqne",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "田村ゆかりの乙女心♡症候群 第490回聴取終了。",
+    "createdAt": "2026-12-05T21:32:08.059611Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-05T21:32:08.558Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3x7gceia32d": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3x7gceia32d",
+    "cid": "bafyreiexjwcwy6gcsiiuu5da6tidrlq7jln5dqviu53kmchvftheufp3ci",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "おはよ",
+    "createdAt": "2026-12-05T21:05:00.222833Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-05T21:05:00.855Z",
     "embed": null,
     "isRepost": false
   }
