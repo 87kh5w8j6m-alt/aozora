@@ -234319,7 +234319,7 @@
     "createdAt": "2026-12-02T21:39:26.546Z",
     "replyCount": 0,
     "repostCount": 146,
-    "likeCount": 515,
+    "likeCount": 516,
     "indexedAt": "2026-12-02T21:39:32.064Z",
     "embed": {
       "images": [
@@ -234488,7 +234488,7 @@
     "createdAt": "2026-12-03T22:15:39.362Z",
     "replyCount": 0,
     "repostCount": 129,
-    "likeCount": 530,
+    "likeCount": 531,
     "indexedAt": "2026-12-03T22:15:45.062Z",
     "embed": {
       "images": [
@@ -234620,8 +234620,8 @@
     "text": "",
     "createdAt": "2026-12-05T00:16:33.763Z",
     "replyCount": 2,
-    "repostCount": 85,
-    "likeCount": 306,
+    "repostCount": 91,
+    "likeCount": 342,
     "indexedAt": "2026-12-05T00:16:40.053Z",
     "embed": {
       "images": [
@@ -234664,7 +234664,7 @@
     "createdAt": "2026-12-04T10:11:29.360Z",
     "replyCount": 0,
     "repostCount": 6,
-    "likeCount": 16,
+    "likeCount": 19,
     "indexedAt": "2026-12-04T10:11:31.856Z",
     "embed": {
       "images": [
@@ -234695,6 +234695,74 @@
     "likeCount": 0,
     "indexedAt": "2026-12-05T03:08:02.955Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3vihtrlxm2l": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3vihtrlxm2l",
+    "cid": "bafyreibsszobinvzidxpefe4yzbrieggquepxen3niq5hilnjbqanadqzq",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "浅野真澄・堀江由衣のHappy Birthday わたしたち Happy大感謝祭2026 第1部やっていくぞ！\n#浅野堀江 #堀江由衣",
+    "createdAt": "2026-12-05T04:41:35.924706Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-05T04:41:36.767Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3vgxfnuvs2m": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3vgxfnuvs2m",
+    "cid": "bafyreibdkuyegewep26txzx7e3zyhievctturcckpdnhkxonvmw5rckynq",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "武道館で矢沢永吉ライブツアー、科学技術館で小学生ロボコン全国大会、そんな中、サイエンスホールの浅野真澄・堀江由衣のHappy Birthday わたしたち　Happy大感謝祭2026に来たよ",
+    "createdAt": "2026-12-05T04:14:31.254Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-05T04:14:31.655Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3vgotignm2m": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3vgotignm2m",
+    "cid": "bafyreif5r54t3yowptgvkf675dvd6b2ejwbacurz2lmewalhjovwylkbta",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "物販回収done.",
+    "createdAt": "2026-12-05T04:09:42.970897Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-05T04:09:43.858Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3vfzbyif52b": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3vfzbyif52b",
+    "cid": "bafyreidzvc2ssfxls4bnq6ekbckxnlhcubreq7hz2w6e7iypc27gmpuy6y",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "I'm at サイエンスホール in  東京 サイエンスホール（東京, 東京都）にいます https://app.foursquare.com/share/checkin/6b138b9756de7752844552c7?s=8ja5NmlsXwsTsMXA1rWm1nZctqM&lang=ja",
+    "createdAt": "2026-12-05T03:57:40.160564Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-05T03:57:40.954Z",
+    "embed": {
+      "external": {
+        "uri": "https://app.foursquare.com/share/checkin/6b138b9756de7752844552c7?s=8ja5NmlsXwsTsMXA1rWm1nZctqM&lang=ja",
+        "title": "jiminy nseries's check in at サイエンスホール",
+        "description": "https://app.foursquare.com/share/checkin/6b138b9756de7752844552c7?s=8ja5NmlsXwsTsMXA1rWm1nZctqM&lang=ja",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreih6raur4sgn2iui64iojkdn5kqw43y6ahjnd7i5rh3p6krmxhmmge"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
     "isRepost": false
   }
 }
