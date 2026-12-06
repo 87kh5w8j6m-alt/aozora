@@ -234621,7 +234621,7 @@
     "createdAt": "2026-12-05T00:16:33.763Z",
     "replyCount": 3,
     "repostCount": 121,
-    "likeCount": 511,
+    "likeCount": 513,
     "indexedAt": "2026-12-05T00:16:40.053Z",
     "embed": {
       "images": [
@@ -235068,8 +235068,8 @@
     "text": "",
     "createdAt": "2026-12-05T21:35:26.979Z",
     "replyCount": 2,
-    "repostCount": 86,
-    "likeCount": 321,
+    "repostCount": 92,
+    "likeCount": 345,
     "indexedAt": "2026-12-05T21:36:12.659Z",
     "embed": {
       "images": [
@@ -235174,6 +235174,84 @@
         "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibydyvfhllu4zpst353kizpwanumzv6kc6sfkl2jz2nicstz2pk5a"
       },
       "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3xqyouwvc24": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3xqyouwvc24",
+    "cid": "bafyreigdecxluhfdl6ll4paa6rnkrsxgsrnqymga7i35ghjec26budt4ni",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "2027年FIA F2フル参戦の山越陽悠「ウゴチュクウやスレイターに勝つことが目標」今週末はダムスに帯同 www.as-web.jp/overseas/138...",
+    "createdAt": "2026-12-06T02:19:31.376Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-06T02:19:33.456Z",
+    "embed": {
+      "external": {
+        "uri": "https://www.as-web.jp/overseas/1380890",
+        "title": "2027年FIA F2フル参戦の山越陽悠「ウゴチュクウやスレイターに勝つことが目標」今週末はダムスに帯同 | 海外レース他 | autosport web",
+        "description": "2026年FIA F3でランキング9位となり、2027年はダムス・ルーカスオイルよりF1直下のFIA",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreib5udvugicgkabzbciz3nnipbqqovzf3sk3xcyxkqbjukn6gs3nnu"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3xpxbvyt22q": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3xpxbvyt22q",
+    "cid": "bafyreic74jnnd2cvy723lfvxzy7i4kxg4wb44ycdsddllqnqeu3yonspl4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "やっとWEC Fujiの写真をアップした www.flickr.com/photos/jimin...",
+    "createdAt": "2026-12-06T02:00:50.437Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-06T02:00:58.758Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreicgzdz6nrjvseqof6czcmpskamlolezmvdmabaqeqjud33j4gcn7e",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreicgzdz6nrjvseqof6czcmpskamlolezmvdmabaqeqjud33j4gcn7e",
+          "alt": "",
+          "aspectRatio": {
+            "height": 3000,
+            "width": 4000
+          }
+        },
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreigzvnqmcqfrzlk33fs3fcktp6vyhr4illoivirkn5etnr2qpa5zpa",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreigzvnqmcqfrzlk33fs3fcktp6vyhr4illoivirkn5etnr2qpa5zpa",
+          "alt": "",
+          "aspectRatio": {
+            "height": 3000,
+            "width": 4000
+          }
+        },
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreifbuos76pk53ezjsua526t5yw5a62mew7d4vsmgpbf42nwvlv3odu",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreifbuos76pk53ezjsua526t5yw5a62mew7d4vsmgpbf42nwvlv3odu",
+          "alt": "",
+          "aspectRatio": {
+            "height": 3000,
+            "width": 4000
+          }
+        },
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreigg4lwtji5cr4ctpbvxorzdyjdsys7uel2tyrjtx7uibsxffudbwi",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreigg4lwtji5cr4ctpbvxorzdyjdsys7uel2tyrjtx7uibsxffudbwi",
+          "alt": "",
+          "aspectRatio": {
+            "height": 3000,
+            "width": 4000
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
     },
     "isRepost": false
   }
