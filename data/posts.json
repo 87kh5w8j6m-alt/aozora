@@ -235069,7 +235069,7 @@
     "createdAt": "2026-12-05T21:35:26.979Z",
     "replyCount": 2,
     "repostCount": 119,
-    "likeCount": 470,
+    "likeCount": 472,
     "indexedAt": "2026-12-05T21:36:12.659Z",
     "embed": {
       "images": [
@@ -235290,6 +235290,44 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-06T07:48:50.053Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3yt7a7x222q": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3yt7a7x222q",
+    "cid": "bafyreidtzrxs57sqqysoiitc6kvfmb7u4ydm3qqyfenfelh5k54jbqtcp4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "Windows CEやSymbian S90、UMPCとずっと夢のモバイルマシンを追っていて今回こそはと毎回思っている flic.kr/p/2sRmmxh",
+    "createdAt": "2026-12-06T12:31:38.112Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-06T12:31:40.454Z",
+    "embed": {
+      "external": {
+        "uri": "https://flic.kr/p/2sRmmxh",
+        "title": "Using Casement to run Windows 11 on  iPhone Duo with Apple Pencil & Magic Keyboard",
+        "description": "",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreih2rrcav2a72nmlsuo3vekszr7fmqd6ekpafrvjtzawvomgn2iswy"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3ysmerbyg2a": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3ysmerbyg2a",
+    "cid": "bafyreidtpphm35mcyy43j7xevxlvx3b42vpglhvxrnjv4roauj7dwaspey",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "F1アブダビGP 決勝レースのお時間。いよいよ今シーズン最終戦！",
+    "createdAt": "2026-12-06T12:21:04.888286Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 2,
+    "indexedAt": "2026-12-06T12:21:05.454Z",
     "embed": null,
     "isRepost": false
   }
