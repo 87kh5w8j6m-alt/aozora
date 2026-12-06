@@ -233556,7 +233556,7 @@
     "createdAt": "2026-11-28T07:11:48.275Z",
     "replyCount": 1,
     "repostCount": 175,
-    "likeCount": 687,
+    "likeCount": 688,
     "indexedAt": "2026-11-28T07:11:55.954Z",
     "embed": {
       "images": [
@@ -234126,7 +234126,7 @@
     "createdAt": "2026-12-01T21:38:51.342Z",
     "replyCount": 1,
     "repostCount": 120,
-    "likeCount": 488,
+    "likeCount": 489,
     "indexedAt": "2026-12-01T21:38:58.053Z",
     "embed": {
       "images": [
@@ -234621,7 +234621,7 @@
     "createdAt": "2026-12-05T00:16:33.763Z",
     "replyCount": 3,
     "repostCount": 121,
-    "likeCount": 505,
+    "likeCount": 507,
     "indexedAt": "2026-12-05T00:16:40.053Z",
     "embed": {
       "images": [
@@ -235068,8 +235068,8 @@
     "text": "",
     "createdAt": "2026-12-05T21:35:26.979Z",
     "replyCount": 1,
-    "repostCount": 55,
-    "likeCount": 210,
+    "repostCount": 74,
+    "likeCount": 282,
     "indexedAt": "2026-12-05T21:36:12.659Z",
     "embed": {
       "images": [
@@ -235137,6 +235137,44 @@
     "likeCount": 0,
     "indexedAt": "2026-12-05T23:04:13.555Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3xklbsirz2d": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3xklbsirz2d",
+    "cid": "bafyreidun4rhgo6j6tyrbotuba3a5afufw37glrjfwah2rueb7mmld34te",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "F1 アブダビGP FP3見る",
+    "createdAt": "2026-12-06T00:24:38.504149Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-06T00:24:39.158Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3xjccuobs2q": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3xjccuobs2q",
+    "cid": "bafyreiei6umn4dl6loqfpsmi5zxjx6pptnbouwupyzb2z5xijxqhszkqqm",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "はてなブログに投稿しました\nmy new gear... Apple Magic Keyboard (USB-C) - Jiminy Nseries jiminynseries.hatenablog.com/entry/2026/1...\n#はてなブログ",
+    "createdAt": "2026-12-06T00:01:44.396Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-06T00:01:46.360Z",
+    "embed": {
+      "external": {
+        "uri": "https://jiminynseries.hatenablog.com/entry/2026/12/06/090122",
+        "title": "my new gear... Apple Magic Keyboard (USB-C) - Jiminy Nseries",
+        "description": "Magic Keyboardを購入しました。iPhone Duoで使用するのでTouch IDなしのモデルです。 2年前にはiPad用のMagic Keyboardを購入しています。 旅行に持っていくときはクルマ移動の場合が多いので重量はそこまで気にならないかな とか言ってましたが、気になります。最近は重たいので旅行に持って行くときはMagic Keyboardを取り外してiPad単体で持ち出すこ...",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibydyvfhllu4zpst353kizpwanumzv6kc6sfkl2jz2nicstz2pk5a"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
     "isRepost": false
   }
 }
