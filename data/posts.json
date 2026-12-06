@@ -234376,8 +234376,8 @@
     "text": "シャンプー🍥\n#らんま2分の1",
     "createdAt": "2026-12-03T11:07:04.112Z",
     "replyCount": 0,
-    "repostCount": 40,
-    "likeCount": 153,
+    "repostCount": 41,
+    "likeCount": 154,
     "indexedAt": "2026-12-03T11:07:08.356Z",
     "embed": {
       "images": [
@@ -234910,7 +234910,7 @@
     "createdAt": "2026-12-05T12:55:25.057Z",
     "replyCount": 0,
     "repostCount": 2,
-    "likeCount": 33,
+    "likeCount": 34,
     "indexedAt": "2026-12-05T12:55:33.753Z",
     "embed": {
       "images": [
@@ -235068,8 +235068,8 @@
     "text": "",
     "createdAt": "2026-12-05T21:35:26.979Z",
     "replyCount": 2,
-    "repostCount": 107,
-    "likeCount": 421,
+    "repostCount": 108,
+    "likeCount": 431,
     "indexedAt": "2026-12-05T21:36:12.659Z",
     "embed": {
       "images": [
@@ -235276,6 +235276,21 @@
       },
       "$type": "app.bsky.embed.external#view"
     },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3ydfk4ivy25": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3ydfk4ivy25",
+    "cid": "bafyreidy5rp7dtywlriltkc63bew3gua7b3fhk7kfqj4eax7m2rldzlbxu",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "F1 アブダビGP 予選見る",
+    "createdAt": "2026-12-06T07:48:49.492670Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-06T07:48:50.053Z",
+    "embed": null,
     "isRepost": false
   }
 }
