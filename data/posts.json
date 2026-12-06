@@ -234377,7 +234377,7 @@
     "createdAt": "2026-12-03T11:07:04.112Z",
     "replyCount": 0,
     "repostCount": 41,
-    "likeCount": 157,
+    "likeCount": 158,
     "indexedAt": "2026-12-03T11:07:08.356Z",
     "embed": {
       "images": [
@@ -234620,8 +234620,8 @@
     "text": "",
     "createdAt": "2026-12-05T00:16:33.763Z",
     "replyCount": 3,
-    "repostCount": 122,
-    "likeCount": 521,
+    "repostCount": 123,
+    "likeCount": 523,
     "indexedAt": "2026-12-05T00:16:40.053Z",
     "embed": {
       "images": [
@@ -235068,8 +235068,8 @@
     "text": "",
     "createdAt": "2026-12-05T21:35:26.979Z",
     "replyCount": 2,
-    "repostCount": 119,
-    "likeCount": 472,
+    "repostCount": 122,
+    "likeCount": 477,
     "indexedAt": "2026-12-05T21:36:12.659Z",
     "embed": {
       "images": [
@@ -235328,6 +235328,21 @@
     "repostCount": 0,
     "likeCount": 2,
     "indexedAt": "2026-12-06T12:21:05.454Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3yuogdbhg2j": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3yuogdbhg2j",
+    "cid": "bafyreifziliqnwuebmprp6gcj5uiwuf3uhrav6aochykqbahygahhjbh4m",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "直近2戦はリアタイしてなかったから久々な気がしている。",
+    "createdAt": "2026-12-06T12:58:00.817578Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-06T12:58:01.753Z",
     "embed": null,
     "isRepost": false
   }
