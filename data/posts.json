@@ -228862,7 +228862,7 @@
     "createdAt": "2026-11-08T22:15:46.705Z",
     "replyCount": 0,
     "repostCount": 143,
-    "likeCount": 619,
+    "likeCount": 620,
     "indexedAt": "2026-11-08T22:15:53.664Z",
     "embed": {
       "images": [
@@ -234126,7 +234126,7 @@
     "createdAt": "2026-12-01T21:38:51.342Z",
     "replyCount": 1,
     "repostCount": 120,
-    "likeCount": 490,
+    "likeCount": 491,
     "indexedAt": "2026-12-01T21:38:58.053Z",
     "embed": {
       "images": [
@@ -234319,7 +234319,7 @@
     "createdAt": "2026-12-02T21:39:26.546Z",
     "replyCount": 0,
     "repostCount": 146,
-    "likeCount": 518,
+    "likeCount": 519,
     "indexedAt": "2026-12-02T21:39:32.064Z",
     "embed": {
       "images": [
@@ -234620,8 +234620,8 @@
     "text": "",
     "createdAt": "2026-12-05T00:16:33.763Z",
     "replyCount": 3,
-    "repostCount": 129,
-    "likeCount": 533,
+    "repostCount": 130,
+    "likeCount": 534,
     "indexedAt": "2026-12-05T00:16:40.053Z",
     "embed": {
       "images": [
@@ -235068,8 +235068,8 @@
     "text": "",
     "createdAt": "2026-12-05T21:35:26.979Z",
     "replyCount": 2,
-    "repostCount": 129,
-    "likeCount": 504,
+    "repostCount": 130,
+    "likeCount": 506,
     "indexedAt": "2026-12-05T21:36:12.659Z",
     "embed": {
       "images": [
@@ -235403,6 +235403,21 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-06T14:33:52.453Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3zsxmyxcj2e": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n3zsxmyxcj2e",
+    "cid": "bafyreif7j4knvsaatmtia7lvfwedsjc3jncdrfse32yvkmsj2lqosfmxnu",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "おはよ",
+    "createdAt": "2026-12-06T22:00:02.377573Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-06T22:00:02.956Z",
     "embed": null,
     "isRepost": false
   }
