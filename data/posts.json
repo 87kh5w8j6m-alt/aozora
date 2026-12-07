@@ -234620,8 +234620,8 @@
     "text": "",
     "createdAt": "2026-12-05T00:16:33.763Z",
     "replyCount": 3,
-    "repostCount": 131,
-    "likeCount": 535,
+    "repostCount": 132,
+    "likeCount": 537,
     "indexedAt": "2026-12-05T00:16:40.053Z",
     "embed": {
       "images": [
@@ -235068,8 +235068,8 @@
     "text": "",
     "createdAt": "2026-12-05T21:35:26.979Z",
     "replyCount": 2,
-    "repostCount": 131,
-    "likeCount": 512,
+    "repostCount": 132,
+    "likeCount": 515,
     "indexedAt": "2026-12-05T21:36:12.659Z",
     "embed": {
       "images": [
@@ -235430,8 +235430,8 @@
     "text": "",
     "createdAt": "2026-12-06T21:41:07.633Z",
     "replyCount": 0,
-    "repostCount": 83,
-    "likeCount": 321,
+    "repostCount": 92,
+    "likeCount": 357,
     "indexedAt": "2026-12-06T21:41:12.556Z",
     "embed": {
       "images": [
@@ -235448,5 +235448,142 @@
       "$type": "app.bsky.embed.images#view"
     },
     "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n42gg2xt4c2a": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n42gg2xt4c2a",
+    "cid": "bafyreidurofu6rnhwjiofvzvtldtfb2aa52rpd27w2vbs5cosmbd3r2wee",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "これはビックリ‼️",
+    "createdAt": "2026-12-07T03:48:08.318Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-07T03:48:09.355Z",
+    "embed": {
+      "record": {
+        "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n42gfe3qe22a",
+        "cid": "bafyreihmbgu5pa4dfsm55lxf4bdldjp4ejd5fifszmjgonou45o7r6zug4",
+        "author": {
+          "did": "did:plc:zmxcnz6t2ktcy3g7x5y4ozvc",
+          "handle": "jiminynseries.bsky.social",
+          "displayName": "じみニー",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+          "associated": {
+            "chat": {
+              "allowIncoming": "following"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "viewer": {
+            "muted": false,
+            "mutedOnlyReposts": false,
+            "mutedOnlyQuoteposts": false,
+            "blockedBy": false
+          },
+          "labels": [],
+          "createdAt": "2023-04-28T15:10:42.311Z"
+        },
+        "value": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-12-07T03:47:44.328Z",
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "description": "岩佐歩夢が、2027年よりトヨタ陣営に加わることが電撃発表された。",
+              "thumb": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreie7ndhohq33vioff4umdqg7lv2ehk6jcd6lx62zk5wafubm4phfq4"
+                },
+                "mimeType": "image/jpeg",
+                "size": 610080
+              },
+              "title": "岩佐歩夢、2027年よりトヨタ陣営電撃加入！　GAZOO Racingが発表「新たなチャレンジができることを⼤変光栄に思います」",
+              "uri": "https://jp.motorsport.com/f1/news/f1-superformula-2027-iwasa-tgr/10881153/?utm_source=RSS"
+            }
+          },
+          "facets": [
+            {
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://jp.motorsport.com/f1/news/f1-superformula-2027-iwasa-tgr/10881153/"
+                }
+              ],
+              "index": {
+                "byteEnd": 194,
+                "byteStart": 161
+              }
+            }
+          ],
+          "langs": [
+            "ja"
+          ],
+          "text": "岩佐歩夢、2027年よりトヨタ陣営電撃加入！　GAZOO Racingが発表「新たなチャレンジができることを⼤変光栄に思います」 jp.motorsport.com/f1/news/f1-s..."
+        },
+        "labels": [],
+        "likeCount": 0,
+        "replyCount": 0,
+        "repostCount": 0,
+        "quoteCount": 1,
+        "indexedAt": "2026-12-07T03:47:48.859Z",
+        "embeds": [
+          {
+            "external": {
+              "uri": "https://jp.motorsport.com/f1/news/f1-superformula-2027-iwasa-tgr/10881153/?utm_source=RSS",
+              "title": "岩佐歩夢、2027年よりトヨタ陣営電撃加入！　GAZOO Racingが発表「新たなチャレンジができることを⼤変光栄に思います」",
+              "description": "岩佐歩夢が、2027年よりトヨタ陣営に加わることが電撃発表された。",
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreie7ndhohq33vioff4umdqg7lv2ehk6jcd6lx62zk5wafubm4phfq4"
+            },
+            "$type": "app.bsky.embed.external#view"
+          }
+        ],
+        "$type": "app.bsky.embed.record#viewRecord"
+      },
+      "$type": "app.bsky.embed.record#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n42gfe3qe22a": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n42gfe3qe22a",
+    "cid": "bafyreihmbgu5pa4dfsm55lxf4bdldjp4ejd5fifszmjgonou45o7r6zug4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "岩佐歩夢、2027年よりトヨタ陣営電撃加入！　GAZOO Racingが発表「新たなチャレンジができることを⼤変光栄に思います」 jp.motorsport.com/f1/news/f1-s...",
+    "createdAt": "2026-12-07T03:47:44.328Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-07T03:47:48.859Z",
+    "embed": {
+      "external": {
+        "uri": "https://jp.motorsport.com/f1/news/f1-superformula-2027-iwasa-tgr/10881153/?utm_source=RSS",
+        "title": "岩佐歩夢、2027年よりトヨタ陣営電撃加入！　GAZOO Racingが発表「新たなチャレンジができることを⼤変光栄に思います」",
+        "description": "岩佐歩夢が、2027年よりトヨタ陣営に加わることが電撃発表された。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreie7ndhohq33vioff4umdqg7lv2ehk6jcd6lx62zk5wafubm4phfq4"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n42g7hiqac2a": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n42g7hiqac2a",
+    "cid": "bafyreiab32zm3n7bmfzwycv5rwamvgnwinhgmgqzut7f54tpbq2v2jtgh4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "お昼ごはんとする",
+    "createdAt": "2026-12-07T03:44:26.573Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-07T03:44:26.955Z",
+    "embed": null,
+    "isRepost": false
   }
 }
