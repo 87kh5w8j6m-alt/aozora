@@ -234126,7 +234126,7 @@
     "createdAt": "2026-12-01T21:38:51.342Z",
     "replyCount": 1,
     "repostCount": 120,
-    "likeCount": 491,
+    "likeCount": 492,
     "indexedAt": "2026-12-01T21:38:58.053Z",
     "embed": {
       "images": [
@@ -234488,7 +234488,7 @@
     "createdAt": "2026-12-03T22:15:39.362Z",
     "replyCount": 0,
     "repostCount": 130,
-    "likeCount": 539,
+    "likeCount": 541,
     "indexedAt": "2026-12-03T22:15:45.062Z",
     "embed": {
       "images": [
@@ -234621,7 +234621,7 @@
     "createdAt": "2026-12-05T00:16:33.763Z",
     "replyCount": 3,
     "repostCount": 135,
-    "likeCount": 542,
+    "likeCount": 543,
     "indexedAt": "2026-12-05T00:16:40.053Z",
     "embed": {
       "images": [
@@ -235069,7 +235069,7 @@
     "createdAt": "2026-12-05T21:35:26.979Z",
     "replyCount": 2,
     "repostCount": 137,
-    "likeCount": 530,
+    "likeCount": 532,
     "indexedAt": "2026-12-05T21:36:12.659Z",
     "embed": {
       "images": [
@@ -235431,7 +235431,7 @@
     "createdAt": "2026-12-06T21:41:07.633Z",
     "replyCount": 0,
     "repostCount": 117,
-    "likeCount": 476,
+    "likeCount": 478,
     "indexedAt": "2026-12-06T21:41:12.556Z",
     "embed": {
       "images": [
@@ -235655,8 +235655,8 @@
     "text": "白玉みかん😇🍊プリパラ✨",
     "createdAt": "2026-12-07T10:13:46.278Z",
     "replyCount": 0,
-    "repostCount": 4,
-    "likeCount": 22,
+    "repostCount": 6,
+    "likeCount": 24,
     "indexedAt": "2026-12-07T10:13:48.458Z",
     "embed": {
       "images": [
@@ -235673,5 +235673,20 @@
       "$type": "app.bsky.embed.images#view"
     },
     "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n44w37ac522b": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n44w37ac522b",
+    "cid": "bafyreifvoahagxb5u4h5ixsrcjtwsz27jjgnmfigdymuwqrllfu2t3ztuq",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "お昼ごはんとする",
+    "createdAt": "2026-12-08T03:33:43.037Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-08T03:33:43.354Z",
+    "embed": null,
+    "isRepost": false
   }
 }
