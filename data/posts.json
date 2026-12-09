@@ -235698,8 +235698,8 @@
     "text": "",
     "createdAt": "2026-12-08T03:13:18.358Z",
     "replyCount": 1,
-    "repostCount": 115,
-    "likeCount": 450,
+    "repostCount": 116,
+    "likeCount": 452,
     "indexedAt": "2026-12-08T03:13:23.558Z",
     "embed": {
       "images": [
@@ -235764,8 +235764,8 @@
     "text": "",
     "createdAt": "2026-12-09T00:44:32.393Z",
     "replyCount": 0,
-    "repostCount": 109,
-    "likeCount": 436,
+    "repostCount": 110,
+    "likeCount": 441,
     "indexedAt": "2026-12-09T00:44:36.956Z",
     "embed": {
       "images": [
@@ -235807,8 +235807,8 @@
     "text": "「プロジェクト・ヘイル・メアリーの主人公が社会的マイノリティだったら、本人の同意なく船に乗せられたことの意味が変わってしまう。だから白人男性でよかった」という意見はなかなか迫力があったな",
     "createdAt": "2026-12-09T08:31:35.022Z",
     "replyCount": 0,
-    "repostCount": 13,
-    "likeCount": 61,
+    "repostCount": 14,
+    "likeCount": 65,
     "indexedAt": "2026-12-09T08:31:35.959Z",
     "embed": null,
     "isRepost": true
@@ -235894,5 +235894,33 @@
     "indexedAt": "2026-12-09T22:02:36.958Z",
     "embed": null,
     "isRepost": false
+  },
+  "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n4biz6i3hk2f": {
+    "uri": "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n4biz6i3hk2f",
+    "cid": "bafyreiaq4ffg4xmpoklh5gvhtykkhwbls6j4khhrxp557vf6g2c6vqavqu",
+    "author": "jyagi.bsky.social",
+    "authorName": "じゃぎ",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
+    "text": "",
+    "createdAt": "2026-12-09T23:23:15.180Z",
+    "replyCount": 0,
+    "repostCount": 35,
+    "likeCount": 96,
+    "indexedAt": "2026-12-09T23:23:21.554Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreigw3hovv5h54owietj6e6ptu4x7wjb7ayr5pvkldxjqorcduqdsfy",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreigw3hovv5h54owietj6e6ptu4x7wjb7ayr5pvkldxjqorcduqdsfy",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1391,
+            "width": 861
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
   }
 }
