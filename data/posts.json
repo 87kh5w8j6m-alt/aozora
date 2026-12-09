@@ -235699,7 +235699,7 @@
     "createdAt": "2026-12-08T03:13:18.358Z",
     "replyCount": 1,
     "repostCount": 113,
-    "likeCount": 442,
+    "likeCount": 443,
     "indexedAt": "2026-12-08T03:13:23.558Z",
     "embed": {
       "images": [
@@ -235742,7 +235742,7 @@
     "createdAt": "2026-12-08T19:23:24.496Z",
     "replyCount": 0,
     "repostCount": 3,
-    "likeCount": 8,
+    "likeCount": 9,
     "indexedAt": "2026-12-08T19:23:31.456Z",
     "embed": {
       "external": {
@@ -235764,8 +235764,8 @@
     "text": "",
     "createdAt": "2026-12-09T00:44:32.393Z",
     "replyCount": 0,
-    "repostCount": 93,
-    "likeCount": 359,
+    "repostCount": 95,
+    "likeCount": 372,
     "indexedAt": "2026-12-09T00:44:36.956Z",
     "embed": {
       "images": [
@@ -235796,6 +235796,73 @@
     "likeCount": 1,
     "indexedAt": "2026-12-09T03:48:36.954Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:spvulenljziqv32kflg3vee6/app.bsky.feed.post/3n47x6qqrhk2q": {
+    "uri": "at://did:plc:spvulenljziqv32kflg3vee6/app.bsky.feed.post/3n47x6qqrhk2q",
+    "cid": "bafyreiaaqvubvkvt3rxeo6dlxavyu5nrujxz7slatobrbbfvx2x6bqpmfy",
+    "author": "yubais.bsky.social",
+    "authorName": "柞刈湯葉（いすかり・ゆば）",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:spvulenljziqv32kflg3vee6/bafkreie5a2jjywaha63ubadpgwuaowsbtmdbdrzzfsqyaa2iblpryyujvi",
+    "text": "「プロジェクト・ヘイル・メアリーの主人公が社会的マイノリティだったら、本人の同意なく船に乗せられたことの意味が変わってしまう。だから白人男性でよかった」という意見はなかなか迫力があったな",
+    "createdAt": "2026-12-09T08:31:35.022Z",
+    "replyCount": 0,
+    "repostCount": 4,
+    "likeCount": 20,
+    "indexedAt": "2026-12-09T08:31:35.959Z",
+    "embed": null,
+    "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n47zmdkm5p2o": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n47zmdkm5p2o",
+    "cid": "bafyreigojhrn7qf7zlco5w22kjudugovcfq2kxvjhzytpmggmvcqe3b4ka",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "#NowPlaying never-ending!! - Run Girls, Run! (Run Girls, World!)",
+    "createdAt": "2026-12-09T09:14:56.055357Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-09T09:14:58.954Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreidnt6qioxytpdxmjznqescrhsewlyvz3d2ybyomw5gw7i5kkvcti4",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreidnt6qioxytpdxmjznqescrhsewlyvz3d2ybyomw5gw7i5kkvcti4",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 600,
+            "width": 600
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n47zagef7s23": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n47zagef7s23",
+    "cid": "bafyreic44f3njhu4xohzfzvmgt7k4gnnso7nrlowxiuytpboee2n5yuuge",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "ブルデーが古巣JDCミラーに復帰。フィッティパルディとポルシェ963でIMSAフル参戦へ www.as-web.jp/sports-car/1...",
+    "createdAt": "2026-12-09T09:08:18.724Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-09T09:08:21.755Z",
+    "embed": {
+      "external": {
+        "uri": "https://www.as-web.jp/sports-car/1382193",
+        "title": "ブルデーが古巣JDCミラーに復帰。フィッティパルディとポルシェ963でIMSAフル参戦へ | ニュース | autosport web",
+        "description": "セバスチャン・ブルデーは、ピエトロ・フィッティパルディとともにJDCミラー・モータースポーツの5号車ポルシェ963のフルシーズンドライバーとして発表され、来季",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreidiiupl6367tidwlai22r5gxo2xsqdsnadr4pkk6bibssauhaflem"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
     "isRepost": false
   }
 }
