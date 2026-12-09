@@ -235699,7 +235699,7 @@
     "createdAt": "2026-12-08T03:13:18.358Z",
     "replyCount": 1,
     "repostCount": 112,
-    "likeCount": 422,
+    "likeCount": 429,
     "indexedAt": "2026-12-08T03:13:23.558Z",
     "embed": {
       "images": [
@@ -235731,5 +235731,28 @@
     "indexedAt": "2026-12-08T21:28:34.953Z",
     "embed": null,
     "isRepost": false
+  },
+  "at://did:plc:zf4pxjsy3ztjrf4zzulug4ob/app.bsky.feed.post/3n46l5eyg6s2j": {
+    "uri": "at://did:plc:zf4pxjsy3ztjrf4zzulug4ob/app.bsky.feed.post/3n46l5eyg6s2j",
+    "cid": "bafyreibatwzbjfgw3iolwpyw6sdrlv63bo65pp2ajtp2o4fyjugb5bkp3y",
+    "author": "sika-sen-be.bsky.social",
+    "authorName": "鹿せんべい",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zf4pxjsy3ztjrf4zzulug4ob/bafkreielafxwx4yvpzyklttcggkov5oigphkqwgci362h3wxxk4xo6f53e",
+    "text": "船の無限に時間を溶かせるサイトと出会ってしまった\nropax-searoad.doorblog.jp/archives/431...",
+    "createdAt": "2026-12-08T19:23:24.496Z",
+    "replyCount": 0,
+    "repostCount": 3,
+    "likeCount": 7,
+    "indexedAt": "2026-12-08T19:23:31.456Z",
+    "embed": {
+      "external": {
+        "uri": "https://ropax-searoad.doorblog.jp/archives/43135115.html",
+        "title": "定期旅客航路一覧（portal） : Sea Road",
+        "description": "個人的に欲しかったので作成。乗船済みの航路については赤字で記載し、既にブログで取り上げた運航会社については会社ごとにリンクを貼る。（レストラン船及び遊覧船、水上バス、観光用渡船については、情報不足なので今のところ割愛）…あくまで個人的備忘録なので役に立つ",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zf4pxjsy3ztjrf4zzulug4ob/bafkreictc77me5hrii7gvywjcgbby3ygoesp44sk7qjyu4ses6jgd4jmta"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": true
   }
 }
