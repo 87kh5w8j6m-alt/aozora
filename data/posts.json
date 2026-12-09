@@ -235698,8 +235698,8 @@
     "text": "",
     "createdAt": "2026-12-08T03:13:18.358Z",
     "replyCount": 1,
-    "repostCount": 114,
-    "likeCount": 449,
+    "repostCount": 115,
+    "likeCount": 450,
     "indexedAt": "2026-12-08T03:13:23.558Z",
     "embed": {
       "images": [
@@ -235764,8 +235764,8 @@
     "text": "",
     "createdAt": "2026-12-09T00:44:32.393Z",
     "replyCount": 0,
-    "repostCount": 108,
-    "likeCount": 433,
+    "repostCount": 109,
+    "likeCount": 436,
     "indexedAt": "2026-12-09T00:44:36.956Z",
     "embed": {
       "images": [
@@ -235807,8 +235807,8 @@
     "text": "「プロジェクト・ヘイル・メアリーの主人公が社会的マイノリティだったら、本人の同意なく船に乗せられたことの意味が変わってしまう。だから白人男性でよかった」という意見はなかなか迫力があったな",
     "createdAt": "2026-12-09T08:31:35.022Z",
     "replyCount": 0,
-    "repostCount": 12,
-    "likeCount": 56,
+    "repostCount": 13,
+    "likeCount": 61,
     "indexedAt": "2026-12-09T08:31:35.959Z",
     "embed": null,
     "isRepost": true
@@ -235877,6 +235877,21 @@
     "repostCount": 0,
     "likeCount": 1,
     "indexedAt": "2026-12-09T21:10:29.660Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4beiybxbf2m": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4beiybxbf2m",
+    "cid": "bafyreid6arl2ejcijtgdimw6xfzrmgc2wc6idahziy7mjfxonukmfvdqvy",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "佐倉綾音 論理×ロンリー 第89回聴取終了",
+    "createdAt": "2026-12-09T22:02:36.420062Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-09T22:02:36.958Z",
     "embed": null,
     "isRepost": false
   }
