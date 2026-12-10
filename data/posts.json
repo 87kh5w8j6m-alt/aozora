@@ -234621,7 +234621,7 @@
     "createdAt": "2026-12-05T00:16:33.763Z",
     "replyCount": 3,
     "repostCount": 135,
-    "likeCount": 544,
+    "likeCount": 545,
     "indexedAt": "2026-12-05T00:16:40.053Z",
     "embed": {
       "images": [
@@ -235069,7 +235069,7 @@
     "createdAt": "2026-12-05T21:35:26.979Z",
     "replyCount": 2,
     "repostCount": 136,
-    "likeCount": 537,
+    "likeCount": 539,
     "indexedAt": "2026-12-05T21:36:12.659Z",
     "embed": {
       "images": [
@@ -235699,7 +235699,7 @@
     "createdAt": "2026-12-08T03:13:18.358Z",
     "replyCount": 1,
     "repostCount": 116,
-    "likeCount": 452,
+    "likeCount": 453,
     "indexedAt": "2026-12-08T03:13:23.558Z",
     "embed": {
       "images": [
@@ -235742,7 +235742,7 @@
     "createdAt": "2026-12-08T19:23:24.496Z",
     "replyCount": 0,
     "repostCount": 3,
-    "likeCount": 9,
+    "likeCount": 10,
     "indexedAt": "2026-12-08T19:23:31.456Z",
     "embed": {
       "external": {
@@ -235765,7 +235765,7 @@
     "createdAt": "2026-12-09T00:44:32.393Z",
     "replyCount": 0,
     "repostCount": 112,
-    "likeCount": 446,
+    "likeCount": 447,
     "indexedAt": "2026-12-09T00:44:36.956Z",
     "embed": {
       "images": [
@@ -235807,8 +235807,8 @@
     "text": "「プロジェクト・ヘイル・メアリーの主人公が社会的マイノリティだったら、本人の同意なく船に乗せられたことの意味が変わってしまう。だから白人男性でよかった」という意見はなかなか迫力があったな",
     "createdAt": "2026-12-09T08:31:35.022Z",
     "replyCount": 0,
-    "repostCount": 16,
-    "likeCount": 74,
+    "repostCount": 17,
+    "likeCount": 76,
     "indexedAt": "2026-12-09T08:31:35.959Z",
     "embed": null,
     "isRepost": true
@@ -235903,9 +235903,9 @@
     "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
     "text": "",
     "createdAt": "2026-12-09T23:23:15.180Z",
-    "replyCount": 0,
-    "repostCount": 64,
-    "likeCount": 240,
+    "replyCount": 1,
+    "repostCount": 72,
+    "likeCount": 270,
     "indexedAt": "2026-12-09T23:23:21.554Z",
     "embed": {
       "images": [
@@ -235922,5 +235922,20 @@
       "$type": "app.bsky.embed.images#view"
     },
     "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4bwtvvvns2m": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4bwtvvvns2m",
+    "cid": "bafyreih7c7ibkybzjhdbabdu3jclhr7xddj5frr2raxbi2v7u2vwwojdjm",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "お昼ごはんとする",
+    "createdAt": "2026-12-10T03:30:50.810Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-10T03:30:51.154Z",
+    "embed": null,
+    "isRepost": false
   }
 }
