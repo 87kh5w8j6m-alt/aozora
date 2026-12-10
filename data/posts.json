@@ -235905,7 +235905,7 @@
     "createdAt": "2026-12-09T23:23:15.180Z",
     "replyCount": 1,
     "repostCount": 100,
-    "likeCount": 401,
+    "likeCount": 402,
     "indexedAt": "2026-12-09T23:23:21.554Z",
     "embed": {
       "images": [
@@ -235935,6 +235935,95 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-10T03:30:51.154Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4dxbtpezs26": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4dxbtpezs26",
+    "cid": "bafyreiedg3ic7uodzfslnggczwq4c7mpibgd5jzhu4ttmrqopmnla6mjui",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "公式発表｜大苦戦アストンマーティン・ホンダ、ジョナサン・ウィートリーを次期チーム代表に任命「チャンピオンという目標に向け共に歩んでいくのが楽しみ」 jp.motorsport.com/f1/news/offi...",
+    "createdAt": "2026-12-10T22:43:57.739Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-10T22:44:01.860Z",
+    "embed": {
+      "external": {
+        "uri": "https://jp.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882065/?utm_source=RSS",
+        "title": "公式発表｜大苦戦アストンマーティン・ホンダ、ジョナサン・ウィートリーを次期チーム代表に任命「チャンピオンという目標に向け共に歩んでいくのが楽しみ」",
+        "description": "アストンマーティンF1の新しいチーム代表が決まった。今年の初めまでアウディのチーム代表を務めていたジョナサン・ウィートリーである。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreiaw7mpc3pbmovnhyhwwskwtxmvoj6xqa47gvb2z7nwfcpb2mlozy4"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n4dtzcqvlk27": {
+    "uri": "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n4dtzcqvlk27",
+    "cid": "bafyreialrtmdg2fozjqn5z3bpxvvu6sqyycsu6o4lb4v3ciligyn2lvqye",
+    "author": "jyagi.bsky.social",
+    "authorName": "じゃぎ",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
+    "text": "",
+    "createdAt": "2026-12-10T21:45:30.300Z",
+    "replyCount": 0,
+    "repostCount": 43,
+    "likeCount": 166,
+    "indexedAt": "2026-12-10T21:45:36.158Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiccax4vm7ggauuppiy6rqrqfeav5iexzlap2x7lpxujtyow4nhlie",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiccax4vm7ggauuppiy6rqrqfeav5iexzlap2x7lpxujtyow4nhlie",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1391,
+            "width": 861
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4dx5pgum226": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4dx5pgum226",
+    "cid": "bafyreiflvezcuxihfdy2vhp44iftnjjk467ubm47s5pxzofzq3uxwr3h4u",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "『FIA WRC1選手権』はチャンピオンシップ選手権になってない？ | \nWRC最高峰ドライバーにスーパーライセンス導入へ。選手権名称やガバナンス体制の変更をFIAが承認 www.as-web.jp/rally/1382736",
+    "createdAt": "2026-12-10T22:41:39.047Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-10T22:41:43.958Z",
+    "embed": {
+      "external": {
+        "uri": "https://www.as-web.jp/rally/1382736",
+        "title": "WRC最高峰ドライバーにスーパーライセンス導入へ。選手権名称やガバナンス体制の変更をFIAが承認 | ニュース | autosport web",
+        "description": "2027年シーズンから導入されるFIA",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreihc25y56sye5lofwe2b5uichhrkna7u6zn7ozzsb7gvmx4iyzcaie"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4dwmfiudr2e": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4dwmfiudr2e",
+    "cid": "bafyreierhrbfhwjufzvvhojw6iytnhcjrg3l7jepekeislbmtrdfuyf7j4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "おはよ",
+    "createdAt": "2026-12-10T22:31:57.434993Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-10T22:31:58.355Z",
     "embed": null,
     "isRepost": false
   }
