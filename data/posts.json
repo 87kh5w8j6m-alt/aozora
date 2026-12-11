@@ -235904,8 +235904,8 @@
     "text": "",
     "createdAt": "2026-12-09T23:23:15.180Z",
     "replyCount": 1,
-    "repostCount": 100,
-    "likeCount": 406,
+    "repostCount": 101,
+    "likeCount": 408,
     "indexedAt": "2026-12-09T23:23:21.554Z",
     "embed": {
       "images": [
@@ -235970,8 +235970,8 @@
     "text": "",
     "createdAt": "2026-12-10T21:45:30.300Z",
     "replyCount": 0,
-    "repostCount": 91,
-    "likeCount": 377,
+    "repostCount": 92,
+    "likeCount": 385,
     "indexedAt": "2026-12-10T21:45:36.158Z",
     "embed": {
       "images": [
@@ -236106,10 +236106,10 @@
           "text": "v1.139.1 を公開しました。\n\nBlueskyの投稿を「画像として共有」できるようになりました！\n\n友だちに送ったり、グループチャットで共有したり、Instagramのストーリーズに載せたりもできます。ダークモードの背景も用意しています。\n\nただし、投稿した人が「ログアウトしたユーザーに自分のアカウントを表示しないようアプリやサイトに求める」を有効にしている場合は、その人の投稿は画像として共有できません。\n\nもし「画像として共有」が表示されない場合は、モバイルアプリを最新版に更新してみてください。"
         },
         "labels": [],
-        "likeCount": 584,
+        "likeCount": 615,
         "replyCount": 1,
-        "repostCount": 463,
-        "quoteCount": 17,
+        "repostCount": 479,
+        "quoteCount": 18,
         "indexedAt": "2026-12-10T22:44:46.066Z",
         "embeds": [
           {
