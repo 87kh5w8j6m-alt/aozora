@@ -235765,7 +235765,7 @@
     "createdAt": "2026-12-09T00:44:32.393Z",
     "replyCount": 0,
     "repostCount": 114,
-    "likeCount": 457,
+    "likeCount": 458,
     "indexedAt": "2026-12-09T00:44:36.956Z",
     "embed": {
       "images": [
@@ -235970,8 +235970,8 @@
     "text": "",
     "createdAt": "2026-12-10T21:45:30.300Z",
     "replyCount": 0,
-    "repostCount": 99,
-    "likeCount": 414,
+    "repostCount": 100,
+    "likeCount": 416,
     "indexedAt": "2026-12-10T21:45:36.158Z",
     "embed": {
       "images": [
@@ -236106,9 +236106,9 @@
           "text": "v1.139.1 を公開しました。\n\nBlueskyの投稿を「画像として共有」できるようになりました！\n\n友だちに送ったり、グループチャットで共有したり、Instagramのストーリーズに載せたりもできます。ダークモードの背景も用意しています。\n\nただし、投稿した人が「ログアウトしたユーザーに自分のアカウントを表示しないようアプリやサイトに求める」を有効にしている場合は、その人の投稿は画像として共有できません。\n\nもし「画像として共有」が表示されない場合は、モバイルアプリを最新版に更新してみてください。"
         },
         "labels": [],
-        "likeCount": 708,
+        "likeCount": 717,
         "replyCount": 1,
-        "repostCount": 517,
+        "repostCount": 523,
         "quoteCount": 22,
         "indexedAt": "2026-12-10T22:44:46.066Z",
         "embeds": [
@@ -236181,6 +236181,157 @@
     "likeCount": 0,
     "indexedAt": "2026-12-11T12:51:42.455Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4fie44zpc2w": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4fie44zpc2w",
+    "cid": "bafyreidr5ryvrxz2reeeqjogtgelkuwa32nom6kstvlfuhyavrl6eiqtne",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "「亡妃の秘宝」なんてアニメで人気が出て、完全新作脚本で劇場版作られる時にいかにもありそうなサブタイトル。夏休みに見に行く冒険活劇っぽいのにとんでもない！なんてものを見せてくれたんだ！\n#薬屋のひとりごと #亡妃の秘宝",
+    "createdAt": "2026-12-11T13:22:07.031Z",
+    "replyCount": 0,
+    "repostCount": 1,
+    "likeCount": 2,
+    "indexedAt": "2026-12-11T13:22:07.558Z",
+    "embed": {
+      "record": {
+        "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4fgnpxula2d",
+        "cid": "bafyreif63fljqtaei6vo7kj5ihxyuhv6xfoo6ffhc5t6b4qqkoabyah2a4",
+        "author": {
+          "did": "did:plc:zmxcnz6t2ktcy3g7x5y4ozvc",
+          "handle": "jiminynseries.bsky.social",
+          "displayName": "じみニー",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+          "associated": {
+            "chat": {
+              "allowIncoming": "following"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "viewer": {
+            "muted": false,
+            "mutedOnlyReposts": false,
+            "mutedOnlyQuoteposts": false,
+            "blockedBy": false
+          },
+          "labels": [],
+          "createdAt": "2023-04-28T15:10:42.311Z"
+        },
+        "value": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-12-11T12:51:41.603595Z",
+          "facets": [
+            {
+              "$type": "app.bsky.richtext.facet",
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#tag",
+                  "tag": "薬屋のひとりごと"
+                }
+              ],
+              "index": {
+                "$type": "app.bsky.richtext.facet#byteSlice",
+                "byteEnd": 261,
+                "byteStart": 236
+              }
+            },
+            {
+              "$type": "app.bsky.richtext.facet",
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#tag",
+                  "tag": "亡妃の秘宝"
+                }
+              ],
+              "index": {
+                "$type": "app.bsky.richtext.facet#byteSlice",
+                "byteEnd": 278,
+                "byteStart": 262
+              }
+            }
+          ],
+          "langs": [
+            "ja"
+          ],
+          "text": "劇場版 薬屋のひとりごと 亡妃の秘宝 観た。脚本：柿原優子 おはなしがお話だけに面白かったというのは憚られるが見事だった。あとはにゃーんがにゃーんでにゃーん（猫猫\n#薬屋のひとりごと #亡妃の秘宝",
+          "via": "skythrow"
+        },
+        "labels": [],
+        "likeCount": 0,
+        "replyCount": 0,
+        "repostCount": 0,
+        "quoteCount": 1,
+        "indexedAt": "2026-12-11T12:51:42.455Z",
+        "embeds": [],
+        "$type": "app.bsky.embed.record#viewRecord"
+      },
+      "$type": "app.bsky.embed.record#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4fheepkos2w": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4fheepkos2w",
+    "cid": "bafyreigjhnc4nc3c7id4da34wcw4j7xv774mmbzymvu4lbfc6m4idpy3ru",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "なんでかんでもオレカじゃん",
+    "createdAt": "2026-12-11T13:04:22.288Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-11T13:04:24.156Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4fhdrhrmc2w": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4fhdrhrmc2w",
+    "cid": "bafyreiclylfzmssdxy265nf56dfm4hoz5vgszhgytahi4qdw7wsniwzkmq",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "FIA F2とFIA F3、2027年よりオレカがエンジン供給開始と突如発表。メカクロームに別れ www.as-web.jp/overseas/138...",
+    "createdAt": "2026-12-11T13:04:02.109Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-11T13:04:06.055Z",
+    "embed": {
+      "external": {
+        "uri": "https://www.as-web.jp/overseas/1382996",
+        "title": "FIA F2とFIA F3、2027年よりオレカがエンジン供給開始と突如発表。メカクロームに別れ | 海外レース他 | autosport web",
+        "description": "FIA F2とFIA F3は12月11日、2027年よりオレカを両カテゴリーのエンジンサプライヤーに任命したと明らかにした。契約は「今後数年間」となる。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreigdfzx66lhbzfe3gfdmhwagslupopbhfho2cg2v23t57xkikepjnq"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4fh6wzfec2w": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4fh6wzfec2w",
+    "cid": "bafyreidriwn5mbnxafvnlx2vciwlefe5babljezqr6ek4axwqmvembjo54",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "JAL、モバイルバッテリーの持ち込み制限強化へ　“容量上限引き下げ”判断の経緯 www.itmedia.co.jp/news/article...",
+    "createdAt": "2026-12-11T13:01:20.156Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-11T13:01:23.254Z",
+    "embed": {
+      "external": {
+        "uri": "https://www.itmedia.co.jp/news/article/2612/11/2000003968/",
+        "title": "JAL、モバイルバッテリーの持ち込み制限強化へ　“容量上限引き下げ”判断の経緯",
+        "description": "日本航空（JAL）は12月9日、機内に持ち込めるモバイルバッテリーの容量上限を、2027年1月1日搭乗分から100Wh以下に引き下げると発表した。年をまたいで旅行する場合、往路と復路で上限が変わる。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreigulffbayhepry5natgy7i4z2ycwfivmscuvlznt4u6znxavyzfdy"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
     "isRepost": false
   }
 }
