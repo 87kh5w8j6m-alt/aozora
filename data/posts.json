@@ -227457,8 +227457,8 @@
     "text": "",
     "createdAt": "2026-11-03T00:55:33.618Z",
     "replyCount": 0,
-    "repostCount": 152,
-    "likeCount": 607,
+    "repostCount": 153,
+    "likeCount": 608,
     "indexedAt": "2026-11-03T00:55:43.567Z",
     "embed": {
       "images": [
@@ -228166,8 +228166,8 @@
     "text": "",
     "createdAt": "2026-11-07T01:24:49.985Z",
     "replyCount": 1,
-    "repostCount": 133,
-    "likeCount": 483,
+    "repostCount": 134,
+    "likeCount": 484,
     "indexedAt": "2026-11-07T01:24:55.765Z",
     "embed": {
       "images": [
@@ -233999,8 +233999,8 @@
     "text": "",
     "createdAt": "2026-11-30T22:18:35.449Z",
     "replyCount": 0,
-    "repostCount": 112,
-    "likeCount": 433,
+    "repostCount": 113,
+    "likeCount": 434,
     "indexedAt": "2026-11-30T22:18:40.659Z",
     "embed": {
       "images": [
@@ -235764,8 +235764,8 @@
     "text": "",
     "createdAt": "2026-12-09T00:44:32.393Z",
     "replyCount": 0,
-    "repostCount": 113,
-    "likeCount": 456,
+    "repostCount": 114,
+    "likeCount": 457,
     "indexedAt": "2026-12-09T00:44:36.956Z",
     "embed": {
       "images": [
@@ -235904,8 +235904,8 @@
     "text": "",
     "createdAt": "2026-12-09T23:23:15.180Z",
     "replyCount": 1,
-    "repostCount": 101,
-    "likeCount": 408,
+    "repostCount": 102,
+    "likeCount": 410,
     "indexedAt": "2026-12-09T23:23:21.554Z",
     "embed": {
       "images": [
@@ -235970,8 +235970,8 @@
     "text": "",
     "createdAt": "2026-12-10T21:45:30.300Z",
     "replyCount": 0,
-    "repostCount": 92,
-    "likeCount": 385,
+    "repostCount": 96,
+    "likeCount": 395,
     "indexedAt": "2026-12-10T21:45:36.158Z",
     "embed": {
       "images": [
@@ -236106,10 +236106,10 @@
           "text": "v1.139.1 を公開しました。\n\nBlueskyの投稿を「画像として共有」できるようになりました！\n\n友だちに送ったり、グループチャットで共有したり、Instagramのストーリーズに載せたりもできます。ダークモードの背景も用意しています。\n\nただし、投稿した人が「ログアウトしたユーザーに自分のアカウントを表示しないようアプリやサイトに求める」を有効にしている場合は、その人の投稿は画像として共有できません。\n\nもし「画像として共有」が表示されない場合は、モバイルアプリを最新版に更新してみてください。"
         },
         "labels": [],
-        "likeCount": 615,
+        "likeCount": 644,
         "replyCount": 1,
-        "repostCount": 479,
-        "quoteCount": 18,
+        "repostCount": 490,
+        "quoteCount": 20,
         "indexedAt": "2026-12-10T22:44:46.066Z",
         "embeds": [
           {
@@ -236143,6 +236143,29 @@
     "likeCount": 0,
     "indexedAt": "2026-12-11T03:30:43.058Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4ezpz3lpk2i": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4ezpz3lpk2i",
+    "cid": "bafyreidgmwqnqdwx5v37qkgir6s7jlcdzybb7fi4rrr4eadysp3s2nhkne",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "プロジェクト・ラリー・ワンがニューマシンを実戦投入。来季WRC参戦へ向け「非常に満足。高い信頼性の証明ができた」 www.as-web.jp/rally/1382944 マシン名は『プロジェクト・ラリー・ワン・ラリー1』だった。| ややこしいなあ",
+    "createdAt": "2026-12-11T09:00:20.367Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-11T09:00:24.257Z",
+    "embed": {
+      "external": {
+        "uri": "https://www.as-web.jp/rally/1382944",
+        "title": "プロジェクト・ラリー・ワンがニューマシンを実戦投入。来季WRC参戦へ向け「非常に満足。高い信頼性の証明ができた」 | ニュース | autosport web",
+        "description": "11月28～29日にベルギーで行われたスパ・ラリーで、2027年WRCの最高峰クラス『FIA",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreiejz2xh4gpgogs6jdeaaib64to63s4fan6r23v3rfslulctguizhu"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
     "isRepost": false
   }
 }
