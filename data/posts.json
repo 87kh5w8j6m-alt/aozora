@@ -235971,7 +235971,7 @@
     "createdAt": "2026-12-10T21:45:30.300Z",
     "replyCount": 0,
     "repostCount": 103,
-    "likeCount": 434,
+    "likeCount": 435,
     "indexedAt": "2026-12-10T21:45:36.158Z",
     "embed": {
       "images": [
@@ -236106,7 +236106,7 @@
           "text": "v1.139.1 を公開しました。\n\nBlueskyの投稿を「画像として共有」できるようになりました！\n\n友だちに送ったり、グループチャットで共有したり、Instagramのストーリーズに載せたりもできます。ダークモードの背景も用意しています。\n\nただし、投稿した人が「ログアウトしたユーザーに自分のアカウントを表示しないようアプリやサイトに求める」を有効にしている場合は、その人の投稿は画像として共有できません。\n\nもし「画像として共有」が表示されない場合は、モバイルアプリを最新版に更新してみてください。"
         },
         "labels": [],
-        "likeCount": 735,
+        "likeCount": 737,
         "replyCount": 1,
         "repostCount": 533,
         "quoteCount": 23,
@@ -236332,6 +236332,21 @@
       },
       "$type": "app.bsky.embed.external#view"
     },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4ghlg2fld2u": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4ghlg2fld2u",
+    "cid": "bafyreig4uhxfa7av2coynelid2eo3uenmjfgsvl3jffp7x5zg7mwahgyqy",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "おはよ",
+    "createdAt": "2026-12-11T22:40:57.840648Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-11T22:40:58.454Z",
+    "embed": null,
     "isRepost": false
   }
 }
