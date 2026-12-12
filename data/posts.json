@@ -234621,7 +234621,7 @@
     "createdAt": "2026-12-05T00:16:33.763Z",
     "replyCount": 3,
     "repostCount": 135,
-    "likeCount": 546,
+    "likeCount": 547,
     "indexedAt": "2026-12-05T00:16:40.053Z",
     "embed": {
       "images": [
@@ -235069,7 +235069,7 @@
     "createdAt": "2026-12-05T21:35:26.979Z",
     "replyCount": 2,
     "repostCount": 137,
-    "likeCount": 542,
+    "likeCount": 543,
     "indexedAt": "2026-12-05T21:36:12.659Z",
     "embed": {
       "images": [
@@ -235431,7 +235431,7 @@
     "createdAt": "2026-12-06T21:41:07.633Z",
     "replyCount": 0,
     "repostCount": 117,
-    "likeCount": 490,
+    "likeCount": 491,
     "indexedAt": "2026-12-06T21:41:12.556Z",
     "embed": {
       "images": [
@@ -235699,7 +235699,7 @@
     "createdAt": "2026-12-08T03:13:18.358Z",
     "replyCount": 1,
     "repostCount": 116,
-    "likeCount": 456,
+    "likeCount": 457,
     "indexedAt": "2026-12-08T03:13:23.558Z",
     "embed": {
       "images": [
@@ -235765,7 +235765,7 @@
     "createdAt": "2026-12-09T00:44:32.393Z",
     "replyCount": 0,
     "repostCount": 114,
-    "likeCount": 462,
+    "likeCount": 463,
     "indexedAt": "2026-12-09T00:44:36.956Z",
     "embed": {
       "images": [
@@ -235905,7 +235905,7 @@
     "createdAt": "2026-12-09T23:23:15.180Z",
     "replyCount": 1,
     "repostCount": 105,
-    "likeCount": 417,
+    "likeCount": 418,
     "indexedAt": "2026-12-09T23:23:21.554Z",
     "embed": {
       "images": [
@@ -235971,7 +235971,7 @@
     "createdAt": "2026-12-10T21:45:30.300Z",
     "replyCount": 0,
     "repostCount": 105,
-    "likeCount": 448,
+    "likeCount": 449,
     "indexedAt": "2026-12-10T21:45:36.158Z",
     "embed": {
       "images": [
@@ -236106,7 +236106,7 @@
           "text": "v1.139.1 を公開しました。\n\nBlueskyの投稿を「画像として共有」できるようになりました！\n\n友だちに送ったり、グループチャットで共有したり、Instagramのストーリーズに載せたりもできます。ダークモードの背景も用意しています。\n\nただし、投稿した人が「ログアウトしたユーザーに自分のアカウントを表示しないようアプリやサイトに求める」を有効にしている場合は、その人の投稿は画像として共有できません。\n\nもし「画像として共有」が表示されない場合は、モバイルアプリを最新版に更新してみてください。"
         },
         "labels": [],
-        "likeCount": 751,
+        "likeCount": 753,
         "replyCount": 1,
         "repostCount": 541,
         "quoteCount": 24,
@@ -236373,8 +236373,8 @@
     "text": "",
     "createdAt": "2026-12-12T05:28:54.263Z",
     "replyCount": 0,
-    "repostCount": 87,
-    "likeCount": 330,
+    "repostCount": 89,
+    "likeCount": 353,
     "indexedAt": "2026-12-12T05:28:59.758Z",
     "embed": {
       "images": [
