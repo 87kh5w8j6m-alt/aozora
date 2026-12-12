@@ -235765,7 +235765,7 @@
     "createdAt": "2026-12-09T00:44:32.393Z",
     "replyCount": 0,
     "repostCount": 114,
-    "likeCount": 463,
+    "likeCount": 464,
     "indexedAt": "2026-12-09T00:44:36.956Z",
     "embed": {
       "images": [
@@ -236373,8 +236373,8 @@
     "text": "",
     "createdAt": "2026-12-12T05:28:54.263Z",
     "replyCount": 0,
-    "repostCount": 89,
-    "likeCount": 353,
+    "repostCount": 94,
+    "likeCount": 382,
     "indexedAt": "2026-12-12T05:28:59.758Z",
     "embed": {
       "images": [
@@ -236450,6 +236450,35 @@
     "likeCount": 0,
     "indexedAt": "2026-12-12T08:56:38.356Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4htybvybn2r": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4htybvybn2r",
+    "cid": "bafyreidvkp4sywucj7lmhe6k73lnnu5v3emcuu6jeipqgm22ojzqhmdata",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "#NowPlaying COMETIC SILHOUETTE - メルティックスター (芹澤優, 若井友希, 森嶋優花) (キラッとプリ☆チャン♪ミュージックコレクション [Disc 1])",
+    "createdAt": "2026-12-12T11:55:34.154088Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-12T11:55:35.257Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreidiyntxvvsy5uak263wor53bs4hpd3kw7yl3soy7cb7nwvxl4d7v4",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreidiyntxvvsy5uak263wor53bs4hpd3kw7yl3soy7cb7nwvxl4d7v4",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 799,
+            "width": 800
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
     "isRepost": false
   }
 }
