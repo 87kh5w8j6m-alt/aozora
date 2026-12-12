@@ -235971,7 +235971,7 @@
     "createdAt": "2026-12-10T21:45:30.300Z",
     "replyCount": 0,
     "repostCount": 105,
-    "likeCount": 446,
+    "likeCount": 447,
     "indexedAt": "2026-12-10T21:45:36.158Z",
     "embed": {
       "images": [
@@ -236361,6 +236361,64 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-11T23:08:39.554Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n4h6eu5b7c2o": {
+    "uri": "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n4h6eu5b7c2o",
+    "cid": "bafyreic2rdu7czwsz2jw5bdy3ntth5bam3yy3dgadiqwxwsxegeh2bsr7y",
+    "author": "jyagi.bsky.social",
+    "authorName": "じゃぎ",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
+    "text": "",
+    "createdAt": "2026-12-12T05:28:54.263Z",
+    "replyCount": 0,
+    "repostCount": 60,
+    "likeCount": 224,
+    "indexedAt": "2026-12-12T05:28:59.758Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreicswb7zftxgf4kzfjd77qwne2hhmz2zasxoprtf4crthfkzegshfu",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreicswb7zftxgf4kzfjd77qwne2hhmz2zasxoprtf4crthfkzegshfu",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1391,
+            "width": 861
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4hewqq7fu25": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4hewqq7fu25",
+    "cid": "bafyreicxlgwnz53fuxlarnpu4iuncisywbztx7c5zhdff56la7anx7wdne",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "ちょうどいい時間の回があったので2日続けて映画鑑賞。テレビシリーズ見られなくなってきているので映画はいいね。",
+    "createdAt": "2026-12-12T07:26:16.435666Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-12T07:26:17.160Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4hevco6cd2h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4hevco6cd2h",
+    "cid": "bafyreifrhvfoouf2u5vmht4qizmww4fa2io7bbj7uyrhungwjqewvtvz6q",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "魔法使いの夜 観た。序盤のゆっくりの導入結構好きよ。その後のアクションとメリハリ効いてて。",
+    "createdAt": "2026-12-12T07:25:28.047198Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-12T07:25:28.956Z",
     "embed": null,
     "isRepost": false
   }
