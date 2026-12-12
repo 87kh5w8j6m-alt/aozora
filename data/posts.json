@@ -236373,8 +236373,8 @@
     "text": "",
     "createdAt": "2026-12-12T05:28:54.263Z",
     "replyCount": 0,
-    "repostCount": 71,
-    "likeCount": 266,
+    "repostCount": 82,
+    "likeCount": 300,
     "indexedAt": "2026-12-12T05:28:59.758Z",
     "embed": {
       "images": [
@@ -236419,6 +236419,36 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-12T07:25:28.956Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4hlyrthhb2d": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4hlyrthhb2d",
+    "cid": "bafyreie7ow3t5t2p2h5ycyb6m3lzp4m4bn5iilblsm6rqmmqu4nsbimre4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "喫茶店入るほどの余裕はないけど、早くきちゃいましたというには早すぎる微妙な時間に到着してしまって待ちぼうけ",
+    "createdAt": "2026-12-12T09:32:40.769813Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-12T09:32:41.756Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4hjycopgn2o": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4hjycopgn2o",
+    "cid": "bafyreie2wtkorsb5phsmlk4hbejgp2ak2qcd2bylnsjfntztzrjsnhio6u",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "めいしゃしゃんいってー、映画みてー、忘年会",
+    "createdAt": "2026-12-12T08:56:37.488267Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-12T08:56:38.356Z",
     "embed": null,
     "isRepost": false
   }
