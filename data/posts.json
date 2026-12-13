@@ -236108,7 +236108,7 @@
         "labels": [],
         "likeCount": 760,
         "replyCount": 1,
-        "repostCount": 543,
+        "repostCount": 544,
         "quoteCount": 25,
         "indexedAt": "2026-12-10T22:44:46.066Z",
         "embeds": [
@@ -236374,7 +236374,7 @@
     "createdAt": "2026-12-12T05:28:54.263Z",
     "replyCount": 1,
     "repostCount": 124,
-    "likeCount": 503,
+    "likeCount": 506,
     "indexedAt": "2026-12-12T05:28:59.758Z",
     "embed": {
       "images": [
@@ -236508,6 +236508,21 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-12T21:02:59.058Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4j7s4pw3s2r": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4j7s4pw3s2r",
+    "cid": "bafyreihlenuwpmzul4tf3ulwvyx435n53wlwdtbuth7kuepjzpxi2qekca",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "にゃんpayにログインできないの、入力している情報が間違っているだけだった。「合ってるはずなのに！」の思い込みはよくない",
+    "createdAt": "2026-12-13T00:59:32.691Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-13T00:59:33.557Z",
     "embed": null,
     "isRepost": false
   }
