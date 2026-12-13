@@ -235699,7 +235699,7 @@
     "createdAt": "2026-12-08T03:13:18.358Z",
     "replyCount": 1,
     "repostCount": 120,
-    "likeCount": 474,
+    "likeCount": 475,
     "indexedAt": "2026-12-08T03:13:23.558Z",
     "embed": {
       "images": [
@@ -236373,8 +236373,8 @@
     "text": "",
     "createdAt": "2026-12-12T05:28:54.263Z",
     "replyCount": 1,
-    "repostCount": 129,
-    "likeCount": 532,
+    "repostCount": 130,
+    "likeCount": 534,
     "indexedAt": "2026-12-12T05:28:59.758Z",
     "embed": {
       "images": [
@@ -236549,9 +236549,9 @@
     "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:omfauww5bv5go3t3pksc434x/bafkreih4p5vwibicysot2vod2tpldeg2f4hd5tf4jqsesjdsfve3col4p4",
     "text": "本日のCOMITIA158会場内で発生した事案について\n\nwww.comitia.co.jp/pdf/158_noti...\n\n(A)",
     "createdAt": "2026-12-13T07:30:19.254Z",
-    "replyCount": 3,
-    "repostCount": 2340,
-    "likeCount": 1521,
+    "replyCount": 4,
+    "repostCount": 2343,
+    "likeCount": 1527,
     "indexedAt": "2026-12-13T07:30:22.356Z",
     "embed": {
       "images": [
@@ -236704,7 +236704,7 @@
     "createdAt": "2026-12-13T09:43:04.669Z",
     "replyCount": 1,
     "repostCount": 133,
-    "likeCount": 500,
+    "likeCount": 511,
     "indexedAt": "2026-12-13T09:43:12.857Z",
     "embed": {
       "images": [
@@ -236777,6 +236777,21 @@
       ],
       "$type": "app.bsky.embed.images#view"
     },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4lf3hbsi72h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4lf3hbsi72h",
+    "cid": "bafyreifynbtjycqto4idjgxrm73mdcstxqdbalopfw2aooiskdrh4qiava",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "おはよ",
+    "createdAt": "2026-12-13T21:39:33.491306Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-13T21:39:34.260Z",
+    "embed": null,
     "isRepost": false
   }
 }
