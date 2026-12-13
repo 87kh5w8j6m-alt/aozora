@@ -236108,7 +236108,7 @@
         "labels": [],
         "likeCount": 762,
         "replyCount": 1,
-        "repostCount": 545,
+        "repostCount": 546,
         "quoteCount": 25,
         "indexedAt": "2026-12-10T22:44:46.066Z",
         "embeds": [
@@ -236373,8 +236373,8 @@
     "text": "",
     "createdAt": "2026-12-12T05:28:54.263Z",
     "replyCount": 1,
-    "repostCount": 125,
-    "likeCount": 520,
+    "repostCount": 126,
+    "likeCount": 521,
     "indexedAt": "2026-12-12T05:28:59.758Z",
     "embed": {
       "images": [
@@ -236540,5 +236540,33 @@
     "indexedAt": "2026-12-13T07:40:27.956Z",
     "embed": null,
     "isRepost": false
+  },
+  "at://did:plc:omfauww5bv5go3t3pksc434x/app.bsky.feed.post/3n4jvmv4i3k27": {
+    "uri": "at://did:plc:omfauww5bv5go3t3pksc434x/app.bsky.feed.post/3n4jvmv4i3k27",
+    "cid": "bafyreiczr3v3isozr7bsqf5fnedhwgkqxtefnif26c5akk6r3mvpr2e4ve",
+    "author": "comitia.co.jp",
+    "authorName": "コミティア実行委員会",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:omfauww5bv5go3t3pksc434x/bafkreih4p5vwibicysot2vod2tpldeg2f4hd5tf4jqsesjdsfve3col4p4",
+    "text": "本日のCOMITIA158会場内で発生した事案について\n\nwww.comitia.co.jp/pdf/158_noti...\n\n(A)",
+    "createdAt": "2026-12-13T07:30:19.254Z",
+    "replyCount": 3,
+    "repostCount": 1231,
+    "likeCount": 707,
+    "indexedAt": "2026-12-13T07:30:22.356Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:omfauww5bv5go3t3pksc434x/bafkreibrgvil2hdtq4cxtsdpz5ly5iyfzzrpl6haoazpgky4x2mgulhlvq",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:omfauww5bv5go3t3pksc434x/bafkreibrgvil2hdtq4cxtsdpz5ly5iyfzzrpl6haoazpgky4x2mgulhlvq",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1754,
+            "width": 1240
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
   }
 }
