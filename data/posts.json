@@ -235765,7 +235765,7 @@
     "createdAt": "2026-12-09T00:44:32.393Z",
     "replyCount": 0,
     "repostCount": 115,
-    "likeCount": 465,
+    "likeCount": 466,
     "indexedAt": "2026-12-09T00:44:36.956Z",
     "embed": {
       "images": [
@@ -235905,7 +235905,7 @@
     "createdAt": "2026-12-09T23:23:15.180Z",
     "replyCount": 1,
     "repostCount": 106,
-    "likeCount": 419,
+    "likeCount": 420,
     "indexedAt": "2026-12-09T23:23:21.554Z",
     "embed": {
       "images": [
@@ -235971,7 +235971,7 @@
     "createdAt": "2026-12-10T21:45:30.300Z",
     "replyCount": 0,
     "repostCount": 106,
-    "likeCount": 452,
+    "likeCount": 453,
     "indexedAt": "2026-12-10T21:45:36.158Z",
     "embed": {
       "images": [
@@ -236106,7 +236106,7 @@
           "text": "v1.139.1 を公開しました。\n\nBlueskyの投稿を「画像として共有」できるようになりました！\n\n友だちに送ったり、グループチャットで共有したり、Instagramのストーリーズに載せたりもできます。ダークモードの背景も用意しています。\n\nただし、投稿した人が「ログアウトしたユーザーに自分のアカウントを表示しないようアプリやサイトに求める」を有効にしている場合は、その人の投稿は画像として共有できません。\n\nもし「画像として共有」が表示されない場合は、モバイルアプリを最新版に更新してみてください。"
         },
         "labels": [],
-        "likeCount": 762,
+        "likeCount": 763,
         "replyCount": 1,
         "repostCount": 546,
         "quoteCount": 25,
@@ -236373,8 +236373,8 @@
     "text": "",
     "createdAt": "2026-12-12T05:28:54.263Z",
     "replyCount": 1,
-    "repostCount": 126,
-    "likeCount": 521,
+    "repostCount": 128,
+    "likeCount": 523,
     "indexedAt": "2026-12-12T05:28:59.758Z",
     "embed": {
       "images": [
@@ -236550,8 +236550,8 @@
     "text": "本日のCOMITIA158会場内で発生した事案について\n\nwww.comitia.co.jp/pdf/158_noti...\n\n(A)",
     "createdAt": "2026-12-13T07:30:19.254Z",
     "replyCount": 3,
-    "repostCount": 1231,
-    "likeCount": 707,
+    "repostCount": 1657,
+    "likeCount": 955,
     "indexedAt": "2026-12-13T07:30:22.356Z",
     "embed": {
       "images": [
@@ -236562,6 +236562,34 @@
           "aspectRatio": {
             "height": 1754,
             "width": 1240
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:ticu3uc4iqldidhpv67nqjsg/app.bsky.feed.post/3n4jypnsmw22o": {
+    "uri": "at://did:plc:ticu3uc4iqldidhpv67nqjsg/app.bsky.feed.post/3n4jypnsmw22o",
+    "cid": "bafyreidghvpzryrb35c2uxkgmo2hcdn5j6k764exom3urxft6az74p3go4",
+    "author": "bknkn.bsky.social",
+    "authorName": "きなこな",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ticu3uc4iqldidhpv67nqjsg/bafkreif7rwmle2eo2tqv3bl37osbddduur5wso5uxcm7bhimxftrmznfh4",
+    "text": "おとめちゃんらぶゆ〜〜〜❣️❣️❣️",
+    "createdAt": "2026-12-13T08:25:33.469Z",
+    "replyCount": 0,
+    "repostCount": 9,
+    "likeCount": 18,
+    "indexedAt": "2026-12-13T08:25:39.757Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:ticu3uc4iqldidhpv67nqjsg/bafkreifkjnmkkwr3cwvoidntg4hozdjil37lvwrbmxf7uqtogipmdpltbm",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:ticu3uc4iqldidhpv67nqjsg/bafkreifkjnmkkwr3cwvoidntg4hozdjil37lvwrbmxf7uqtogipmdpltbm",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1107,
+            "width": 750
           }
         }
       ],
