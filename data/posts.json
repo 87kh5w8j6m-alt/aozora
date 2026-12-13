@@ -236525,5 +236525,20 @@
     "indexedAt": "2026-12-13T00:59:33.557Z",
     "embed": null,
     "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4jw6zkhd32h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4jw6zkhd32h",
+    "cid": "bafyreigxwqpzy5vxqwimpybvinfloxutethmlakey2clpwddy3x4jcikya",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "加湿器を投入",
+    "createdAt": "2026-12-13T07:40:27.429546Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-13T07:40:27.956Z",
+    "embed": null,
+    "isRepost": false
   }
 }
