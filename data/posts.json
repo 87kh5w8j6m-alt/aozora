@@ -235069,7 +235069,7 @@
     "createdAt": "2026-12-05T21:35:26.979Z",
     "replyCount": 2,
     "repostCount": 137,
-    "likeCount": 543,
+    "likeCount": 544,
     "indexedAt": "2026-12-05T21:36:12.659Z",
     "embed": {
       "images": [
@@ -235431,7 +235431,7 @@
     "createdAt": "2026-12-06T21:41:07.633Z",
     "replyCount": 0,
     "repostCount": 117,
-    "likeCount": 491,
+    "likeCount": 492,
     "indexedAt": "2026-12-06T21:41:12.556Z",
     "embed": {
       "images": [
@@ -236106,9 +236106,9 @@
           "text": "v1.139.1 を公開しました。\n\nBlueskyの投稿を「画像として共有」できるようになりました！\n\n友だちに送ったり、グループチャットで共有したり、Instagramのストーリーズに載せたりもできます。ダークモードの背景も用意しています。\n\nただし、投稿した人が「ログアウトしたユーザーに自分のアカウントを表示しないようアプリやサイトに求める」を有効にしている場合は、その人の投稿は画像として共有できません。\n\nもし「画像として共有」が表示されない場合は、モバイルアプリを最新版に更新してみてください。"
         },
         "labels": [],
-        "likeCount": 764,
+        "likeCount": 766,
         "replyCount": 1,
-        "repostCount": 546,
+        "repostCount": 545,
         "quoteCount": 25,
         "indexedAt": "2026-12-10T22:44:46.066Z",
         "embeds": [
@@ -236374,7 +236374,7 @@
     "createdAt": "2026-12-12T05:28:54.263Z",
     "replyCount": 1,
     "repostCount": 129,
-    "likeCount": 527,
+    "likeCount": 529,
     "indexedAt": "2026-12-12T05:28:59.758Z",
     "embed": {
       "images": [
@@ -236550,8 +236550,8 @@
     "text": "本日のCOMITIA158会場内で発生した事案について\n\nwww.comitia.co.jp/pdf/158_noti...\n\n(A)",
     "createdAt": "2026-12-13T07:30:19.254Z",
     "replyCount": 3,
-    "repostCount": 2239,
-    "likeCount": 1410,
+    "repostCount": 2297,
+    "likeCount": 1457,
     "indexedAt": "2026-12-13T07:30:22.356Z",
     "embed": {
       "images": [
@@ -236692,6 +236692,91 @@
     "likeCount": 0,
     "indexedAt": "2026-12-13T12:57:05.155Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n4k52bjhss2a": {
+    "uri": "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n4k52bjhss2a",
+    "cid": "bafyreibb4666522r2tpriimp6rxymjned2sttu5jzunx6g2gf4hfavngsu",
+    "author": "jyagi.bsky.social",
+    "authorName": "じゃぎ",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
+    "text": "",
+    "createdAt": "2026-12-13T09:43:04.669Z",
+    "replyCount": 1,
+    "repostCount": 111,
+    "likeCount": 385,
+    "indexedAt": "2026-12-13T09:43:12.857Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreif5uzlyhx2ve6pmegycwasfc7rfo6lcw7k5dtivg6jvd5lsrhpwte",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreif5uzlyhx2ve6pmegycwasfc7rfo6lcw7k5dtivg6jvd5lsrhpwte",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1391,
+            "width": 861
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:qriukts3uada7wlvdc6ef66s/app.bsky.feed.post/3n4hpz7mtbc2t": {
+    "uri": "at://did:plc:qriukts3uada7wlvdc6ef66s/app.bsky.feed.post/3n4hpz7mtbc2t",
+    "cid": "bafyreiggbd3hqcq2to5ww2xcquhwjy6eijgju2fi77ewi6cfzvd2o4pr2q",
+    "author": "unamikan.bsky.social",
+    "authorName": "みかん🍊",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qriukts3uada7wlvdc6ef66s/bafkreicemgju6cflfoejireqgy5acigakao2mtplgieqwts3w2zx5xggri",
+    "text": "好実いのりちゃん🩷おねがいアイプリ✨",
+    "createdAt": "2026-12-12T10:44:31.002Z",
+    "replyCount": 0,
+    "repostCount": 7,
+    "likeCount": 13,
+    "indexedAt": "2026-12-12T10:44:33.558Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qriukts3uada7wlvdc6ef66s/bafkreieierxduhbqvleu7tpxi654csb4fy7x6hjapaibbchuhikfvcjlza",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qriukts3uada7wlvdc6ef66s/bafkreieierxduhbqvleu7tpxi654csb4fy7x6hjapaibbchuhikfvcjlza",
+          "alt": "",
+          "aspectRatio": {
+            "height": 2048,
+            "width": 1443
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4kl5c5ist2h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4kl5c5ist2h",
+    "cid": "bafyreicrr3z2p2z5wuch4kioyjajxyw4lc7r2xajts3yyn42qwl6mkt34m",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "進む/戻るボタンに任意のアクションを設定できるからこれは便利",
+    "createdAt": "2026-12-13T13:55:17.934831Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-13T13:55:18.956Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreifurt73cxi5o6vrxiygzlkxuxdhfeds6wvrzevyxnldnn33ggz7qy",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreifurt73cxi5o6vrxiygzlkxuxdhfeds6wvrzevyxnldnn33ggz7qy",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 2007,
+            "width": 2853
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
     "isRepost": false
   }
 }
