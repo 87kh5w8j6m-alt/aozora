@@ -236550,8 +236550,8 @@
     "text": "本日のCOMITIA158会場内で発生した事案について\n\nwww.comitia.co.jp/pdf/158_noti...\n\n(A)",
     "createdAt": "2026-12-13T07:30:19.254Z",
     "replyCount": 3,
-    "repostCount": 2187,
-    "likeCount": 1366,
+    "repostCount": 2239,
+    "likeCount": 1410,
     "indexedAt": "2026-12-13T07:30:22.356Z",
     "embed": {
       "images": [
@@ -236579,7 +236579,7 @@
     "createdAt": "2026-12-13T08:25:33.469Z",
     "replyCount": 0,
     "repostCount": 14,
-    "likeCount": 28,
+    "likeCount": 30,
     "indexedAt": "2026-12-13T08:25:39.757Z",
     "embed": {
       "images": [
@@ -236596,5 +236596,102 @@
       "$type": "app.bsky.embed.images#view"
     },
     "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4kkrov2rk2i": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4kkrov2rk2i",
+    "cid": "bafyreidjcbky7mw3d377gxfbywmg7srnn67ya3fhnlsndxllvahi4jodr4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "「設定」→「アクセシビリティ」→「タッチ」→「AssistiveTouch」→「デバイス」から探したら出てきた",
+    "createdAt": "2026-12-13T13:48:49.078Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-13T13:48:49.262Z",
+    "embed": {
+      "record": {
+        "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4khv62eak2i",
+        "cid": "bafyreib5d3x46otvqmsqihfvsl2liuzsrtfxn4rpqfp2o3rbh7svbggd24",
+        "author": {
+          "did": "did:plc:zmxcnz6t2ktcy3g7x5y4ozvc",
+          "handle": "jiminynseries.bsky.social",
+          "displayName": "じみニー",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+          "associated": {
+            "chat": {
+              "allowIncoming": "following"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "viewer": {
+            "muted": false,
+            "mutedOnlyReposts": false,
+            "mutedOnlyQuoteposts": false,
+            "blockedBy": false
+          },
+          "labels": [],
+          "createdAt": "2023-04-28T15:10:42.311Z"
+        },
+        "value": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-12-13T12:57:04.418Z",
+          "langs": [
+            "ja"
+          ],
+          "text": "昔買って仕舞い込んでいた小型トラックボールを引っ張り出してきたけどiPhone Duoに接続ができない。macには接続出来るのでトラックボール自体は壊れていないようだが。どうやってもBluetooth機器一覧に出てこない"
+        },
+        "labels": [],
+        "likeCount": 0,
+        "replyCount": 0,
+        "repostCount": 0,
+        "quoteCount": 1,
+        "indexedAt": "2026-12-13T12:57:05.155Z",
+        "embeds": [],
+        "$type": "app.bsky.embed.record#viewRecord"
+      },
+      "$type": "app.bsky.embed.record#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4kipqeb222p": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4kipqeb222p",
+    "cid": "bafyreifsnjytk2szcefoy5ab5rywi4shdiscuxdvy2otk4rdt6kbcqkcya",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "トヨタ自動車豊田章男会長がFIAイノベーション・アワードを受賞 www.as-web.jp/domestic/138...",
+    "createdAt": "2026-12-13T13:11:56.031Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-13T13:11:57.955Z",
+    "embed": {
+      "external": {
+        "uri": "https://www.as-web.jp/domestic/1383215",
+        "title": "トヨタ自動車豊田章男会長がFIAイノベーション・アワードを受賞 | 国内レース他 | autosport web",
+        "description": "12月12日、中国の上海で行われたFIA国際自動車連盟の表彰式であるFIAアワード2026で、各世界選手権の表彰とともに、FIAによるイノベーション・アワード",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreiga7wxwzof67mhxuvqkvzb76hlbzj2samzafzdvgjts4z4rs3nazm"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4khv62eak2i": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4khv62eak2i",
+    "cid": "bafyreib5d3x46otvqmsqihfvsl2liuzsrtfxn4rpqfp2o3rbh7svbggd24",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "昔買って仕舞い込んでいた小型トラックボールを引っ張り出してきたけどiPhone Duoに接続ができない。macには接続出来るのでトラックボール自体は壊れていないようだが。どうやってもBluetooth機器一覧に出てこない",
+    "createdAt": "2026-12-13T12:57:04.418Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-13T12:57:05.155Z",
+    "embed": null,
+    "isRepost": false
   }
 }
