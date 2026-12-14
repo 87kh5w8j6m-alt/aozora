@@ -236550,8 +236550,8 @@
     "text": "本日のCOMITIA158会場内で発生した事案について\n\nwww.comitia.co.jp/pdf/158_noti...\n\n(A)",
     "createdAt": "2026-12-13T07:30:19.254Z",
     "replyCount": 4,
-    "repostCount": 2422,
-    "likeCount": 1606,
+    "repostCount": 2425,
+    "likeCount": 1610,
     "indexedAt": "2026-12-13T07:30:22.356Z",
     "embed": {
       "images": [
@@ -236732,7 +236732,7 @@
     "createdAt": "2026-12-12T10:44:31.002Z",
     "replyCount": 0,
     "repostCount": 7,
-    "likeCount": 14,
+    "likeCount": 15,
     "indexedAt": "2026-12-12T10:44:33.558Z",
     "embed": {
       "images": [
@@ -236804,7 +236804,7 @@
     "createdAt": "2026-12-13T21:40:36.960Z",
     "replyCount": 0,
     "repostCount": 90,
-    "likeCount": 385,
+    "likeCount": 392,
     "indexedAt": "2026-12-13T21:40:45.657Z",
     "embed": {
       "images": [
@@ -236834,6 +236834,21 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-14T03:30:49.359Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4mkuwql6h2e": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4mkuwql6h2e",
+    "cid": "bafyreihj5leawwwzu6h3ik4avkivroqq6zoccyxm3y5gsvp5euhdwbni5i",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "忘年会みっつめ",
+    "createdAt": "2026-12-14T08:55:56.865289Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-14T08:55:57.654Z",
     "embed": null,
     "isRepost": false
   }
