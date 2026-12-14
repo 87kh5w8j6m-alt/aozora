@@ -235068,7 +235068,7 @@
     "text": "",
     "createdAt": "2026-12-05T21:35:26.979Z",
     "replyCount": 2,
-    "repostCount": 137,
+    "repostCount": 138,
     "likeCount": 545,
     "indexedAt": "2026-12-05T21:36:12.659Z",
     "embed": {
@@ -235430,7 +235430,7 @@
     "text": "",
     "createdAt": "2026-12-06T21:41:07.633Z",
     "replyCount": 0,
-    "repostCount": 117,
+    "repostCount": 118,
     "likeCount": 493,
     "indexedAt": "2026-12-06T21:41:12.556Z",
     "embed": {
@@ -235698,7 +235698,7 @@
     "text": "",
     "createdAt": "2026-12-08T03:13:18.358Z",
     "replyCount": 1,
-    "repostCount": 120,
+    "repostCount": 121,
     "likeCount": 479,
     "indexedAt": "2026-12-08T03:13:23.558Z",
     "embed": {
@@ -235764,7 +235764,7 @@
     "text": "",
     "createdAt": "2026-12-09T00:44:32.393Z",
     "replyCount": 0,
-    "repostCount": 115,
+    "repostCount": 116,
     "likeCount": 467,
     "indexedAt": "2026-12-09T00:44:36.956Z",
     "embed": {
@@ -235904,7 +235904,7 @@
     "text": "",
     "createdAt": "2026-12-09T23:23:15.180Z",
     "replyCount": 1,
-    "repostCount": 106,
+    "repostCount": 107,
     "likeCount": 422,
     "indexedAt": "2026-12-09T23:23:21.554Z",
     "embed": {
@@ -235970,8 +235970,8 @@
     "text": "",
     "createdAt": "2026-12-10T21:45:30.300Z",
     "replyCount": 0,
-    "repostCount": 106,
-    "likeCount": 454,
+    "repostCount": 107,
+    "likeCount": 455,
     "indexedAt": "2026-12-10T21:45:36.158Z",
     "embed": {
       "images": [
@@ -236373,8 +236373,8 @@
     "text": "",
     "createdAt": "2026-12-12T05:28:54.263Z",
     "replyCount": 1,
-    "repostCount": 130,
-    "likeCount": 534,
+    "repostCount": 131,
+    "likeCount": 535,
     "indexedAt": "2026-12-12T05:28:59.758Z",
     "embed": {
       "images": [
@@ -236550,8 +236550,8 @@
     "text": "本日のCOMITIA158会場内で発生した事案について\n\nwww.comitia.co.jp/pdf/158_noti...\n\n(A)",
     "createdAt": "2026-12-13T07:30:19.254Z",
     "replyCount": 4,
-    "repostCount": 2395,
-    "likeCount": 1575,
+    "repostCount": 2408,
+    "likeCount": 1583,
     "indexedAt": "2026-12-13T07:30:22.356Z",
     "embed": {
       "images": [
@@ -236703,8 +236703,8 @@
     "text": "",
     "createdAt": "2026-12-13T09:43:04.669Z",
     "replyCount": 1,
-    "repostCount": 140,
-    "likeCount": 554,
+    "repostCount": 142,
+    "likeCount": 559,
     "indexedAt": "2026-12-13T09:43:12.857Z",
     "embed": {
       "images": [
@@ -236791,6 +236791,49 @@
     "repostCount": 0,
     "likeCount": 1,
     "indexedAt": "2026-12-13T21:39:34.260Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n4lf5df4qk2b": {
+    "uri": "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n4lf5df4qk2b",
+    "cid": "bafyreifofa6ijrmuzdz63lri7rv56uvn3txyfohzr2srtjzw7xgfd3uyke",
+    "author": "jyagi.bsky.social",
+    "authorName": "じゃぎ",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
+    "text": "",
+    "createdAt": "2026-12-13T21:40:36.960Z",
+    "replyCount": 0,
+    "repostCount": 86,
+    "likeCount": 333,
+    "indexedAt": "2026-12-13T21:40:45.657Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreicbgg4qcafs3r773rel6h5q2o7fikzf2kqoam2mzafylu4httc53y",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreicbgg4qcafs3r773rel6h5q2o7fikzf2kqoam2mzafylu4httc53y",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1391,
+            "width": 861
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4lypk5nz227": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4lypk5nz227",
+    "cid": "bafyreigcpwbf5sldnuwulq4ldqu2lbmiaf2q4uujwsaw5hc3oesvcrenyi",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "お昼ごはんとする",
+    "createdAt": "2026-12-14T03:30:49.132Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-14T03:30:49.359Z",
     "embed": null,
     "isRepost": false
   }
