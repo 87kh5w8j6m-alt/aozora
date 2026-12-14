@@ -235069,7 +235069,7 @@
     "createdAt": "2026-12-05T21:35:26.979Z",
     "replyCount": 2,
     "repostCount": 140,
-    "likeCount": 554,
+    "likeCount": 555,
     "indexedAt": "2026-12-05T21:36:12.659Z",
     "embed": {
       "images": [
@@ -235431,7 +235431,7 @@
     "createdAt": "2026-12-06T21:41:07.633Z",
     "replyCount": 0,
     "repostCount": 119,
-    "likeCount": 498,
+    "likeCount": 499,
     "indexedAt": "2026-12-06T21:41:12.556Z",
     "embed": {
       "images": [
@@ -235699,7 +235699,7 @@
     "createdAt": "2026-12-08T03:13:18.358Z",
     "replyCount": 1,
     "repostCount": 122,
-    "likeCount": 488,
+    "likeCount": 489,
     "indexedAt": "2026-12-08T03:13:23.558Z",
     "embed": {
       "images": [
@@ -235765,7 +235765,7 @@
     "createdAt": "2026-12-09T00:44:32.393Z",
     "replyCount": 0,
     "repostCount": 117,
-    "likeCount": 474,
+    "likeCount": 475,
     "indexedAt": "2026-12-09T00:44:36.956Z",
     "embed": {
       "images": [
@@ -235905,7 +235905,7 @@
     "createdAt": "2026-12-09T23:23:15.180Z",
     "replyCount": 1,
     "repostCount": 108,
-    "likeCount": 432,
+    "likeCount": 433,
     "indexedAt": "2026-12-09T23:23:21.554Z",
     "embed": {
       "images": [
@@ -236106,7 +236106,7 @@
           "text": "v1.139.1 を公開しました。\n\nBlueskyの投稿を「画像として共有」できるようになりました！\n\n友だちに送ったり、グループチャットで共有したり、Instagramのストーリーズに載せたりもできます。ダークモードの背景も用意しています。\n\nただし、投稿した人が「ログアウトしたユーザーに自分のアカウントを表示しないようアプリやサイトに求める」を有効にしている場合は、その人の投稿は画像として共有できません。\n\nもし「画像として共有」が表示されない場合は、モバイルアプリを最新版に更新してみてください。"
         },
         "labels": [],
-        "likeCount": 774,
+        "likeCount": 776,
         "replyCount": 1,
         "repostCount": 549,
         "quoteCount": 25,
@@ -236551,7 +236551,7 @@
     "createdAt": "2026-12-13T07:30:19.254Z",
     "replyCount": 4,
     "repostCount": 2446,
-    "likeCount": 1639,
+    "likeCount": 1642,
     "indexedAt": "2026-12-13T07:30:22.356Z",
     "embed": {
       "images": [
@@ -236804,7 +236804,7 @@
     "createdAt": "2026-12-13T21:40:36.960Z",
     "replyCount": 0,
     "repostCount": 101,
-    "likeCount": 437,
+    "likeCount": 438,
     "indexedAt": "2026-12-13T21:40:45.657Z",
     "embed": {
       "images": [
@@ -236937,8 +236937,8 @@
     "text": "",
     "createdAt": "2026-12-14T21:56:20.211Z",
     "replyCount": 0,
-    "repostCount": 37,
-    "likeCount": 130,
+    "repostCount": 49,
+    "likeCount": 187,
     "indexedAt": "2026-12-14T21:56:30.354Z",
     "embed": {
       "images": [
@@ -236955,5 +236955,28 @@
       "$type": "app.bsky.embed.images#view"
     },
     "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4o44zjlfc24": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4o44zjlfc24",
+    "cid": "bafyreibjfhsmz6rtu3hmvwmykwxyhhx3hmswdvkhgxvhcsh2fomwl3bjqq",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "💙 💙 💙\nblueskywrapped.madebyolof.com/jiminynserie...",
+    "createdAt": "2026-12-14T23:37:22.161Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-14T23:37:27.459Z",
+    "embed": {
+      "external": {
+        "uri": "https://blueskywrapped.madebyolof.com/jiminynseries.bsky.social?year=2026",
+        "title": "jiminynseries.bsky.social's Bluesky Wrapped 2026",
+        "description": "Check out jiminynseries.bsky.social's year on Bluesky!",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreiceck5wzeiti45id3up6bsmpgxh2w6ssjxlqv4m43oocrnwvxt3oa"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
   }
 }
