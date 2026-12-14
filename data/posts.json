@@ -236551,7 +236551,7 @@
     "createdAt": "2026-12-13T07:30:19.254Z",
     "replyCount": 4,
     "repostCount": 2443,
-    "likeCount": 1637,
+    "likeCount": 1638,
     "indexedAt": "2026-12-13T07:30:22.356Z",
     "embed": {
       "images": [
@@ -236803,8 +236803,8 @@
     "text": "",
     "createdAt": "2026-12-13T21:40:36.960Z",
     "replyCount": 0,
-    "repostCount": 100,
-    "likeCount": 432,
+    "repostCount": 101,
+    "likeCount": 435,
     "indexedAt": "2026-12-13T21:40:45.657Z",
     "embed": {
       "images": [
@@ -236911,6 +236911,21 @@
       },
       "$type": "app.bsky.embed.external#view"
     },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4ntmrwquw2j": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4ntmrwquw2j",
+    "cid": "bafyreiekhlolms4vvde7nuxjeevdwth5imen5bs5tgui2ohflvlxdcrbca",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "おはよ\n",
+    "createdAt": "2026-12-14T21:05:06.902922Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-14T21:05:07.558Z",
+    "embed": null,
     "isRepost": false
   }
 }
