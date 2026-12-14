@@ -236106,9 +236106,9 @@
           "text": "v1.139.1 を公開しました。\n\nBlueskyの投稿を「画像として共有」できるようになりました！\n\n友だちに送ったり、グループチャットで共有したり、Instagramのストーリーズに載せたりもできます。ダークモードの背景も用意しています。\n\nただし、投稿した人が「ログアウトしたユーザーに自分のアカウントを表示しないようアプリやサイトに求める」を有効にしている場合は、その人の投稿は画像として共有できません。\n\nもし「画像として共有」が表示されない場合は、モバイルアプリを最新版に更新してみてください。"
         },
         "labels": [],
-        "likeCount": 771,
+        "likeCount": 773,
         "replyCount": 1,
-        "repostCount": 548,
+        "repostCount": 549,
         "quoteCount": 25,
         "indexedAt": "2026-12-10T22:44:46.066Z",
         "embeds": [
@@ -236550,8 +236550,8 @@
     "text": "本日のCOMITIA158会場内で発生した事案について\n\nwww.comitia.co.jp/pdf/158_noti...\n\n(A)",
     "createdAt": "2026-12-13T07:30:19.254Z",
     "replyCount": 4,
-    "repostCount": 2437,
-    "likeCount": 1629,
+    "repostCount": 2443,
+    "likeCount": 1633,
     "indexedAt": "2026-12-13T07:30:22.356Z",
     "embed": {
       "images": [
@@ -236703,8 +236703,8 @@
     "text": "",
     "createdAt": "2026-12-13T09:43:04.669Z",
     "replyCount": 1,
-    "repostCount": 145,
-    "likeCount": 575,
+    "repostCount": 146,
+    "likeCount": 577,
     "indexedAt": "2026-12-13T09:43:12.857Z",
     "embed": {
       "images": [
@@ -236732,7 +236732,7 @@
     "createdAt": "2026-12-12T10:44:31.002Z",
     "replyCount": 0,
     "repostCount": 7,
-    "likeCount": 15,
+    "likeCount": 16,
     "indexedAt": "2026-12-12T10:44:33.558Z",
     "embed": {
       "images": [
@@ -236803,8 +236803,8 @@
     "text": "",
     "createdAt": "2026-12-13T21:40:36.960Z",
     "replyCount": 0,
-    "repostCount": 95,
-    "likeCount": 413,
+    "repostCount": 96,
+    "likeCount": 417,
     "indexedAt": "2026-12-13T21:40:45.657Z",
     "embed": {
       "images": [
@@ -236850,6 +236850,67 @@
     "likeCount": 0,
     "indexedAt": "2026-12-14T08:55:57.654Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4n3glde4c24": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4n3glde4c24",
+    "cid": "bafyreihr6oegh4jaj2mxludbklarp2n2jpf4t674bqpgm5yn2aqzrk5jne",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "フェラーリ、フレデリック・バスール代表が”個人的な理由”で電撃辞任すると発表！　2027年シーズンに向け暗雲？ jp.motorsport.com/f1/news/fred... ふぁっ！？",
+    "createdAt": "2026-12-14T13:52:09.341Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-14T13:52:12.061Z",
+    "embed": {
+      "external": {
+        "uri": "https://jp.motorsport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882699/?utm_source=RSS",
+        "title": "フェラーリ、フレデリック・バスール代表が”個人的な理由”で電撃辞任すると発表！　2027年シーズンに向け暗雲？",
+        "description": "フェラーリはフレデリック・バスール代表が即座に辞任したことを明かした。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibjizpba7xxbue7lskx7sahz6oghkzprs7zh7owoapz6scyttsxca"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4myd433uc2i": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4myd433uc2i",
+    "cid": "bafyreiakc7eranvoqrywdump3muf437qje2madnt6uq4nsl3rubutcox4u",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "セダン復権の流れもあるようなのでヒットして欲しいね",
+    "createdAt": "2026-12-14T12:56:31.454Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-14T12:56:32.155Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4mybvkpdk2h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4mybvkpdk2h",
+    "cid": "bafyreietd2ye4hchnwr2r4gb2dvtqa5bd53x5i45ijtgjmp7p3uiwjs63a",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "歴代モデルの象徴を現代的に再解釈。日産自動車が新型スカイラインを先行公開！ 6MTも設定 www.as-web.jp/car/1383482",
+    "createdAt": "2026-12-14T12:55:51.069Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-14T12:55:53.255Z",
+    "embed": {
+      "external": {
+        "uri": "https://www.as-web.jp/car/1383482",
+        "title": "歴代モデルの象徴を現代的に再解釈。日産自動車が新型スカイラインを先行公開！ 6MTも設定 | クルマ | autosport web",
+        "description": "12月14日、日産自動車は14代目となる新型スカイラインを発表／発売に先駆けて先行公開した。1957年の発売以来、日本を代表するグランドツーリングカーとして愛",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreihc77je2fawkdxwj3pdehv4eupkz4obdlmjw374bnnn5llpf2v23y"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
     "isRepost": false
   }
 }
