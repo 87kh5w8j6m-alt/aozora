@@ -234380,7 +234380,7 @@
     "createdAt": "2026-12-03T11:07:04.112Z",
     "replyCount": 0,
     "repostCount": 44,
-    "likeCount": 164,
+    "likeCount": 165,
     "indexedAt": "2026-12-03T11:07:08.356Z",
     "embed": {
       "images": [
@@ -235703,7 +235703,7 @@
     "createdAt": "2026-12-08T03:13:18.358Z",
     "replyCount": 1,
     "repostCount": 122,
-    "likeCount": 489,
+    "likeCount": 490,
     "indexedAt": "2026-12-08T03:13:23.558Z",
     "embed": {
       "images": [
@@ -236111,7 +236111,7 @@
           "text": "v1.139.1 を公開しました。\n\nBlueskyの投稿を「画像として共有」できるようになりました！\n\n友だちに送ったり、グループチャットで共有したり、Instagramのストーリーズに載せたりもできます。ダークモードの背景も用意しています。\n\nただし、投稿した人が「ログアウトしたユーザーに自分のアカウントを表示しないようアプリやサイトに求める」を有効にしている場合は、その人の投稿は画像として共有できません。\n\nもし「画像として共有」が表示されない場合は、モバイルアプリを最新版に更新してみてください。"
         },
         "labels": [],
-        "likeCount": 776,
+        "likeCount": 777,
         "replyCount": 1,
         "repostCount": 549,
         "quoteCount": 25,
@@ -236556,8 +236556,8 @@
     "text": "本日のCOMITIA158会場内で発生した事案について\n\nwww.comitia.co.jp/pdf/158_noti...\n\n(A)",
     "createdAt": "2026-12-13T07:30:19.254Z",
     "replyCount": 4,
-    "repostCount": 2446,
-    "likeCount": 1642,
+    "repostCount": 2448,
+    "likeCount": 1643,
     "indexedAt": "2026-12-13T07:30:22.356Z",
     "embed": {
       "images": [
@@ -236711,7 +236711,7 @@
     "createdAt": "2026-12-13T09:43:04.669Z",
     "replyCount": 1,
     "repostCount": 147,
-    "likeCount": 584,
+    "likeCount": 585,
     "indexedAt": "2026-12-13T09:43:12.857Z",
     "embed": {
       "images": [
@@ -236811,7 +236811,7 @@
     "createdAt": "2026-12-13T21:40:36.960Z",
     "replyCount": 0,
     "repostCount": 101,
-    "likeCount": 441,
+    "likeCount": 442,
     "indexedAt": "2026-12-13T21:40:45.657Z",
     "embed": {
       "images": [
@@ -236944,8 +236944,8 @@
     "text": "",
     "createdAt": "2026-12-14T21:56:20.211Z",
     "replyCount": 0,
-    "repostCount": 72,
-    "likeCount": 271,
+    "repostCount": 75,
+    "likeCount": 290,
     "indexedAt": "2026-12-14T21:56:30.354Z",
     "embed": {
       "images": [
@@ -236984,6 +236984,44 @@
       },
       "$type": "app.bsky.embed.external#view"
     },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4okd3nttk2k": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4okd3nttk2k",
+    "cid": "bafyreibtosjkhkrpuchx6rthxotamud7okrcylpk4tnmjqmtupnb3fqv3y",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "【F1コラム】バスール代表はなぜフェラーリ離脱を決めたのか。名将を追い詰めた4つの要因 www.as-web.jp/f1/1383720",
+    "createdAt": "2026-12-15T03:51:18.109Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-15T03:51:26.557Z",
+    "embed": {
+      "external": {
+        "uri": "https://www.as-web.jp/f1/1383720",
+        "title": "【F1コラム】バスール代表はなぜフェラーリ離脱を決めたのか。名将を追い詰めた4つの要因 | ニュース | autosport web",
+        "description": "フェラーリは、12月14日、スクーデリア・フェラーリのチーム代表兼ゼネラルマネージャーを務めていたフレデリック・バスールの辞任を受理したと発表した。2023年",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreiemjc64qza3obligcl3vibbfaz46rxazlti2dl3zbwjqtee2apn54"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4ojcjb7q224": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4ojcjb7q224",
+    "cid": "bafyreie3cyj3foo7ogwesxeuuzt4doiw36x2z2bfrmye66w6xu4hh2ecga",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "お昼ごはんとする",
+    "createdAt": "2026-12-15T03:33:05.081Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-15T03:33:06.258Z",
+    "embed": null,
     "isRepost": false
   }
 }
