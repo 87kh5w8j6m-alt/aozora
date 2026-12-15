@@ -230221,6 +230221,7 @@
           "handle": "skythrow.com",
           "displayName": "SkyThrow",
           "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:5nor25cnkgdkhfgkgmgz4tn5/bafkreihfjpiwnw6275g5xf57esi6ztxgsjzkggxrpdi62fotmn6rbhuw6i",
+          "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:5nor25cnkgdkhfgkgmgz4tn5/bafkreifzhyr5b4viuzvkkldzinupc74usk2ablpsggixzfe7pbzmtvkclu",
           "associated": {
             "activitySubscription": {
               "allowSubscriptions": "followers"
@@ -231554,6 +231555,7 @@
           "handle": "aoa30.bsky.social",
           "displayName": "いけち",
           "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:of4fr4ranpets7xlri2u6b34/bafkreifwtlie663ux6bn6inumukcnkzvmfeyrdpkb2uo4n6my7jfulsdya",
+          "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:of4fr4ranpets7xlri2u6b34/bafkreihi2tnognk3jfnjafaybghghgmmr335gsn2qnzzbmvtfgs5fpzo5u",
           "associated": {
             "chat": {
               "allowIncoming": "following"
@@ -233092,6 +233094,7 @@
           "handle": "comic.natalie.mu",
           "displayName": "コミックナタリー",
           "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:5ttg43yfww3kidboxtclpxct/bafkreieeb7ggvw2ftc7ao2dl2cbdjzdcqubug5m5hii5khe7xsnxcgyd4e",
+          "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:5ttg43yfww3kidboxtclpxct/bafkreiat7pbv7zwmgl4wpmmrmkewjpgd4jgto27copzfqsyi7amwoqolsy",
           "associated": {
             "activitySubscription": {
               "allowSubscriptions": "followers"
@@ -235470,6 +235473,7 @@
           "handle": "jiminynseries.bsky.social",
           "displayName": "じみニー",
           "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+          "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreigiijx66wfzjec7r2byeopaizihj4jtzm42yoe6uswkbrix3cvhje",
           "associated": {
             "chat": {
               "allowIncoming": "following"
@@ -235971,7 +235975,7 @@
     "createdAt": "2026-12-10T21:45:30.300Z",
     "replyCount": 0,
     "repostCount": 107,
-    "likeCount": 457,
+    "likeCount": 458,
     "indexedAt": "2026-12-10T21:45:36.158Z",
     "embed": {
       "images": [
@@ -236048,6 +236052,7 @@
           "handle": "jp.bsky.app",
           "displayName": "Bluesky日本語（公式）",
           "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ry3hbexak5ytsum7aazhpkbv/bafkreienc27b7pfsjflwvh645zh7ywb3ruwgshwqziv3ilo5mqsksjnl3i",
+          "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:ry3hbexak5ytsum7aazhpkbv/bafkreid2u5md56vpo5xabs6tu3bbscf3zgfzbwxhkh3wedrh46lpvnzloe",
           "associated": {
             "chat": {
               "allowIncoming": "all",
@@ -236204,6 +236209,7 @@
           "handle": "jiminynseries.bsky.social",
           "displayName": "じみニー",
           "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+          "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreigiijx66wfzjec7r2byeopaizihj4jtzm42yoe6uswkbrix3cvhje",
           "associated": {
             "chat": {
               "allowIncoming": "following"
@@ -236374,7 +236380,7 @@
     "createdAt": "2026-12-12T05:28:54.263Z",
     "replyCount": 1,
     "repostCount": 131,
-    "likeCount": 538,
+    "likeCount": 539,
     "indexedAt": "2026-12-12T05:28:59.758Z",
     "embed": {
       "images": [
@@ -236618,6 +236624,7 @@
           "handle": "jiminynseries.bsky.social",
           "displayName": "じみニー",
           "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+          "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreigiijx66wfzjec7r2byeopaizihj4jtzm42yoe6uswkbrix3cvhje",
           "associated": {
             "chat": {
               "allowIncoming": "following"
@@ -236704,7 +236711,7 @@
     "createdAt": "2026-12-13T09:43:04.669Z",
     "replyCount": 1,
     "repostCount": 147,
-    "likeCount": 582,
+    "likeCount": 583,
     "indexedAt": "2026-12-13T09:43:12.857Z",
     "embed": {
       "images": [
@@ -236804,7 +236811,7 @@
     "createdAt": "2026-12-13T21:40:36.960Z",
     "replyCount": 0,
     "repostCount": 101,
-    "likeCount": 438,
+    "likeCount": 439,
     "indexedAt": "2026-12-13T21:40:45.657Z",
     "embed": {
       "images": [
@@ -236937,8 +236944,8 @@
     "text": "",
     "createdAt": "2026-12-14T21:56:20.211Z",
     "replyCount": 0,
-    "repostCount": 49,
-    "likeCount": 187,
+    "repostCount": 63,
+    "likeCount": 223,
     "indexedAt": "2026-12-14T21:56:30.354Z",
     "embed": {
       "images": [
