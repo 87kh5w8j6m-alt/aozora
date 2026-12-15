@@ -236557,7 +236557,7 @@
     "createdAt": "2026-12-13T07:30:19.254Z",
     "replyCount": 4,
     "repostCount": 2453,
-    "likeCount": 1652,
+    "likeCount": 1653,
     "indexedAt": "2026-12-13T07:30:22.356Z",
     "embed": {
       "images": [
@@ -237053,5 +237053,33 @@
     "indexedAt": "2026-12-15T21:32:48.655Z",
     "embed": null,
     "isRepost": false
+  },
+  "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n4qgk26cus2n": {
+    "uri": "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n4qgk26cus2n",
+    "cid": "bafyreigg24co6o6bc5rlci7skrsh6ds4l2ldovm526orghk2suuylggkhy",
+    "author": "jyagi.bsky.social",
+    "authorName": "じゃぎ",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
+    "text": "",
+    "createdAt": "2026-12-15T21:48:55.941Z",
+    "replyCount": 0,
+    "repostCount": 71,
+    "likeCount": 256,
+    "indexedAt": "2026-12-15T21:49:10.059Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreifsu3mi2mg5dcfma7jmstfvs3ss6gtpwdijcnvau2bbkqqhpegc4m",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreifsu3mi2mg5dcfma7jmstfvs3ss6gtpwdijcnvau2bbkqqhpegc4m",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1391,
+            "width": 861
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
   }
 }
