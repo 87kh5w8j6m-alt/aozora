@@ -237064,7 +237064,7 @@
     "createdAt": "2026-12-15T21:48:55.941Z",
     "replyCount": 0,
     "repostCount": 111,
-    "likeCount": 517,
+    "likeCount": 518,
     "indexedAt": "2026-12-15T21:49:10.059Z",
     "embed": {
       "images": [
@@ -237230,6 +237230,21 @@
     "repostCount": 0,
     "likeCount": 1,
     "indexedAt": "2026-12-16T21:17:14.060Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4sy7rtkwe23": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4sy7rtkwe23",
+    "cid": "bafyreih3wgvubw53ikvfh64uhakzndkegz35pgtibia2tut7qrufedr2ci",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "佐倉綾音 論理×ロンリー 第90回聴取終了 ゲスト：あぞ",
+    "createdAt": "2026-12-16T22:10:38.047547Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-16T22:10:38.759Z",
     "embed": null,
     "isRepost": false
   }
