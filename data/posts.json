@@ -237063,8 +237063,8 @@
     "text": "",
     "createdAt": "2026-12-15T21:48:55.941Z",
     "replyCount": 0,
-    "repostCount": 107,
-    "likeCount": 490,
+    "repostCount": 109,
+    "likeCount": 500,
     "indexedAt": "2026-12-15T21:49:10.059Z",
     "embed": {
       "images": [
@@ -237125,6 +237125,67 @@
     "likeCount": 1,
     "indexedAt": "2026-12-16T04:05:38.658Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4s2pdvdb72d": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4s2pdvdb72d",
+    "cid": "bafyreihsbqbwoftwzilqgaufus3ujolrxfkbqypw2xlcfjk3zvltk3bvji",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "J SPORTSオンデマンド | 決勝 第7戦 バルセロナ6時間レース(スペイン) FIA 世界耐久選手権(WEC) 2026 https://jod.jsports.co.jp/p/motor/wec/109996-V",
+    "createdAt": "2026-12-16T13:22:28.022820Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-16T13:22:29.153Z",
+    "embed": {
+      "external": {
+        "uri": "https://jod.jsports.co.jp/p/motor/wec/109996-V",
+        "title": "決勝 第7戦 バルセロナ6時間レース(スペイン) FIA 世界耐久選手権(WEC) 2026｜視聴画面｜J SPORTSオンデマンド【公式】",
+        "description": "決勝 第7戦 バルセロナ6時間レース(スペイン) FIA 世界耐久選手権(WEC) 2026を楽しむなら、J SPORTS（ジェイスポーツ）オンデマンドで。PC、スマホ、タブレット、スマートテレビ（Chromecastなど）で、スポーツをいつでもどこでも楽しもう。登録無料のJ SPORTS IDで今すぐログイン。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreifbpfhce3tcrlbrdsrh3ji57gw7makexlva3mzrhsa763techbr4e"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4rzcdw7rc2i": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4rzcdw7rc2i",
+    "cid": "bafyreia5cn4auz3godvdt3rgn72gez6d5jknpl2k5zo2cqlnoixjlln5lm",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "それにしても参戦するメーカーいないんだな",
+    "createdAt": "2026-12-16T12:57:18.561Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-16T12:57:19.356Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4rzbtinfs2i": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4rzbtinfs2i",
+    "cid": "bafyreid2x7yiqk3clpiexf257oflkplxr4bpdeagrwyggfweo6yj76r3ea",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "ランチア、WRC最高峰クラス復帰へ。ラリー2車両のアップグレードキットでトヨタらに挑戦 jp.motorsport.com/wrc/news/lan... LMHとLMDhみたいな関係？",
+    "createdAt": "2026-12-16T12:57:01.335Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-16T12:57:03.755Z",
+    "embed": {
+      "external": {
+        "uri": "https://jp.motorsport.com/wrc/news/lancia-steps-up-to-wrc-top-class-in-2027/10883126/?utm_source=RSS",
+        "title": "ランチア、WRC最高峰クラス復帰へ。ラリー2車両のアップグレードキットでトヨタらに挑戦",
+        "description": "ランチアは、イプシロン・ラリー2 HFインテグラーレのラリー1キットカーバージョンを開発することを決定。1993年以来初めてWRCでの総合優勝を目指す。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreieuhlegknfovijmlbfy6psb73q4wxjtwrtrz2atpf52lr22jpfos4"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
     "isRepost": false
   }
 }
