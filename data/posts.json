@@ -234380,7 +234380,7 @@
     "createdAt": "2026-12-03T11:07:04.112Z",
     "replyCount": 0,
     "repostCount": 44,
-    "likeCount": 166,
+    "likeCount": 167,
     "indexedAt": "2026-12-03T11:07:08.356Z",
     "embed": {
       "images": [
@@ -236811,7 +236811,7 @@
     "createdAt": "2026-12-13T21:40:36.960Z",
     "replyCount": 0,
     "repostCount": 101,
-    "likeCount": 445,
+    "likeCount": 446,
     "indexedAt": "2026-12-13T21:40:45.657Z",
     "embed": {
       "images": [
@@ -237064,7 +237064,7 @@
     "createdAt": "2026-12-15T21:48:55.941Z",
     "replyCount": 0,
     "repostCount": 109,
-    "likeCount": 500,
+    "likeCount": 503,
     "indexedAt": "2026-12-15T21:49:10.059Z",
     "embed": {
       "images": [
@@ -237186,6 +237186,36 @@
       },
       "$type": "app.bsky.embed.external#view"
     },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4s6hqf63s23": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4s6hqf63s23",
+    "cid": "bafyreiajngspbfzsau67ogcwsgump4jj2scwki3yh4svfxdpze7idgawli",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "GTWCヨーロッパの最終戦を見ているが、ポルティマオのレースなんて普段見ないから新鮮だし、その高低差で足が動いているの見るとヨーロッパのGT3マシンの足が柔らかいのがよく分かる。",
+    "createdAt": "2026-12-16T14:29:48.112Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-16T14:29:48.664Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4s4jv7rpw2v": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4s4jv7rpw2v",
+    "cid": "bafyreignvlgrubv5hbe75nh32ghp6l23co72on2sdivktl3l6q53oocuby",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "iPhone DuoはiOSなので当然外部ディスプレイへの拡張出力できないわけだけれど、動画の全画面再生だけでも拡張出力できるようにならないものか。",
+    "createdAt": "2026-12-16T13:55:12.345862Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-16T13:55:12.953Z",
+    "embed": null,
     "isRepost": false
   }
 }
