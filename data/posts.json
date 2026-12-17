@@ -237262,5 +237262,128 @@
     "indexedAt": "2026-12-17T03:30:18.057Z",
     "embed": null,
     "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4tlvli7j22n": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4tlvli7j22n",
+    "cid": "bafyreibhjuuuqszttmc7w6izwo3ggszqxin5aoojthif4c5s42x2re3onm",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "いいこと書いてある。",
+    "createdAt": "2026-12-17T04:02:51.117Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-17T04:02:51.858Z",
+    "embed": {
+      "record": {
+        "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4tltgb5oc2n",
+        "cid": "bafyreih57rrfe55p7uidhmfkwrn25suytzmigbti732w6e2h4l6pw3vpea",
+        "author": {
+          "did": "did:plc:zmxcnz6t2ktcy3g7x5y4ozvc",
+          "handle": "jiminynseries.bsky.social",
+          "displayName": "じみニー",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+          "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreigiijx66wfzjec7r2byeopaizihj4jtzm42yoe6uswkbrix3cvhje",
+          "associated": {
+            "chat": {
+              "allowIncoming": "following"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "viewer": {
+            "muted": false,
+            "mutedOnlyReposts": false,
+            "mutedOnlyQuoteposts": false,
+            "blockedBy": false
+          },
+          "labels": [],
+          "createdAt": "2023-04-28T15:10:42.311Z"
+        },
+        "value": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-12-17T04:01:38.532Z",
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "description": "フェラーリCEOのベネデット・ヴィーニャは、チーム代表を辞任したフレデリック・バスールについて、詳しく理由を聞くようなことはしなかったと語った。",
+              "thumb": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreibyksup4dmutths2zrperin5dan7p3uyczdjkkizkphc6lptrv73i"
+                },
+                "mimeType": "image/jpeg",
+                "size": 691376
+              },
+              "title": "フェラーリCEO、バスール元代表の辞任に「詳しくは聞かなかったが、その決断を尊重し、受け止める」",
+              "uri": "https://jp.motorsport.com/f1/news/ferrari-ceo-explain-fred-vasseurs-exit-as-f1-team-boss/10883360/?utm_source=RSS"
+            }
+          },
+          "facets": [
+            {
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://jp.motorsport.com/f1/news/ferrari-ceo-explain-fred-vasseurs-exit-as-f1-team-boss/10883360/"
+                }
+              ],
+              "index": {
+                "byteEnd": 172,
+                "byteStart": 139
+              }
+            }
+          ],
+          "langs": [
+            "ja"
+          ],
+          "text": "フェラーリCEO、バスール元代表の辞任に「詳しくは聞かなかったが、その決断を尊重し、受け止める」 jp.motorsport.com/f1/news/ferr... 「私には、とてもシンプルなルールがある。誰かが個人的な理由で退任すると告げ、それが本人にとって確かな決断であるなら、私は質問をしない。個人的な理由だからだ。本当にシンプルなことだ」"
+        },
+        "labels": [],
+        "likeCount": 0,
+        "replyCount": 0,
+        "repostCount": 0,
+        "quoteCount": 1,
+        "indexedAt": "2026-12-17T04:01:43.860Z",
+        "embeds": [
+          {
+            "external": {
+              "uri": "https://jp.motorsport.com/f1/news/ferrari-ceo-explain-fred-vasseurs-exit-as-f1-team-boss/10883360/?utm_source=RSS",
+              "title": "フェラーリCEO、バスール元代表の辞任に「詳しくは聞かなかったが、その決断を尊重し、受け止める」",
+              "description": "フェラーリCEOのベネデット・ヴィーニャは、チーム代表を辞任したフレデリック・バスールについて、詳しく理由を聞くようなことはしなかったと語った。",
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibyksup4dmutths2zrperin5dan7p3uyczdjkkizkphc6lptrv73i"
+            },
+            "$type": "app.bsky.embed.external#view"
+          }
+        ],
+        "$type": "app.bsky.embed.record#viewRecord"
+      },
+      "$type": "app.bsky.embed.record#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4tltgb5oc2n": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4tltgb5oc2n",
+    "cid": "bafyreih57rrfe55p7uidhmfkwrn25suytzmigbti732w6e2h4l6pw3vpea",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "フェラーリCEO、バスール元代表の辞任に「詳しくは聞かなかったが、その決断を尊重し、受け止める」 jp.motorsport.com/f1/news/ferr... 「私には、とてもシンプルなルールがある。誰かが個人的な理由で退任すると告げ、それが本人にとって確かな決断であるなら、私は質問をしない。個人的な理由だからだ。本当にシンプルなことだ」",
+    "createdAt": "2026-12-17T04:01:38.532Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-17T04:01:43.860Z",
+    "embed": {
+      "external": {
+        "uri": "https://jp.motorsport.com/f1/news/ferrari-ceo-explain-fred-vasseurs-exit-as-f1-team-boss/10883360/?utm_source=RSS",
+        "title": "フェラーリCEO、バスール元代表の辞任に「詳しくは聞かなかったが、その決断を尊重し、受け止める」",
+        "description": "フェラーリCEOのベネデット・ヴィーニャは、チーム代表を辞任したフレデリック・バスールについて、詳しく理由を聞くようなことはしなかったと語った。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibyksup4dmutths2zrperin5dan7p3uyczdjkkizkphc6lptrv73i"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
   }
 }
