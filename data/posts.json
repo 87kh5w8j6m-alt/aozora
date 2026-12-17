@@ -237419,7 +237419,7 @@
     "createdAt": "2026-12-17T05:36:46.861Z",
     "replyCount": 0,
     "repostCount": 108,
-    "likeCount": 417,
+    "likeCount": 421,
     "indexedAt": "2026-12-17T05:36:54.954Z",
     "embed": {
       "images": [
@@ -237474,8 +237474,8 @@
     "text": "ベスト制服",
     "createdAt": "2026-12-17T09:51:07.658Z",
     "replyCount": 3,
-    "repostCount": 109,
-    "likeCount": 489,
+    "repostCount": 112,
+    "likeCount": 497,
     "indexedAt": "2026-12-17T09:51:12.855Z",
     "embed": {
       "images": [
@@ -237521,6 +237521,178 @@
     "likeCount": 1,
     "indexedAt": "2026-12-17T21:24:59.058Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4vo46cuos2h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4vo46cuos2h",
+    "cid": "bafyreihrrf42jfxpihhqohli7afk7h3mmd3kyg2a6vxlugebscbiaxshse",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "J SPORTSオンデマンド | GTV 2026 ～SUPER GT トークバラエティ～ #7 jod.jsports.co.jp/p/motor/supe...",
+    "createdAt": "2026-12-17T23:47:39.149Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-17T23:47:39.456Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n4vjtw7pi22w": {
+    "uri": "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n4vjtw7pi22w",
+    "cid": "bafyreifxkbk7k2dshukra4h5glrzh5ayln3fk7gin2hhshie3brosmqcwq",
+    "author": "jyagi.bsky.social",
+    "authorName": "じゃぎ",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
+    "text": "",
+    "createdAt": "2026-12-17T22:31:27.254Z",
+    "replyCount": 0,
+    "repostCount": 68,
+    "likeCount": 241,
+    "indexedAt": "2026-12-17T22:31:32.256Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreih2la5fpuu57iqj7hrj64kw6dxjuujeewip4t6faxvp2budrxbbja",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreih2la5fpuu57iqj7hrj64kw6dxjuujeewip4t6faxvp2budrxbbja",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1391,
+            "width": 861
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:ry3hbexak5ytsum7aazhpkbv/app.bsky.feed.post/3n4vidwmbks2h": {
+    "uri": "at://did:plc:ry3hbexak5ytsum7aazhpkbv/app.bsky.feed.post/3n4vidwmbks2h",
+    "cid": "bafyreihpfijhypi7uwwov5wv4drebhboxzlmpkegsx2rsfcz4aprdfzxwi",
+    "author": "jp.bsky.app",
+    "authorName": "Bluesky日本語（公式）",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ry3hbexak5ytsum7aazhpkbv/bafkreienc27b7pfsjflwvh645zh7ywb3ruwgshwqziv3ilo5mqsksjnl3i",
+    "text": "投稿の編集機能を、誰でも使えるようになりました！\n\n投稿してから5分以内であれば、投稿の「…」メニューから本文を直せます。編集は1つの投稿につき1回までで、画像のALTテキストも編集できます。\n\nメニューに編集が表示されない場合は、アプリを完全に終了してから開き直すか、ブラウザで強制的に再読み込みしてみてください。\n\nなお、編集の履歴は公開され、誰でも見ることができます。",
+    "createdAt": "2026-12-17T22:04:37.055Z",
+    "replyCount": 3,
+    "repostCount": 705,
+    "likeCount": 691,
+    "indexedAt": "2026-12-17T22:04:37.558Z",
+    "embed": {
+      "record": {
+        "uri": "at://did:plc:ry3hbexak5ytsum7aazhpkbv/app.bsky.feed.post/3n4qhsezkvs23",
+        "cid": "bafyreigbx4lyjrp6an3wvqps4u2ypx4mbagfadd3ykczeklrrye6kwl4qq",
+        "author": {
+          "did": "did:plc:ry3hbexak5ytsum7aazhpkbv",
+          "handle": "jp.bsky.app",
+          "displayName": "Bluesky日本語（公式）",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:ry3hbexak5ytsum7aazhpkbv/bafkreienc27b7pfsjflwvh645zh7ywb3ruwgshwqziv3ilo5mqsksjnl3i",
+          "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:ry3hbexak5ytsum7aazhpkbv/bafkreid2u5md56vpo5xabs6tu3bbscf3zgfzbwxhkh3wedrh46lpvnzloe",
+          "associated": {
+            "chat": {
+              "allowIncoming": "all",
+              "allowGroupInvites": "none"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "viewer": {
+            "muted": false,
+            "mutedOnlyReposts": false,
+            "mutedOnlyQuoteposts": false,
+            "blockedBy": false,
+            "following": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.graph.follow/3miktuaxide2x"
+          },
+          "labels": [],
+          "createdAt": "2026-03-31T23:39:06.394Z",
+          "verification": {
+            "verifications": [
+              {
+                "issuer": "did:plc:z72i7hdynmk6r22z27h6tvur",
+                "issuerDisplayName": "Bluesky",
+                "issuerHandle": "bsky.app",
+                "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.graph.verification/3mikg6mqywn2r",
+                "isValid": true,
+                "createdAt": "2026-04-03T00:02:41.492Z"
+              }
+            ],
+            "verifiedStatus": "valid",
+            "trustedVerifierStatus": "none"
+          }
+        },
+        "value": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-12-15T22:11:29.498Z",
+          "embed": {
+            "$type": "app.bsky.embed.video",
+            "alt": "編集ボタンを求める多くの投稿が画面上に表示された後に、「投稿編集」機能がベータ版として提供開始されたという発表のテキストが表示される",
+            "aspectRatio": {
+              "height": 1620,
+              "width": 1080
+            },
+            "presentation": "default",
+            "video": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreiebcwublmnjwnkn2lzepqd2nyieymmdb4e5lhaxngjcgjbvza6idi"
+              },
+              "mimeType": "video/mp4",
+              "size": 5055917
+            }
+          },
+          "langs": [
+            "ja"
+          ],
+          "text": "投稿の編集機能を、ベータ版で公開しました！\n\n投稿してから5分以内であれば、本文を直せます。編集は1つの投稿につき1回までです。\n\n画像のALTテキストも編集できます。ただし、投稿したあとに画像や動画そのものを差し替えることはできません。\n\nまた、編集の履歴は公開され、誰でも見ることができます。\n\n「設定」＞「ベータ版の機能」から使えるようになります。ぜひ試して、ご意見をお聞かせください。"
+        },
+        "labels": [],
+        "likeCount": 2653,
+        "replyCount": 18,
+        "repostCount": 2691,
+        "quoteCount": 109,
+        "indexedAt": "2026-12-15T22:11:31.154Z",
+        "editedAt": "2026-12-15T22:12:43.153Z",
+        "embeds": [
+          {
+            "cid": "bafkreiebcwublmnjwnkn2lzepqd2nyieymmdb4e5lhaxngjcgjbvza6idi",
+            "playlist": "https://video.bsky.app/watch/did%3Aplc%3Ary3hbexak5ytsum7aazhpkbv/bafkreiebcwublmnjwnkn2lzepqd2nyieymmdb4e5lhaxngjcgjbvza6idi/playlist.m3u8",
+            "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3Ary3hbexak5ytsum7aazhpkbv/bafkreiebcwublmnjwnkn2lzepqd2nyieymmdb4e5lhaxngjcgjbvza6idi/thumbnail.jpg",
+            "alt": "編集ボタンを求める多くの投稿が画面上に表示された後に、「投稿編集」機能がベータ版として提供開始されたという発表のテキストが表示される",
+            "aspectRatio": {
+              "height": 1620,
+              "width": 1080
+            },
+            "presentation": "default",
+            "$type": "app.bsky.embed.video#view"
+          }
+        ],
+        "$type": "app.bsky.embed.record#viewRecord"
+      },
+      "$type": "app.bsky.embed.record#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4vmpgy2b22h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4vmpgy2b22h",
+    "cid": "bafyreicjgn2yzrkdkhhqkh3u47z3vd7dr57gis4hu5lbvzh3wi57opybuy",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "J SPORTSオンデマンド | ポルティマオ 第10戦(最終戦) 【先行】GTワールドチャレンジ・ヨーロッパ 2026 jod.jsports.co.jp/p/motor/moto...",
+    "createdAt": "2026-12-17T23:22:38.284Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-17T23:22:39.966Z",
+    "embed": {
+      "external": {
+        "uri": "https://jod.jsports.co.jp/p/motor/motor_others/113755-V",
+        "title": "",
+        "description": ""
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
     "isRepost": false
   }
 }
