@@ -228788,8 +228788,8 @@
     "text": "黒須あろま😈🍁🍂プリパラ",
     "createdAt": "2026-11-08T09:51:41.713Z",
     "replyCount": 0,
-    "repostCount": 5,
-    "likeCount": 19,
+    "repostCount": 6,
+    "likeCount": 20,
     "indexedAt": "2026-11-08T09:51:43.468Z",
     "embed": {
       "images": [
@@ -230012,8 +230012,8 @@
     "text": "黒須あろま😈プリパラ✨",
     "createdAt": "2026-11-15T10:00:11.458Z",
     "replyCount": 0,
-    "repostCount": 5,
-    "likeCount": 14,
+    "repostCount": 6,
+    "likeCount": 15,
     "indexedAt": "2026-11-15T10:00:13.861Z",
     "embed": {
       "images": [
@@ -233832,8 +233832,8 @@
     "text": "黒須あろま😈プリパラ",
     "createdAt": "2026-11-29T10:02:15.486Z",
     "replyCount": 0,
-    "repostCount": 7,
-    "likeCount": 16,
+    "repostCount": 8,
+    "likeCount": 17,
     "indexedAt": "2026-11-29T10:02:19.559Z",
     "embed": {
       "images": [
@@ -237063,8 +237063,8 @@
     "text": "",
     "createdAt": "2026-12-15T21:48:55.941Z",
     "replyCount": 0,
-    "repostCount": 118,
-    "likeCount": 535,
+    "repostCount": 119,
+    "likeCount": 536,
     "indexedAt": "2026-12-15T21:49:10.059Z",
     "embed": {
       "images": [
@@ -237418,8 +237418,8 @@
     "text": "",
     "createdAt": "2026-12-17T05:36:46.861Z",
     "replyCount": 0,
-    "repostCount": 85,
-    "likeCount": 316,
+    "repostCount": 92,
+    "likeCount": 338,
     "indexedAt": "2026-12-17T05:36:54.954Z",
     "embed": {
       "images": [
@@ -237446,8 +237446,8 @@
     "text": "黒須あろま😈プリパラ✨",
     "createdAt": "2026-12-17T09:26:04.065Z",
     "replyCount": 0,
-    "repostCount": 4,
-    "likeCount": 11,
+    "repostCount": 6,
+    "likeCount": 15,
     "indexedAt": "2026-12-17T09:26:05.455Z",
     "embed": {
       "images": [
@@ -237474,8 +237474,8 @@
     "text": "ベスト制服",
     "createdAt": "2026-12-17T09:51:07.658Z",
     "replyCount": 3,
-    "repostCount": 57,
-    "likeCount": 236,
+    "repostCount": 66,
+    "likeCount": 283,
     "indexedAt": "2026-12-17T09:51:12.855Z",
     "embed": {
       "images": [
@@ -237492,5 +237492,20 @@
       "$type": "app.bsky.embed.images#view"
     },
     "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4uglpt3bs23": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4uglpt3bs23",
+    "cid": "bafyreib5qgldafieuozbhlrdrp73aabpr3h4milc454xa3hyc3slhaahjm",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "生成AIによる文章や絵に抱く嫌悪感は、生成AIだからというよりも、素人が適当に生成AIを使って出力したものだからイヤなんじゃないかと思えてきた。プロがAIも使ってカリッカリに仕上げてきた作品は別にイヤじゃないかも。（今それができる人がどのくらいいるかは置いといて",
+    "createdAt": "2026-12-17T12:00:30.695399Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-17T12:00:31.254Z",
+    "embed": null,
+    "isRepost": false
   }
 }
