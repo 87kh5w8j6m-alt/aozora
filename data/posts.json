@@ -237064,7 +237064,7 @@
     "createdAt": "2026-12-15T21:48:55.941Z",
     "replyCount": 0,
     "repostCount": 118,
-    "likeCount": 534,
+    "likeCount": 535,
     "indexedAt": "2026-12-15T21:49:10.059Z",
     "embed": {
       "images": [
@@ -237385,5 +237385,112 @@
       "$type": "app.bsky.embed.external#view"
     },
     "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4udrtki4c2g": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4udrtki4c2g",
+    "cid": "bafyreiasufrspfk622lrayjdicrkiwg7nlf2fdoqbnuivcwtbjjetdhqcm",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "日本人ドライバー初！　GAZOO Racing所属の佐藤こころ、ハースからF1アカデミーに参戦決定 jp.motorsport.com/f1-academy/n... おおぉ！！",
+    "createdAt": "2026-12-17T11:10:15.162Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-17T11:10:20.453Z",
+    "embed": {
+      "external": {
+        "uri": "https://jp.motorsport.com/f1-academy/news/Kokoro-Sato-2027-F1-Academy-TGR-Haas/10883417/?utm_source=RSS",
+        "title": "日本人ドライバー初！　GAZOO Racing所属の佐藤こころ、ハースからF1アカデミーに参戦決定",
+        "description": "GAZOO Racing所属の佐藤こころが、女性ドライバーがF1開催地を転戦する国際選手権F1アカデミーに、日本人ドライバーで初めて挑戦する。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibokbwroqugwuawonyllqfo5rlyz6oiapehgbveawlq6vz5f3ec2u"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n4tr5k5kos2a": {
+    "uri": "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n4tr5k5kos2a",
+    "cid": "bafyreibmll63peptq2mz6vfo4wgvdcggltwcilhfmv3ftinghovicecrbq",
+    "author": "jyagi.bsky.social",
+    "authorName": "じゃぎ",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
+    "text": "",
+    "createdAt": "2026-12-17T05:36:46.861Z",
+    "replyCount": 0,
+    "repostCount": 85,
+    "likeCount": 316,
+    "indexedAt": "2026-12-17T05:36:54.954Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreia4nfypkqyti6esecvflziasvuoflayylxy7n2ivw5un44kgbegri",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreia4nfypkqyti6esecvflziasvuoflayylxy7n2ivw5un44kgbegri",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1391,
+            "width": 861
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:qriukts3uada7wlvdc6ef66s/app.bsky.feed.post/3n4u5xk2b422d": {
+    "uri": "at://did:plc:qriukts3uada7wlvdc6ef66s/app.bsky.feed.post/3n4u5xk2b422d",
+    "cid": "bafyreia5ezhbn5treblhlqllj7pji6la6o6onft3nkid6oanvt7trnmmhi",
+    "author": "unamikan.bsky.social",
+    "authorName": "みかん🍊",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:qriukts3uada7wlvdc6ef66s/bafkreicemgju6cflfoejireqgy5acigakao2mtplgieqwts3w2zx5xggri",
+    "text": "黒須あろま😈プリパラ✨",
+    "createdAt": "2026-12-17T09:26:04.065Z",
+    "replyCount": 0,
+    "repostCount": 4,
+    "likeCount": 11,
+    "indexedAt": "2026-12-17T09:26:05.455Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:qriukts3uada7wlvdc6ef66s/bafkreidqmb6b2eg6jsm5qoskp3fjfhlzbmkavlhji74thedslz6kdpmplm",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:qriukts3uada7wlvdc6ef66s/bafkreidqmb6b2eg6jsm5qoskp3fjfhlzbmkavlhji74thedslz6kdpmplm",
+          "alt": "",
+          "aspectRatio": {
+            "height": 2048,
+            "width": 1443
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:3qcxyhk62khekfliri6jwmsm/app.bsky.feed.post/3n4u7edy5qc2y": {
+    "uri": "at://did:plc:3qcxyhk62khekfliri6jwmsm/app.bsky.feed.post/3n4u7edy5qc2y",
+    "cid": "bafyreia4wxqudfrdhqw3gw2mvd3vmgxlc2wapsodfbs3622aq5nl4cht3i",
+    "author": "unasaka0309.bsky.social",
+    "authorName": "うなさか",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3qcxyhk62khekfliri6jwmsm/bafkreig5mkjftq3rzvrh7jpossbpppp65pywvalk6osbizpp63b6iyw624",
+    "text": "ベスト制服",
+    "createdAt": "2026-12-17T09:51:07.658Z",
+    "replyCount": 3,
+    "repostCount": 57,
+    "likeCount": 236,
+    "indexedAt": "2026-12-17T09:51:12.855Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3qcxyhk62khekfliri6jwmsm/bafkreidxrujmkfnsdr7hphbl5h5vjma26lg5a45qwn7psgvsniyrqy72qm",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:3qcxyhk62khekfliri6jwmsm/bafkreidxrujmkfnsdr7hphbl5h5vjma26lg5a45qwn7psgvsniyrqy72qm",
+          "alt": "",
+          "aspectRatio": {
+            "height": 4000,
+            "width": 2213
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
   }
 }
