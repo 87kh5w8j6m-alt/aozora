@@ -237063,8 +237063,8 @@
     "text": "",
     "createdAt": "2026-12-15T21:48:55.941Z",
     "replyCount": 0,
-    "repostCount": 113,
-    "likeCount": 524,
+    "repostCount": 114,
+    "likeCount": 527,
     "indexedAt": "2026-12-15T21:49:10.059Z",
     "embed": {
       "images": [
@@ -237245,6 +237245,21 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-16T22:10:38.759Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4tk3ekdxc2f": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4tk3ekdxc2f",
+    "cid": "bafyreidh4mh5dbhzl2jnxkiru6nhpohxszspme5wgkn3qszn4ai2jupala",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "お昼ごはんとする",
+    "createdAt": "2026-12-17T03:30:17.689Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-17T03:30:18.057Z",
     "embed": null,
     "isRepost": false
   }
