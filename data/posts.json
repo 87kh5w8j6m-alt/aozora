@@ -235812,7 +235812,7 @@
     "createdAt": "2026-12-09T08:31:35.022Z",
     "replyCount": 0,
     "repostCount": 20,
-    "likeCount": 88,
+    "likeCount": 89,
     "indexedAt": "2026-12-09T08:31:35.959Z",
     "embed": null,
     "isRepost": true
@@ -235975,7 +235975,7 @@
     "createdAt": "2026-12-10T21:45:30.300Z",
     "replyCount": 0,
     "repostCount": 116,
-    "likeCount": 481,
+    "likeCount": 482,
     "indexedAt": "2026-12-10T21:45:36.158Z",
     "embed": {
       "images": [
@@ -236113,7 +236113,7 @@
         "labels": [],
         "likeCount": 781,
         "replyCount": 1,
-        "repostCount": 552,
+        "repostCount": 553,
         "quoteCount": 25,
         "indexedAt": "2026-12-10T22:44:46.066Z",
         "embeds": [
@@ -237474,8 +237474,8 @@
     "text": "ベスト制服",
     "createdAt": "2026-12-17T09:51:07.658Z",
     "replyCount": 3,
-    "repostCount": 121,
-    "likeCount": 537,
+    "repostCount": 122,
+    "likeCount": 543,
     "indexedAt": "2026-12-17T09:51:12.855Z",
     "embed": {
       "images": [
@@ -237547,8 +237547,8 @@
     "text": "",
     "createdAt": "2026-12-17T22:31:27.254Z",
     "replyCount": 0,
-    "repostCount": 108,
-    "likeCount": 435,
+    "repostCount": 113,
+    "likeCount": 463,
     "indexedAt": "2026-12-17T22:31:32.256Z",
     "embed": {
       "images": [
@@ -237575,8 +237575,8 @@
     "text": "投稿の編集機能を、誰でも使えるようになりました！\n\n投稿してから5分以内であれば、投稿の「…」メニューから本文を直せます。編集は1つの投稿につき1回までで、画像のALTテキストも編集できます。\n\nメニューに編集が表示されない場合は、アプリを完全に終了してから開き直すか、ブラウザで強制的に再読み込みしてみてください。\n\nなお、編集の履歴は公開され、誰でも見ることができます。",
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
-    "repostCount": 1492,
-    "likeCount": 1518,
+    "repostCount": 1529,
+    "likeCount": 1553,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -237647,7 +237647,7 @@
           "text": "投稿の編集機能を、ベータ版で公開しました！\n\n投稿してから5分以内であれば、本文を直せます。編集は1つの投稿につき1回までです。\n\n画像のALTテキストも編集できます。ただし、投稿したあとに画像や動画そのものを差し替えることはできません。\n\nまた、編集の履歴は公開され、誰でも見ることができます。\n\n「設定」＞「ベータ版の機能」から使えるようになります。ぜひ試して、ご意見をお聞かせください。"
         },
         "labels": [],
-        "likeCount": 2675,
+        "likeCount": 2677,
         "replyCount": 18,
         "repostCount": 2708,
         "quoteCount": 109,
