@@ -236557,7 +236557,7 @@
     "createdAt": "2026-12-13T07:30:19.254Z",
     "replyCount": 4,
     "repostCount": 2458,
-    "likeCount": 1659,
+    "likeCount": 1660,
     "indexedAt": "2026-12-13T07:30:22.356Z",
     "embed": {
       "images": [
@@ -237063,8 +237063,8 @@
     "text": "",
     "createdAt": "2026-12-15T21:48:55.941Z",
     "replyCount": 0,
-    "repostCount": 119,
-    "likeCount": 538,
+    "repostCount": 120,
+    "likeCount": 539,
     "indexedAt": "2026-12-15T21:49:10.059Z",
     "embed": {
       "images": [
@@ -237418,8 +237418,8 @@
     "text": "",
     "createdAt": "2026-12-17T05:36:46.861Z",
     "replyCount": 0,
-    "repostCount": 108,
-    "likeCount": 426,
+    "repostCount": 109,
+    "likeCount": 428,
     "indexedAt": "2026-12-17T05:36:54.954Z",
     "embed": {
       "images": [
@@ -237474,8 +237474,8 @@
     "text": "ベスト制服",
     "createdAt": "2026-12-17T09:51:07.658Z",
     "replyCount": 3,
-    "repostCount": 114,
-    "likeCount": 514,
+    "repostCount": 117,
+    "likeCount": 523,
     "indexedAt": "2026-12-17T09:51:12.855Z",
     "embed": {
       "images": [
@@ -237547,8 +237547,8 @@
     "text": "",
     "createdAt": "2026-12-17T22:31:27.254Z",
     "replyCount": 0,
-    "repostCount": 87,
-    "likeCount": 357,
+    "repostCount": 89,
+    "likeCount": 374,
     "indexedAt": "2026-12-17T22:31:32.256Z",
     "embed": {
       "images": [
@@ -237575,8 +237575,8 @@
     "text": "投稿の編集機能を、誰でも使えるようになりました！\n\n投稿してから5分以内であれば、投稿の「…」メニューから本文を直せます。編集は1つの投稿につき1回までで、画像のALTテキストも編集できます。\n\nメニューに編集が表示されない場合は、アプリを完全に終了してから開き直すか、ブラウザで強制的に再読み込みしてみてください。\n\nなお、編集の履歴は公開され、誰でも見ることができます。",
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
-    "repostCount": 1172,
-    "likeCount": 1157,
+    "repostCount": 1318,
+    "likeCount": 1297,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -237647,10 +237647,10 @@
           "text": "投稿の編集機能を、ベータ版で公開しました！\n\n投稿してから5分以内であれば、本文を直せます。編集は1つの投稿につき1回までです。\n\n画像のALTテキストも編集できます。ただし、投稿したあとに画像や動画そのものを差し替えることはできません。\n\nまた、編集の履歴は公開され、誰でも見ることができます。\n\n「設定」＞「ベータ版の機能」から使えるようになります。ぜひ試して、ご意見をお聞かせください。"
         },
         "labels": [],
-        "likeCount": 2665,
+        "likeCount": 2668,
         "replyCount": 18,
-        "repostCount": 2702,
-        "quoteCount": 111,
+        "repostCount": 2705,
+        "quoteCount": 110,
         "indexedAt": "2026-12-15T22:11:31.154Z",
         "editedAt": "2026-12-15T22:12:43.153Z",
         "embeds": [
@@ -237693,6 +237693,44 @@
       },
       "$type": "app.bsky.embed.external#view"
     },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4w3qywt222h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4w3qywt222h",
+    "cid": "bafyreid7q24m44ayertnnycvc5f2jpnpuvnhdn7er4dleuu3ucphyvlprq",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "岩佐歩夢、KCMGからの参戦が正式発表。TEAM IMPULの2台体制が復活｜トヨタ2027年スーパーフォーミュラ体制発表 jp.motorsport.com/super-formul...",
+    "createdAt": "2026-12-18T03:51:56.800Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-18T03:52:12.154Z",
+    "embed": {
+      "external": {
+        "uri": "https://jp.motorsport.com/super-formula/news/toyota-2027-sf-lineup/10883574/?utm_source=RSS",
+        "title": "岩佐歩夢、KCMGからの参戦が正式発表。TEAM IMPULの2台体制が復活｜トヨタ2027年スーパーフォーミュラ体制発表",
+        "description": "トヨタが2027年のスーパーフォーミュラの参戦体制を発表。岩佐歩夢がKCMGから参戦することが正式にアナウンスされた。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreiclubcq2jaa4yt7rvrdpv763rzmkfg62oul7g2lciksok7t4rn5ki"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4w2olv7hc2h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4w2olv7hc2h",
+    "cid": "bafyreifb33oa46hc3fooeur6ohjvn3rfha5fukpovwmrbvenwnlupdynu4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "お昼ごはんとする",
+    "createdAt": "2026-12-18T03:32:42.265Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-18T03:32:42.561Z",
+    "embed": null,
     "isRepost": false
   }
 }
