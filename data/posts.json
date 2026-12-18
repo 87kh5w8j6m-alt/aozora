@@ -236945,7 +236945,7 @@
     "createdAt": "2026-12-14T21:56:20.211Z",
     "replyCount": 0,
     "repostCount": 96,
-    "likeCount": 399,
+    "likeCount": 400,
     "indexedAt": "2026-12-14T21:56:30.354Z",
     "embed": {
       "images": [
@@ -237064,7 +237064,7 @@
     "createdAt": "2026-12-15T21:48:55.941Z",
     "replyCount": 0,
     "repostCount": 120,
-    "likeCount": 541,
+    "likeCount": 542,
     "indexedAt": "2026-12-15T21:49:10.059Z",
     "embed": {
       "images": [
@@ -237419,7 +237419,7 @@
     "createdAt": "2026-12-17T05:36:46.861Z",
     "replyCount": 0,
     "repostCount": 109,
-    "likeCount": 435,
+    "likeCount": 437,
     "indexedAt": "2026-12-17T05:36:54.954Z",
     "embed": {
       "images": [
@@ -237475,7 +237475,7 @@
     "createdAt": "2026-12-17T09:51:07.658Z",
     "replyCount": 3,
     "repostCount": 123,
-    "likeCount": 554,
+    "likeCount": 555,
     "indexedAt": "2026-12-17T09:51:12.855Z",
     "embed": {
       "images": [
@@ -237547,8 +237547,8 @@
     "text": "",
     "createdAt": "2026-12-17T22:31:27.254Z",
     "replyCount": 0,
-    "repostCount": 119,
-    "likeCount": 513,
+    "repostCount": 121,
+    "likeCount": 522,
     "indexedAt": "2026-12-17T22:31:32.256Z",
     "embed": {
       "images": [
@@ -237575,8 +237575,8 @@
     "text": "投稿の編集機能を、誰でも使えるようになりました！\n\n投稿してから5分以内であれば、投稿の「…」メニューから本文を直せます。編集は1つの投稿につき1回までで、画像のALTテキストも編集できます。\n\nメニューに編集が表示されない場合は、アプリを完全に終了してから開き直すか、ブラウザで強制的に再読み込みしてみてください。\n\nなお、編集の履歴は公開され、誰でも見ることができます。",
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
-    "repostCount": 1612,
-    "likeCount": 1686,
+    "repostCount": 1637,
+    "likeCount": 1720,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -237647,7 +237647,7 @@
           "text": "投稿の編集機能を、ベータ版で公開しました！\n\n投稿してから5分以内であれば、本文を直せます。編集は1つの投稿につき1回までです。\n\n画像のALTテキストも編集できます。ただし、投稿したあとに画像や動画そのものを差し替えることはできません。\n\nまた、編集の履歴は公開され、誰でも見ることができます。\n\n「設定」＞「ベータ版の機能」から使えるようになります。ぜひ試して、ご意見をお聞かせください。"
         },
         "labels": [],
-        "likeCount": 2685,
+        "likeCount": 2686,
         "replyCount": 18,
         "repostCount": 2713,
         "quoteCount": 109,
@@ -237743,7 +237743,7 @@
     "createdAt": "2026-12-18T04:00:43.081Z",
     "replyCount": 0,
     "repostCount": 0,
-    "likeCount": 0,
+    "likeCount": 1,
     "indexedAt": "2026-12-18T04:00:44.162Z",
     "embed": {
       "record": {
