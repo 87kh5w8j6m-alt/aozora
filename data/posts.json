@@ -232876,8 +232876,8 @@
     "text": "プリキュア第24弾は「ファンたじっくプリキュア！」\r\n\r\n✨キャッチコピーは「かがやけ！みんなの笑顔！ファンたじっくなパーティーへようこそ！」\r\n🎉ロゴにはクラッカーやガーランド、“FUNtasic Precure!”の文字も\r\n\r\nhttps://natalie.mu/comic/news/699631?utm_source=bluesky&utm_medium=social",
     "createdAt": "2026-11-26T06:00:10+09:00",
     "replyCount": 0,
-    "repostCount": 79,
-    "likeCount": 101,
+    "repostCount": 80,
+    "likeCount": 102,
     "indexedAt": "2026-11-25T21:00:13.857Z",
     "embed": {
       "images": [
@@ -237419,7 +237419,7 @@
     "createdAt": "2026-12-17T05:36:46.861Z",
     "replyCount": 0,
     "repostCount": 109,
-    "likeCount": 437,
+    "likeCount": 438,
     "indexedAt": "2026-12-17T05:36:54.954Z",
     "embed": {
       "images": [
@@ -237548,7 +237548,7 @@
     "createdAt": "2026-12-17T22:31:27.254Z",
     "replyCount": 0,
     "repostCount": 121,
-    "likeCount": 522,
+    "likeCount": 529,
     "indexedAt": "2026-12-17T22:31:32.256Z",
     "embed": {
       "images": [
@@ -237575,8 +237575,8 @@
     "text": "投稿の編集機能を、誰でも使えるようになりました！\n\n投稿してから5分以内であれば、投稿の「…」メニューから本文を直せます。編集は1つの投稿につき1回までで、画像のALTテキストも編集できます。\n\nメニューに編集が表示されない場合は、アプリを完全に終了してから開き直すか、ブラウザで強制的に再読み込みしてみてください。\n\nなお、編集の履歴は公開され、誰でも見ることができます。",
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
-    "repostCount": 1637,
-    "likeCount": 1720,
+    "repostCount": 1662,
+    "likeCount": 1756,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -237647,7 +237647,7 @@
           "text": "投稿の編集機能を、ベータ版で公開しました！\n\n投稿してから5分以内であれば、本文を直せます。編集は1つの投稿につき1回までです。\n\n画像のALTテキストも編集できます。ただし、投稿したあとに画像や動画そのものを差し替えることはできません。\n\nまた、編集の履歴は公開され、誰でも見ることができます。\n\n「設定」＞「ベータ版の機能」から使えるようになります。ぜひ試して、ご意見をお聞かせください。"
         },
         "labels": [],
-        "likeCount": 2686,
+        "likeCount": 2687,
         "replyCount": 18,
         "repostCount": 2713,
         "quoteCount": 109,
@@ -237954,6 +237954,21 @@
       },
       "$type": "app.bsky.embed.record#view"
     },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4wyhernqc2v": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4wyhernqc2v",
+    "cid": "bafyreid6lvzrher52hcdxle4m4ksknxe4vfovhlt3v5vhbkh4jglrcoebi",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "忘年会よっつめ？これでラストな気がする",
+    "createdAt": "2026-12-18T12:25:31.725356Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-18T12:25:32.258Z",
+    "embed": null,
     "isRepost": false
   }
 }
