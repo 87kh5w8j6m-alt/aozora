@@ -237419,7 +237419,7 @@
     "createdAt": "2026-12-17T05:36:46.861Z",
     "replyCount": 0,
     "repostCount": 109,
-    "likeCount": 428,
+    "likeCount": 430,
     "indexedAt": "2026-12-17T05:36:54.954Z",
     "embed": {
       "images": [
@@ -237447,7 +237447,7 @@
     "createdAt": "2026-12-17T09:26:04.065Z",
     "replyCount": 0,
     "repostCount": 7,
-    "likeCount": 20,
+    "likeCount": 21,
     "indexedAt": "2026-12-17T09:26:05.455Z",
     "embed": {
       "images": [
@@ -237474,8 +237474,8 @@
     "text": "ベスト制服",
     "createdAt": "2026-12-17T09:51:07.658Z",
     "replyCount": 3,
-    "repostCount": 117,
-    "likeCount": 523,
+    "repostCount": 118,
+    "likeCount": 527,
     "indexedAt": "2026-12-17T09:51:12.855Z",
     "embed": {
       "images": [
@@ -237547,8 +237547,8 @@
     "text": "",
     "createdAt": "2026-12-17T22:31:27.254Z",
     "replyCount": 0,
-    "repostCount": 89,
-    "likeCount": 374,
+    "repostCount": 94,
+    "likeCount": 388,
     "indexedAt": "2026-12-17T22:31:32.256Z",
     "embed": {
       "images": [
@@ -237575,8 +237575,8 @@
     "text": "投稿の編集機能を、誰でも使えるようになりました！\n\n投稿してから5分以内であれば、投稿の「…」メニューから本文を直せます。編集は1つの投稿につき1回までで、画像のALTテキストも編集できます。\n\nメニューに編集が表示されない場合は、アプリを完全に終了してから開き直すか、ブラウザで強制的に再読み込みしてみてください。\n\nなお、編集の履歴は公開され、誰でも見ることができます。",
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
-    "repostCount": 1318,
-    "likeCount": 1297,
+    "repostCount": 1401,
+    "likeCount": 1396,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -237647,9 +237647,9 @@
           "text": "投稿の編集機能を、ベータ版で公開しました！\n\n投稿してから5分以内であれば、本文を直せます。編集は1つの投稿につき1回までです。\n\n画像のALTテキストも編集できます。ただし、投稿したあとに画像や動画そのものを差し替えることはできません。\n\nまた、編集の履歴は公開され、誰でも見ることができます。\n\n「設定」＞「ベータ版の機能」から使えるようになります。ぜひ試して、ご意見をお聞かせください。"
         },
         "labels": [],
-        "likeCount": 2668,
+        "likeCount": 2674,
         "replyCount": 18,
-        "repostCount": 2705,
+        "repostCount": 2708,
         "quoteCount": 110,
         "indexedAt": "2026-12-15T22:11:31.154Z",
         "editedAt": "2026-12-15T22:12:43.153Z",
@@ -237731,6 +237731,229 @@
     "likeCount": 0,
     "indexedAt": "2026-12-18T03:32:42.561Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4w4aotme22h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4w4aotme22h",
+    "cid": "bafyreiczfz6dkr4m627hio3llmrmamstbee34my5hzganhgxfhkigy4c7m",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "\"各チーム名の頭にはTOYOTA GAZOO Racingを意味する“TGR”ではなく、TOYOTA Racingを意味する“TR”が冠されている。\"GTはTRなの？わけわかめ",
+    "createdAt": "2026-12-18T04:00:43.081Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-18T04:00:44.162Z",
+    "embed": {
+      "record": {
+        "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4w47acymc2h",
+        "cid": "bafyreictszgbecf4bsog4uair5rw5bq3moiq4xu6ft4b5uvnzg7rt2k6m4",
+        "author": {
+          "did": "did:plc:zmxcnz6t2ktcy3g7x5y4ozvc",
+          "handle": "jiminynseries.bsky.social",
+          "displayName": "じみニー",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+          "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreigiijx66wfzjec7r2byeopaizihj4jtzm42yoe6uswkbrix3cvhje",
+          "associated": {
+            "chat": {
+              "allowIncoming": "following"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "viewer": {
+            "muted": false,
+            "mutedOnlyReposts": false,
+            "mutedOnlyQuoteposts": false,
+            "blockedBy": false
+          },
+          "labels": [],
+          "createdAt": "2023-04-28T15:10:42.311Z"
+        },
+        "value": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-12-18T03:59:54.302Z",
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "description": "トヨタが2027年のスーパーGT・GT500クラスの参戦体制を発表。陣営内でシャッフルが起こり、多くのチームがラインアップを変更した。",
+              "thumb": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreid5cta322jzwqpnhdvatpoykb2ingl5c4htifz3aj3fg6vkrck26i"
+                },
+                "mimeType": "image/jpeg",
+                "size": 578993
+              },
+              "title": "au TOM’S坪井翔の後任は福住仁嶺に！　元F1ドライバーのドゥーハンがSARD入り｜トヨタ2027年スーパーGT・GT500体制発表",
+              "uri": "https://jp.motorsport.com/supergt/news/toyota-sgt-gt500-lineup-2027/10883573/?utm_source=RSS"
+            }
+          },
+          "facets": [
+            {
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://jp.motorsport.com/supergt/news/toyota-sgt-gt500-lineup-2027/10883573/"
+                }
+              ],
+              "index": {
+                "byteEnd": 190,
+                "byteStart": 157
+              }
+            }
+          ],
+          "langs": [
+            "ja"
+          ],
+          "text": "Au TOM’S坪井翔の後任は福住仁嶺に！　元F1ドライバーのドゥーハンがSARD入り｜トヨタ2027年スーパーGT・GT500体制発表 jp.motorsport.com/supergt/news..."
+        },
+        "labels": [],
+        "likeCount": 0,
+        "replyCount": 0,
+        "repostCount": 0,
+        "quoteCount": 1,
+        "indexedAt": "2026-12-18T03:59:58.155Z",
+        "embeds": [
+          {
+            "external": {
+              "uri": "https://jp.motorsport.com/supergt/news/toyota-sgt-gt500-lineup-2027/10883573/?utm_source=RSS",
+              "title": "au TOM’S坪井翔の後任は福住仁嶺に！　元F1ドライバーのドゥーハンがSARD入り｜トヨタ2027年スーパーGT・GT500体制発表",
+              "description": "トヨタが2027年のスーパーGT・GT500クラスの参戦体制を発表。陣営内でシャッフルが起こり、多くのチームがラインアップを変更した。",
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreid5cta322jzwqpnhdvatpoykb2ingl5c4htifz3aj3fg6vkrck26i"
+            },
+            "$type": "app.bsky.embed.external#view"
+          }
+        ],
+        "$type": "app.bsky.embed.record#viewRecord"
+      },
+      "$type": "app.bsky.embed.record#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4w47acymc2h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4w47acymc2h",
+    "cid": "bafyreictszgbecf4bsog4uair5rw5bq3moiq4xu6ft4b5uvnzg7rt2k6m4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "Au TOM’S坪井翔の後任は福住仁嶺に！　元F1ドライバーのドゥーハンがSARD入り｜トヨタ2027年スーパーGT・GT500体制発表 jp.motorsport.com/supergt/news...",
+    "createdAt": "2026-12-18T03:59:54.302Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-18T03:59:58.155Z",
+    "embed": {
+      "external": {
+        "uri": "https://jp.motorsport.com/supergt/news/toyota-sgt-gt500-lineup-2027/10883573/?utm_source=RSS",
+        "title": "au TOM’S坪井翔の後任は福住仁嶺に！　元F1ドライバーのドゥーハンがSARD入り｜トヨタ2027年スーパーGT・GT500体制発表",
+        "description": "トヨタが2027年のスーパーGT・GT500クラスの参戦体制を発表。陣営内でシャッフルが起こり、多くのチームがラインアップを変更した。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreid5cta322jzwqpnhdvatpoykb2ingl5c4htifz3aj3fg6vkrck26i"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4w3rzvj222h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4w3rzvj222h",
+    "cid": "bafyreibofb3cjkyczr4m5ovudlyqrambecctzdbh55n6ru2zv7spkubzea",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "IMPULの2台体制が復活が嬉しいね",
+    "createdAt": "2026-12-18T03:52:31.360Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-18T03:52:32.659Z",
+    "embed": {
+      "record": {
+        "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4w3qywt222h",
+        "cid": "bafyreid7q24m44ayertnnycvc5f2jpnpuvnhdn7er4dleuu3ucphyvlprq",
+        "author": {
+          "did": "did:plc:zmxcnz6t2ktcy3g7x5y4ozvc",
+          "handle": "jiminynseries.bsky.social",
+          "displayName": "じみニー",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+          "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreigiijx66wfzjec7r2byeopaizihj4jtzm42yoe6uswkbrix3cvhje",
+          "associated": {
+            "chat": {
+              "allowIncoming": "following"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "viewer": {
+            "muted": false,
+            "mutedOnlyReposts": false,
+            "mutedOnlyQuoteposts": false,
+            "blockedBy": false
+          },
+          "labels": [],
+          "createdAt": "2023-04-28T15:10:42.311Z"
+        },
+        "value": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2026-12-18T03:51:56.800Z",
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "description": "トヨタが2027年のスーパーフォーミュラの参戦体制を発表。岩佐歩夢がKCMGから参戦することが正式にアナウンスされた。",
+              "thumb": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreiclubcq2jaa4yt7rvrdpv763rzmkfg62oul7g2lciksok7t4rn5ki"
+                },
+                "mimeType": "image/jpeg",
+                "size": 857066
+              },
+              "title": "岩佐歩夢、KCMGからの参戦が正式発表。TEAM IMPULの2台体制が復活｜トヨタ2027年スーパーフォーミュラ体制発表",
+              "uri": "https://jp.motorsport.com/super-formula/news/toyota-2027-sf-lineup/10883574/?utm_source=RSS"
+            }
+          },
+          "facets": [
+            {
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://jp.motorsport.com/super-formula/news/toyota-2027-sf-lineup/10883574/"
+                }
+              ],
+              "index": {
+                "byteEnd": 179,
+                "byteStart": 146
+              }
+            }
+          ],
+          "langs": [
+            "ja"
+          ],
+          "text": "岩佐歩夢、KCMGからの参戦が正式発表。TEAM IMPULの2台体制が復活｜トヨタ2027年スーパーフォーミュラ体制発表 jp.motorsport.com/super-formul..."
+        },
+        "labels": [],
+        "likeCount": 0,
+        "replyCount": 0,
+        "repostCount": 0,
+        "quoteCount": 1,
+        "indexedAt": "2026-12-18T03:52:12.154Z",
+        "embeds": [
+          {
+            "external": {
+              "uri": "https://jp.motorsport.com/super-formula/news/toyota-2027-sf-lineup/10883574/?utm_source=RSS",
+              "title": "岩佐歩夢、KCMGからの参戦が正式発表。TEAM IMPULの2台体制が復活｜トヨタ2027年スーパーフォーミュラ体制発表",
+              "description": "トヨタが2027年のスーパーフォーミュラの参戦体制を発表。岩佐歩夢がKCMGから参戦することが正式にアナウンスされた。",
+              "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreiclubcq2jaa4yt7rvrdpv763rzmkfg62oul7g2lciksok7t4rn5ki"
+            },
+            "$type": "app.bsky.embed.external#view"
+          }
+        ],
+        "$type": "app.bsky.embed.record#viewRecord"
+      },
+      "$type": "app.bsky.embed.record#view"
+    },
     "isRepost": false
   }
 }
