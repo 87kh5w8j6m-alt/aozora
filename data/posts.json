@@ -235975,7 +235975,7 @@
     "createdAt": "2026-12-10T21:45:30.300Z",
     "replyCount": 0,
     "repostCount": 116,
-    "likeCount": 480,
+    "likeCount": 481,
     "indexedAt": "2026-12-10T21:45:36.158Z",
     "embed": {
       "images": [
@@ -237064,7 +237064,7 @@
     "createdAt": "2026-12-15T21:48:55.941Z",
     "replyCount": 0,
     "repostCount": 119,
-    "likeCount": 537,
+    "likeCount": 538,
     "indexedAt": "2026-12-15T21:49:10.059Z",
     "embed": {
       "images": [
@@ -237419,7 +237419,7 @@
     "createdAt": "2026-12-17T05:36:46.861Z",
     "replyCount": 0,
     "repostCount": 108,
-    "likeCount": 423,
+    "likeCount": 426,
     "indexedAt": "2026-12-17T05:36:54.954Z",
     "embed": {
       "images": [
@@ -237475,7 +237475,7 @@
     "createdAt": "2026-12-17T09:51:07.658Z",
     "replyCount": 3,
     "repostCount": 113,
-    "likeCount": 504,
+    "likeCount": 510,
     "indexedAt": "2026-12-17T09:51:12.855Z",
     "embed": {
       "images": [
@@ -237547,8 +237547,8 @@
     "text": "",
     "createdAt": "2026-12-17T22:31:27.254Z",
     "replyCount": 0,
-    "repostCount": 78,
-    "likeCount": 292,
+    "repostCount": 85,
+    "likeCount": 333,
     "indexedAt": "2026-12-17T22:31:32.256Z",
     "embed": {
       "images": [
@@ -237575,8 +237575,8 @@
     "text": "投稿の編集機能を、誰でも使えるようになりました！\n\n投稿してから5分以内であれば、投稿の「…」メニューから本文を直せます。編集は1つの投稿につき1回までで、画像のALTテキストも編集できます。\n\nメニューに編集が表示されない場合は、アプリを完全に終了してから開き直すか、ブラウザで強制的に再読み込みしてみてください。\n\nなお、編集の履歴は公開され、誰でも見ることができます。",
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
-    "repostCount": 925,
-    "likeCount": 892,
+    "repostCount": 1076,
+    "likeCount": 1051,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -237647,10 +237647,10 @@
           "text": "投稿の編集機能を、ベータ版で公開しました！\n\n投稿してから5分以内であれば、本文を直せます。編集は1つの投稿につき1回までです。\n\n画像のALTテキストも編集できます。ただし、投稿したあとに画像や動画そのものを差し替えることはできません。\n\nまた、編集の履歴は公開され、誰でも見ることができます。\n\n「設定」＞「ベータ版の機能」から使えるようになります。ぜひ試して、ご意見をお聞かせください。"
         },
         "labels": [],
-        "likeCount": 2660,
+        "likeCount": 2662,
         "replyCount": 18,
         "repostCount": 2698,
-        "quoteCount": 110,
+        "quoteCount": 111,
         "indexedAt": "2026-12-15T22:11:31.154Z",
         "editedAt": "2026-12-15T22:12:43.153Z",
         "embeds": [
