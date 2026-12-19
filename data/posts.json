@@ -237548,7 +237548,7 @@
     "createdAt": "2026-12-17T22:31:27.254Z",
     "replyCount": 0,
     "repostCount": 130,
-    "likeCount": 578,
+    "likeCount": 579,
     "indexedAt": "2026-12-17T22:31:32.256Z",
     "embed": {
       "images": [
@@ -237575,8 +237575,8 @@
     "text": "投稿の編集機能を、誰でも使えるようになりました！\n\n投稿してから5分以内であれば、投稿の「…」メニューから本文を直せます。編集は1つの投稿につき1回までで、画像のALTテキストも編集できます。\n\nメニューに編集が表示されない場合は、アプリを完全に終了してから開き直すか、ブラウザで強制的に再読み込みしてみてください。\n\nなお、編集の履歴は公開され、誰でも見ることができます。",
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
-    "repostCount": 1793,
-    "likeCount": 1969,
+    "repostCount": 1799,
+    "likeCount": 1977,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -237647,9 +237647,9 @@
           "text": "投稿の編集機能を、ベータ版で公開しました！\n\n投稿してから5分以内であれば、本文を直せます。編集は1つの投稿につき1回までです。\n\n画像のALTテキストも編集できます。ただし、投稿したあとに画像や動画そのものを差し替えることはできません。\n\nまた、編集の履歴は公開され、誰でも見ることができます。\n\n「設定」＞「ベータ版の機能」から使えるようになります。ぜひ試して、ご意見をお聞かせください。"
         },
         "labels": [],
-        "likeCount": 2699,
+        "likeCount": 2700,
         "replyCount": 18,
-        "repostCount": 2731,
+        "repostCount": 2732,
         "quoteCount": 108,
         "indexedAt": "2026-12-15T22:11:31.154Z",
         "editedAt": "2026-12-15T22:12:43.153Z",
@@ -238010,8 +238010,8 @@
     "text": "",
     "createdAt": "2026-12-18T21:48:51.285Z",
     "replyCount": 0,
-    "repostCount": 90,
-    "likeCount": 363,
+    "repostCount": 92,
+    "likeCount": 372,
     "indexedAt": "2026-12-18T21:48:57.158Z",
     "embed": {
       "images": [
@@ -238041,6 +238041,51 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-19T03:16:48.957Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4z7kmkf262n": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4z7kmkf262n",
+    "cid": "bafyreidqdskctkz2kuge6zpo2sndipbb5fvb34x6rvgfl7oed2mjfigrxy",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "浅野真澄・堀江由衣のHappy Birthday わたしたち 第59回聴取終了。",
+    "createdAt": "2026-12-19T09:37:56.152014Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-19T09:37:56.758Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4z5kfcudr2d": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4z5kfcudr2d",
+    "cid": "bafyreidezdxb3ua7ov3qa3mfk35cmgpdcddants3onrlm7j6ypkkccv6o4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "堀江由衣の天使のたまご 第1264回聴取終了。公録！絶対行きたい！！",
+    "createdAt": "2026-12-19T09:02:01.112372Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-19T09:02:01.759Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4z5eych4k2h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4z5eych4k2h",
+    "cid": "bafyreiglwq5r4emn4d7yaawi3si4bqumycehfriccbhm5weqod4vkr5pca",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "ポッドキャストを聞き続けるのは脳が疲れるからラジオみたいに「ここで1曲お聴きいただきましょう」が欲しいというのは何度も言っているんだけれど、権利的に難しい。ポッドキャストの再生中に不定期にフェードアウトしてApple Musicとかspotifyに切り替わって、1曲終ったらポッドキャスにフェードインするようなことは出来ないかしら。",
+    "createdAt": "2026-12-19T08:59:00.177Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-19T08:59:00.559Z",
     "embed": null,
     "isRepost": false
   }
