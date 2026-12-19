@@ -236111,7 +236111,7 @@
           "text": "v1.139.1 を公開しました。\n\nBlueskyの投稿を「画像として共有」できるようになりました！\n\n友だちに送ったり、グループチャットで共有したり、Instagramのストーリーズに載せたりもできます。ダークモードの背景も用意しています。\n\nただし、投稿した人が「ログアウトしたユーザーに自分のアカウントを表示しないようアプリやサイトに求める」を有効にしている場合は、その人の投稿は画像として共有できません。\n\nもし「画像として共有」が表示されない場合は、モバイルアプリを最新版に更新してみてください。"
         },
         "labels": [],
-        "likeCount": 782,
+        "likeCount": 781,
         "replyCount": 1,
         "repostCount": 553,
         "quoteCount": 25,
@@ -237548,7 +237548,7 @@
     "createdAt": "2026-12-17T22:31:27.254Z",
     "replyCount": 0,
     "repostCount": 131,
-    "likeCount": 580,
+    "likeCount": 581,
     "indexedAt": "2026-12-17T22:31:32.256Z",
     "embed": {
       "images": [
@@ -237575,8 +237575,8 @@
     "text": "投稿の編集機能を、誰でも使えるようになりました！\n\n投稿してから5分以内であれば、投稿の「…」メニューから本文を直せます。編集は1つの投稿につき1回までで、画像のALTテキストも編集できます。\n\nメニューに編集が表示されない場合は、アプリを完全に終了してから開き直すか、ブラウザで強制的に再読み込みしてみてください。\n\nなお、編集の履歴は公開され、誰でも見ることができます。",
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
-    "repostCount": 1803,
-    "likeCount": 1980,
+    "repostCount": 1804,
+    "likeCount": 1983,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -237647,7 +237647,7 @@
           "text": "投稿の編集機能を、ベータ版で公開しました！\n\n投稿してから5分以内であれば、本文を直せます。編集は1つの投稿につき1回までです。\n\n画像のALTテキストも編集できます。ただし、投稿したあとに画像や動画そのものを差し替えることはできません。\n\nまた、編集の履歴は公開され、誰でも見ることができます。\n\n「設定」＞「ベータ版の機能」から使えるようになります。ぜひ試して、ご意見をお聞かせください。"
         },
         "labels": [],
-        "likeCount": 2700,
+        "likeCount": 2701,
         "replyCount": 18,
         "repostCount": 2732,
         "quoteCount": 108,
@@ -238010,8 +238010,8 @@
     "text": "",
     "createdAt": "2026-12-18T21:48:51.285Z",
     "replyCount": 0,
-    "repostCount": 94,
-    "likeCount": 381,
+    "repostCount": 96,
+    "likeCount": 387,
     "indexedAt": "2026-12-18T21:48:57.158Z",
     "embed": {
       "images": [
@@ -238087,6 +238087,29 @@
     "likeCount": 0,
     "indexedAt": "2026-12-19T08:59:00.559Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4zg2j5u4b2t": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4zg2j5u4b2t",
+    "cid": "bafyreigqjirjxqzd4jf7yylyy353rl5aja76c2vdhsphwfbdz7eqoejvfe",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "J SPORTSオンデマンド | 第2戦 筑波サーキット 【特別編 GC Returns】 GTV 2026 ～SUPER GT トークバラエティ～ https://jod.jsports.co.jp/p/motor/supergt/113719-V",
+    "createdAt": "2026-12-19T11:34:11.942749Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-19T11:34:12.957Z",
+    "embed": {
+      "external": {
+        "uri": "https://jod.jsports.co.jp/p/motor/supergt/113719-V",
+        "title": "第2戦 筑波サーキット 【特別編 GC Returns】 GTV 2026 ～SUPER GT トークバラエティ～｜視聴画面｜J SPORTSオンデマンド【公式】",
+        "description": "第2戦 筑波サーキット 【特別編 GC Returns】 GTV 2026 ～SUPER GT トークバラエティ～を楽しむなら、J SPORTS（ジェイスポーツ）オンデマンドで。PC、スマホ、タブレット、スマートテレビ（Chromecastなど）で、スポーツをいつでもどこでも楽しもう。登録無料のJ SPORTS IDで今すぐログイン。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreihbqcbukfs42t42okdbdm2he23joy2m57x5646c52k5lhhn62lxce"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
     "isRepost": false
   }
 }
