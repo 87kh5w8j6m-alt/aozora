@@ -237576,7 +237576,7 @@
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
     "repostCount": 1806,
-    "likeCount": 1986,
+    "likeCount": 1987,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -237647,7 +237647,7 @@
           "text": "投稿の編集機能を、ベータ版で公開しました！\n\n投稿してから5分以内であれば、本文を直せます。編集は1つの投稿につき1回までです。\n\n画像のALTテキストも編集できます。ただし、投稿したあとに画像や動画そのものを差し替えることはできません。\n\nまた、編集の履歴は公開され、誰でも見ることができます。\n\n「設定」＞「ベータ版の機能」から使えるようになります。ぜひ試して、ご意見をお聞かせください。"
         },
         "labels": [],
-        "likeCount": 2703,
+        "likeCount": 2704,
         "replyCount": 18,
         "repostCount": 2733,
         "quoteCount": 108,
@@ -238010,8 +238010,8 @@
     "text": "",
     "createdAt": "2026-12-18T21:48:51.285Z",
     "replyCount": 0,
-    "repostCount": 96,
-    "likeCount": 390,
+    "repostCount": 98,
+    "likeCount": 394,
     "indexedAt": "2026-12-18T21:48:57.158Z",
     "embed": {
       "images": [
@@ -238140,6 +238140,29 @@
     "likeCount": 0,
     "indexedAt": "2026-12-19T11:56:07.958Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4zmr6h3kk2s": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4zmr6h3kk2s",
+    "cid": "bafyreibzkvg37k6jpzv2g6wekightkjodiww5bvkzygdxw562yac3awtse",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "ガチアポなし！１０万人逆凸耐久 www.youtube.com/live/ew2Z3-O... 軽い気持ちで見始めたら24時間耐久するつもりらしくて慄いている",
+    "createdAt": "2026-12-19T13:34:15.401Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-19T13:34:17.255Z",
+    "embed": {
+      "external": {
+        "uri": "https://www.youtube.com/live/ew2Z3-OwbdM?si=C53BUYmdNjPe29ZR",
+        "title": "ガチアポなし！１０万人逆凸耐久",
+        "description": "YouTube video by 咲乃もこ【SakinoMoco】",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreigq3oknivltpzuztwn5xhs65q42uz4muq2cxkowl2xqazm3pjd52i"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
     "isRepost": false
   }
 }
