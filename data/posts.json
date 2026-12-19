@@ -236556,8 +236556,8 @@
     "text": "本日のCOMITIA158会場内で発生した事案について\n\nwww.comitia.co.jp/pdf/158_noti...\n\n(A)",
     "createdAt": "2026-12-13T07:30:19.254Z",
     "replyCount": 4,
-    "repostCount": 2457,
-    "likeCount": 1660,
+    "repostCount": 2458,
+    "likeCount": 1661,
     "indexedAt": "2026-12-13T07:30:22.356Z",
     "embed": {
       "images": [
@@ -237575,8 +237575,8 @@
     "text": "投稿の編集機能を、誰でも使えるようになりました！\n\n投稿してから5分以内であれば、投稿の「…」メニューから本文を直せます。編集は1つの投稿につき1回までで、画像のALTテキストも編集できます。\n\nメニューに編集が表示されない場合は、アプリを完全に終了してから開き直すか、ブラウザで強制的に再読み込みしてみてください。\n\nなお、編集の履歴は公開され、誰でも見ることができます。",
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
-    "repostCount": 1769,
-    "likeCount": 1936,
+    "repostCount": 1771,
+    "likeCount": 1944,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -237649,7 +237649,7 @@
         "labels": [],
         "likeCount": 2698,
         "replyCount": 18,
-        "repostCount": 2725,
+        "repostCount": 2727,
         "quoteCount": 109,
         "indexedAt": "2026-12-15T22:11:31.154Z",
         "editedAt": "2026-12-15T22:12:43.153Z",
@@ -237998,6 +237998,49 @@
     "repostCount": 0,
     "likeCount": 1,
     "indexedAt": "2026-12-19T00:25:14.560Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n4xxwo4gzk2m": {
+    "uri": "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n4xxwo4gzk2m",
+    "cid": "bafyreiazy46osjpncgveiwv3qb33dujdm3dphdzuhve23o6gj242d64t3u",
+    "author": "jyagi.bsky.social",
+    "authorName": "じゃぎ",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
+    "text": "",
+    "createdAt": "2026-12-18T21:48:51.285Z",
+    "replyCount": 0,
+    "repostCount": 82,
+    "likeCount": 298,
+    "indexedAt": "2026-12-18T21:48:57.158Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreifcmlusrokgialpeu7ack7raidincctfditz7p3dhkuqdopkdiw3u",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreifcmlusrokgialpeu7ack7raidincctfditz7p3dhkuqdopkdiw3u",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1391,
+            "width": 861
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4ykb45cbw2j": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4ykb45cbw2j",
+    "cid": "bafyreia3hktuxgnvvexihdu6w7eyoq3ieemiojfok26akavlsnwdh43emu",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "第一回iPhone Duo落下試験",
+    "createdAt": "2026-12-19T03:16:48.426745Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-19T03:16:48.957Z",
     "embed": null,
     "isRepost": false
   }
