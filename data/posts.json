@@ -236556,7 +236556,7 @@
     "text": "本日のCOMITIA158会場内で発生した事案について\n\nwww.comitia.co.jp/pdf/158_noti...\n\n(A)",
     "createdAt": "2026-12-13T07:30:19.254Z",
     "replyCount": 4,
-    "repostCount": 2459,
+    "repostCount": 2458,
     "likeCount": 1661,
     "indexedAt": "2026-12-13T07:30:22.356Z",
     "embed": {
@@ -237575,8 +237575,8 @@
     "text": "投稿の編集機能を、誰でも使えるようになりました！\n\n投稿してから5分以内であれば、投稿の「…」メニューから本文を直せます。編集は1つの投稿につき1回までで、画像のALTテキストも編集できます。\n\nメニューに編集が表示されない場合は、アプリを完全に終了してから開き直すか、ブラウザで強制的に再読み込みしてみてください。\n\nなお、編集の履歴は公開され、誰でも見ることができます。",
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
-    "repostCount": 1804,
-    "likeCount": 1983,
+    "repostCount": 1806,
+    "likeCount": 1986,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -237647,9 +237647,9 @@
           "text": "投稿の編集機能を、ベータ版で公開しました！\n\n投稿してから5分以内であれば、本文を直せます。編集は1つの投稿につき1回までです。\n\n画像のALTテキストも編集できます。ただし、投稿したあとに画像や動画そのものを差し替えることはできません。\n\nまた、編集の履歴は公開され、誰でも見ることができます。\n\n「設定」＞「ベータ版の機能」から使えるようになります。ぜひ試して、ご意見をお聞かせください。"
         },
         "labels": [],
-        "likeCount": 2701,
+        "likeCount": 2703,
         "replyCount": 18,
-        "repostCount": 2732,
+        "repostCount": 2733,
         "quoteCount": 108,
         "indexedAt": "2026-12-15T22:11:31.154Z",
         "editedAt": "2026-12-15T22:12:43.153Z",
@@ -238011,7 +238011,7 @@
     "createdAt": "2026-12-18T21:48:51.285Z",
     "replyCount": 0,
     "repostCount": 96,
-    "likeCount": 387,
+    "likeCount": 390,
     "indexedAt": "2026-12-18T21:48:57.158Z",
     "embed": {
       "images": [
@@ -238110,6 +238110,36 @@
       },
       "$type": "app.bsky.embed.external#view"
     },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4zhqhx7k223": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4zhqhx7k223",
+    "cid": "bafyreieknwcpew4kheb4hsgkxjnqgwwl4dsyjmiubhqcj2zpco3dntoxie",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "J SPORTSオンデマンド | 【特別編 AIMレジェンドクラブカップ2026】 GTV 2026 ～SUPER GT トークバラエティ～ jod.jsports.co.jp/p/motor/supe...",
+    "createdAt": "2026-12-19T12:04:23.102Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-19T12:04:23.458Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4zhbpoa642z": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n4zhbpoa642z",
+    "cid": "bafyreidfycssfdjnndtagziyqobf7nrypqcqoc5mhl47q72wvykpmkyncu",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "casementのおかげでお布団の中からMacさわれるの助かる",
+    "createdAt": "2026-12-19T11:56:07.324676Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-19T11:56:07.958Z",
+    "embed": null,
     "isRepost": false
   }
 }
