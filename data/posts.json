@@ -234624,7 +234624,7 @@
     "createdAt": "2026-12-05T00:16:33.763Z",
     "replyCount": 3,
     "repostCount": 138,
-    "likeCount": 551,
+    "likeCount": 550,
     "indexedAt": "2026-12-05T00:16:40.053Z",
     "embed": {
       "images": [
@@ -235433,8 +235433,8 @@
     "text": "",
     "createdAt": "2026-12-06T21:41:07.633Z",
     "replyCount": 0,
-    "repostCount": 121,
-    "likeCount": 501,
+    "repostCount": 120,
+    "likeCount": 500,
     "indexedAt": "2026-12-06T21:41:12.556Z",
     "embed": {
       "images": [
@@ -235769,7 +235769,7 @@
     "createdAt": "2026-12-09T00:44:32.393Z",
     "replyCount": 0,
     "repostCount": 119,
-    "likeCount": 477,
+    "likeCount": 476,
     "indexedAt": "2026-12-09T00:44:36.956Z",
     "embed": {
       "images": [
@@ -236112,7 +236112,7 @@
         },
         "labels": [],
         "likeCount": 782,
-        "replyCount": 1,
+        "replyCount": 2,
         "repostCount": 553,
         "quoteCount": 25,
         "indexedAt": "2026-12-10T22:44:46.066Z",
@@ -236711,7 +236711,7 @@
     "createdAt": "2026-12-13T09:43:04.669Z",
     "replyCount": 1,
     "repostCount": 150,
-    "likeCount": 597,
+    "likeCount": 596,
     "indexedAt": "2026-12-13T09:43:12.857Z",
     "embed": {
       "images": [
@@ -237419,7 +237419,7 @@
     "createdAt": "2026-12-17T05:36:46.861Z",
     "replyCount": 0,
     "repostCount": 113,
-    "likeCount": 450,
+    "likeCount": 449,
     "indexedAt": "2026-12-17T05:36:54.954Z",
     "embed": {
       "images": [
@@ -237475,7 +237475,7 @@
     "createdAt": "2026-12-17T09:51:07.658Z",
     "replyCount": 3,
     "repostCount": 131,
-    "likeCount": 582,
+    "likeCount": 583,
     "indexedAt": "2026-12-17T09:51:12.855Z",
     "embed": {
       "images": [
@@ -237548,7 +237548,7 @@
     "createdAt": "2026-12-17T22:31:27.254Z",
     "replyCount": 0,
     "repostCount": 131,
-    "likeCount": 583,
+    "likeCount": 582,
     "indexedAt": "2026-12-17T22:31:32.256Z",
     "embed": {
       "images": [
@@ -237576,7 +237576,7 @@
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
     "repostCount": 1814,
-    "likeCount": 2006,
+    "likeCount": 2007,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -237647,9 +237647,9 @@
           "text": "投稿の編集機能を、ベータ版で公開しました！\n\n投稿してから5分以内であれば、本文を直せます。編集は1つの投稿につき1回までです。\n\n画像のALTテキストも編集できます。ただし、投稿したあとに画像や動画そのものを差し替えることはできません。\n\nまた、編集の履歴は公開され、誰でも見ることができます。\n\n「設定」＞「ベータ版の機能」から使えるようになります。ぜひ試して、ご意見をお聞かせください。"
         },
         "labels": [],
-        "likeCount": 2705,
+        "likeCount": 2706,
         "replyCount": 18,
-        "repostCount": 2731,
+        "repostCount": 2732,
         "quoteCount": 108,
         "indexedAt": "2026-12-15T22:11:31.154Z",
         "editedAt": "2026-12-15T22:12:43.153Z",
@@ -238192,6 +238192,21 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-20T01:02:12.562Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n52w47jsrk2v": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n52w47jsrk2v",
+    "cid": "bafyreif5yp6u7ieknd7lt6joia2nlffmcl4osce5wd4bf7gzgwck3jfq44",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "来年の手帳のリフィル買うの忘れてた。すでに在庫ないしどうしようかな。あと値段が年々上がっていてそろそろつらい。",
+    "createdAt": "2026-12-20T01:54:08.536102Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-20T01:54:09.157Z",
     "embed": null,
     "isRepost": false
   }
