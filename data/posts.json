@@ -37341,7 +37341,7 @@
     "createdAt": "2025-12-20T13:24:13.389Z",
     "replyCount": 0,
     "repostCount": 1,
-    "likeCount": 3,
+    "likeCount": 4,
     "indexedAt": "2025-12-20T13:24:20.998Z",
     "embed": {
       "images": [
@@ -237576,8 +237576,8 @@
     "text": "投稿の編集機能を、誰でも使えるようになりました！\n\n投稿してから5分以内であれば、投稿の「…」メニューから本文を直せます。編集は1つの投稿につき1回までで、画像のALTテキストも編集できます。\n\nメニューに編集が表示されない場合は、アプリを完全に終了してから開き直すか、ブラウザで強制的に再読み込みしてみてください。\n\nなお、編集の履歴は公開され、誰でも見ることができます。",
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
-    "repostCount": 1829,
-    "likeCount": 2027,
+    "repostCount": 1830,
+    "likeCount": 2031,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -237648,9 +237648,9 @@
           "text": "投稿の編集機能を、ベータ版で公開しました！\n\n投稿してから5分以内であれば、本文を直せます。編集は1つの投稿につき1回までです。\n\n画像のALTテキストも編集できます。ただし、投稿したあとに画像や動画そのものを差し替えることはできません。\n\nまた、編集の履歴は公開され、誰でも見ることができます。\n\n「設定」＞「ベータ版の機能」から使えるようになります。ぜひ試して、ご意見をお聞かせください。"
         },
         "labels": [],
-        "likeCount": 2709,
+        "likeCount": 2712,
         "replyCount": 18,
-        "repostCount": 2732,
+        "repostCount": 2733,
         "quoteCount": 108,
         "indexedAt": "2026-12-15T22:11:31.154Z",
         "editedAt": "2026-12-15T22:12:43.153Z",
@@ -238011,8 +238011,8 @@
     "text": "",
     "createdAt": "2026-12-18T21:48:51.285Z",
     "replyCount": 0,
-    "repostCount": 105,
-    "likeCount": 437,
+    "repostCount": 106,
+    "likeCount": 438,
     "indexedAt": "2026-12-18T21:48:57.158Z",
     "embed": {
       "images": [
@@ -238323,6 +238323,35 @@
     "likeCount": 0,
     "indexedAt": "2026-12-20T11:09:05.256Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n54e4o4xrl2v": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n54e4o4xrl2v",
+    "cid": "bafyreiaoozbjaf5mq7okz5xavveu75xegod2dip2rrlf22wslivzpc67tm",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "#NowPlaying わたしとみんなのうた - ルミナスウィッチーズ (TVアニメ「ルミナスウィッチーズ」エンディングテーマ「わたしとみんなのうた」 - EP)",
+    "createdAt": "2026-12-20T15:37:36.020160Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-20T15:37:37.056Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreig5urkdyiy4pwpifei3ru4efm4mtro2g2lwkqv4otgf6opbij6y7m",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreig5urkdyiy4pwpifei3ru4efm4mtro2g2lwkqv4otgf6opbij6y7m",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 600,
+            "width": 600
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
     "isRepost": false
   }
 }
