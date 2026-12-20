@@ -237475,7 +237475,7 @@
     "createdAt": "2026-12-17T09:51:07.658Z",
     "replyCount": 3,
     "repostCount": 133,
-    "likeCount": 586,
+    "likeCount": 587,
     "indexedAt": "2026-12-17T09:51:12.855Z",
     "embed": {
       "images": [
@@ -237576,7 +237576,7 @@
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
     "repostCount": 1823,
-    "likeCount": 2018,
+    "likeCount": 2019,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -237647,7 +237647,7 @@
           "text": "投稿の編集機能を、ベータ版で公開しました！\n\n投稿してから5分以内であれば、本文を直せます。編集は1つの投稿につき1回までです。\n\n画像のALTテキストも編集できます。ただし、投稿したあとに画像や動画そのものを差し替えることはできません。\n\nまた、編集の履歴は公開され、誰でも見ることができます。\n\n「設定」＞「ベータ版の機能」から使えるようになります。ぜひ試して、ご意見をお聞かせください。"
         },
         "labels": [],
-        "likeCount": 2708,
+        "likeCount": 2709,
         "replyCount": 18,
         "repostCount": 2732,
         "quoteCount": 108,
@@ -238010,8 +238010,8 @@
     "text": "",
     "createdAt": "2026-12-18T21:48:51.285Z",
     "replyCount": 0,
-    "repostCount": 101,
-    "likeCount": 429,
+    "repostCount": 102,
+    "likeCount": 430,
     "indexedAt": "2026-12-18T21:48:57.158Z",
     "embed": {
       "images": [
@@ -238281,6 +238281,29 @@
         "title": "Nokiaに育てられ、折りたたみスマホが手放せなくなった25年　世界中で海外端末を追い続けた歩み",
         "description": "2004年にITmediaでデビューし、香港を拠点にNokiaなどの海外ケータイや市場動向を伝え続けてきた。Nokiaから学んだ「人と人をつなぐ」理念を軸に、Galaxy Noteを経て折りたたみスマホを愛用するに至った。AIエージェントが操作の中心になる5年後は、画面比率やUI、複数デバイス連携による新たな進化に期待している。",
         "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreidg6jagmuduixqtt5s26og5zntouuzrq6c2ln6bxutwx7tg6dtkya"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n53kpqrehp2n": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n53kpqrehp2n",
+    "cid": "bafyreibjhhi5za4c5wscjz2btfeaica6odaxf2x33lxxfjaphmkabrms24",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "J SPORTSオンデマンド | 予選 第11戦 鈴鹿サーキット スーパーフォーミュラ 2026 https://jod.jsports.co.jp/p/motor/super_formula/112816-V",
+    "createdAt": "2026-12-20T08:02:59.002457Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-20T08:02:59.957Z",
+    "embed": {
+      "external": {
+        "uri": "https://jod.jsports.co.jp/p/motor/super_formula/112816-V",
+        "title": "予選 第11戦 鈴鹿サーキット スーパーフォーミュラ 2026｜視聴画面｜J SPORTSオンデマンド【公式】",
+        "description": "予選 第11戦 鈴鹿サーキット スーパーフォーミュラ 2026を楽しむなら、J SPORTS（ジェイスポーツ）オンデマンドで。PC、スマホ、タブレット、スマートテレビ（Chromecastなど）で、スポーツをいつでもどこでも楽しもう。登録無料のJ SPORTS IDで今すぐログイン。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreigr3f3ixad3mr3gachnsutu3yealdr4xvzvrpfyljfieuv5seeypy"
       },
       "$type": "app.bsky.embed.external#view"
     },
