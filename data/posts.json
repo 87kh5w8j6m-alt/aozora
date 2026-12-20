@@ -236111,7 +236111,7 @@
           "text": "v1.139.1 を公開しました。\n\nBlueskyの投稿を「画像として共有」できるようになりました！\n\n友だちに送ったり、グループチャットで共有したり、Instagramのストーリーズに載せたりもできます。ダークモードの背景も用意しています。\n\nただし、投稿した人が「ログアウトしたユーザーに自分のアカウントを表示しないようアプリやサイトに求める」を有効にしている場合は、その人の投稿は画像として共有できません。\n\nもし「画像として共有」が表示されない場合は、モバイルアプリを最新版に更新してみてください。"
         },
         "labels": [],
-        "likeCount": 781,
+        "likeCount": 782,
         "replyCount": 1,
         "repostCount": 553,
         "quoteCount": 25,
@@ -238177,6 +238177,21 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-20T00:35:18.860Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n52t7dcojw2z": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n52t7dcojw2z",
+    "cid": "bafyreigmw6dohmhpd2nzcmzmkx5rkwjtfwj4twzrqachs5jdra24mw7gxe",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "田村ゆかりの乙女心♡症候群 第492回聴取終了。",
+    "createdAt": "2026-12-20T01:02:11.957758Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-20T01:02:12.562Z",
     "embed": null,
     "isRepost": false
   }
