@@ -237575,7 +237575,7 @@
     "text": "投稿の編集機能を、誰でも使えるようになりました！\n\n投稿してから5分以内であれば、投稿の「…」メニューから本文を直せます。編集は1つの投稿につき1回までで、画像のALTテキストも編集できます。\n\nメニューに編集が表示されない場合は、アプリを完全に終了してから開き直すか、ブラウザで強制的に再読み込みしてみてください。\n\nなお、編集の履歴は公開され、誰でも見ることができます。",
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
-    "repostCount": 1819,
+    "repostCount": 1821,
     "likeCount": 2015,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
@@ -237647,7 +237647,7 @@
           "text": "投稿の編集機能を、ベータ版で公開しました！\n\n投稿してから5分以内であれば、本文を直せます。編集は1つの投稿につき1回までです。\n\n画像のALTテキストも編集できます。ただし、投稿したあとに画像や動画そのものを差し替えることはできません。\n\nまた、編集の履歴は公開され、誰でも見ることができます。\n\n「設定」＞「ベータ版の機能」から使えるようになります。ぜひ試して、ご意見をお聞かせください。"
         },
         "labels": [],
-        "likeCount": 2706,
+        "likeCount": 2707,
         "replyCount": 18,
         "repostCount": 2732,
         "quoteCount": 108,
@@ -238207,6 +238207,59 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-20T01:54:09.157Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n53d2gwggj2t": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n53d2gwggj2t",
+    "cid": "bafyreibvo4xf6z7itu6ydj3soomiohrqpnuruxig5oddela7fpa7ipyizy",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "J SPORTSオンデマンド | 第8戦 モビリティリゾートもてぎ SUPER GT 2026 AFTER THE DRIVE https://jod.jsports.co.jp/p/motor/supergt/112807-V ",
+    "createdAt": "2026-12-20T05:45:47.874510Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-20T05:45:48.953Z",
+    "embed": {
+      "external": {
+        "uri": "https://jod.jsports.co.jp/p/motor/supergt/112807-V",
+        "title": "第8戦 モビリティリゾートもてぎ SUPER GT 2026 AFTER THE DRIVE｜視聴画面｜J SPORTSオンデマンド【公式】",
+        "description": "第8戦 モビリティリゾートもてぎ SUPER GT 2026 AFTER THE DRIVEを楽しむなら、J SPORTS（ジェイスポーツ）オンデマンドで。PC、スマホ、タブレット、スマートテレビ（Chromecastなど）で、スポーツをいつでもどこでも楽しもう。登録無料のJ SPORTS IDで今すぐログイン。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreicrpvgzmuzpleqtdbieqgxy27njm5wpchmsgbvacokzuun4vnnj6i"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n53cqxkgjk2h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n53cqxkgjk2h",
+    "cid": "bafyreidvims3mbrfa77avcujibv4f5conbq3d7o774w5r2dx7lqcamir2y",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "Yui4回答した〜",
+    "createdAt": "2026-12-20T05:40:30.230Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-20T05:40:30.753Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n53bnt5zcp2h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n53bnt5zcp2h",
+    "cid": "bafyreidb2irbz2q3ffdrgkpsqklqrdfm3wtigqhmip66v2yesqy3lewgze",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": " Duoで使うのに良さげな手帳アプリを見つけたので使ってみよう。紙の手帳も完全には無くせないけど",
+    "createdAt": "2026-12-20T05:20:50.800395Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-20T05:20:51.261Z",
     "embed": null,
     "isRepost": false
   }
