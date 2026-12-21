@@ -237577,7 +237577,7 @@
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
     "repostCount": 1836,
-    "likeCount": 2043,
+    "likeCount": 2044,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -237650,8 +237650,8 @@
         "labels": [],
         "likeCount": 2717,
         "replyCount": 18,
-        "repostCount": 2734,
-        "quoteCount": 108,
+        "repostCount": 2733,
+        "quoteCount": 109,
         "indexedAt": "2026-12-15T22:11:31.154Z",
         "editedAt": "2026-12-15T22:12:43.153Z",
         "embeds": [
@@ -238393,8 +238393,8 @@
     "text": "",
     "createdAt": "2026-12-20T21:39:05.556Z",
     "replyCount": 0,
-    "repostCount": 106,
-    "likeCount": 535,
+    "repostCount": 107,
+    "likeCount": 541,
     "indexedAt": "2026-12-20T21:39:10.259Z",
     "embed": {
       "images": [
@@ -238421,8 +238421,8 @@
     "text": "",
     "createdAt": "2026-12-20T10:16:38.640Z",
     "replyCount": 2,
-    "repostCount": 110,
-    "likeCount": 479,
+    "repostCount": 111,
+    "likeCount": 482,
     "indexedAt": "2026-12-20T10:17:01.358Z",
     "embed": {
       "images": [
@@ -238449,8 +238449,8 @@
     "text": "「ひだまりスケッチ」20周年プロジェクトが始動　2027年1月よりアニメ第1期を再放送\r\nhttps://natalie.mu/comic/news/703950?utm_source=bluesky&utm_medium=social\r\n\r\n#ひだまりスケッチ",
     "createdAt": "2026-12-21T12:24:09+09:00",
     "replyCount": 0,
-    "repostCount": 19,
-    "likeCount": 17,
+    "repostCount": 22,
+    "likeCount": 18,
     "indexedAt": "2026-12-21T03:24:13.955Z",
     "embed": {
       "images": [
@@ -238512,6 +238512,245 @@
         "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibntn37rxzp5lxv7ajwppcycf6vm5fpbyz3rnfrnzzvqubb3snhvi"
       },
       "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n56lk6qmas2b": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n56lk6qmas2b",
+    "cid": "bafyreif2xn7goi3dxdw5kt5viaxyw7vtccj3iltvjk7xu3p7pdxtujtwge",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "にねんまえ",
+    "createdAt": "2026-12-21T12:55:45.784Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-21T12:55:45.956Z",
+    "embed": {
+      "record": {
+        "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3ldsa3fe3qe2a",
+        "cid": "bafyreih5ceki5hirkduhxla72xmichfha55dlxzwmyiso23l7ut3qrnsny",
+        "author": {
+          "did": "did:plc:zmxcnz6t2ktcy3g7x5y4ozvc",
+          "handle": "jiminynseries.bsky.social",
+          "displayName": "じみニー",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+          "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreigiijx66wfzjec7r2byeopaizihj4jtzm42yoe6uswkbrix3cvhje",
+          "associated": {
+            "chat": {
+              "allowIncoming": "following"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "viewer": {
+            "muted": false,
+            "mutedOnlyReposts": false,
+            "mutedOnlyQuoteposts": false,
+            "blockedBy": false
+          },
+          "labels": [],
+          "createdAt": "2023-04-28T15:10:42.311Z"
+        },
+        "value": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2024-12-21T06:02:38.149439Z",
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "alt": "",
+                "aspectRatio": {
+                  "height": 1500,
+                  "width": 2000
+                },
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreictowrxfvx2mfjouc67kxmkofy3wmn6crx3ataw2yeelrw6ucipjq"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 694251
+                }
+              }
+            ]
+          },
+          "facets": [
+            {
+              "$type": "app.bsky.richtext.facet",
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#tag",
+                  "tag": "堀江由衣"
+                }
+              ],
+              "index": {
+                "byteEnd": 78,
+                "byteStart": 65
+              }
+            },
+            {
+              "$type": "app.bsky.richtext.facet",
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#tag",
+                  "tag": "黒ネコ同盟"
+                }
+              ],
+              "index": {
+                "byteEnd": 95,
+                "byteStart": 79
+              }
+            }
+          ],
+          "langs": [
+            "ja"
+          ],
+          "text": "グッズに続いて大阪公演のチケットも届いた！ \n#堀江由衣 #黒ネコ同盟",
+          "via": "skythrow"
+        },
+        "labels": [],
+        "likeCount": 0,
+        "replyCount": 0,
+        "repostCount": 0,
+        "quoteCount": 1,
+        "indexedAt": "2024-12-21T06:02:39.823Z",
+        "embeds": [
+          {
+            "images": [
+              {
+                "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreictowrxfvx2mfjouc67kxmkofy3wmn6crx3ataw2yeelrw6ucipjq",
+                "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreictowrxfvx2mfjouc67kxmkofy3wmn6crx3ataw2yeelrw6ucipjq",
+                "alt": "",
+                "aspectRatio": {
+                  "height": 1500,
+                  "width": 2000
+                }
+              }
+            ],
+            "$type": "app.bsky.embed.images#view"
+          }
+        ],
+        "$type": "app.bsky.embed.record#viewRecord"
+      },
+      "$type": "app.bsky.embed.record#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n56lgi2n3s2b": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n56lgi2n3s2b",
+    "cid": "bafyreia6vhaj7rxddiaaebvaxxpxqsl2gfxsz2jvajnocp2fp2u7iop3wq",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "いちねんまえ",
+    "createdAt": "2026-12-21T12:53:41.331Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-21T12:53:41.660Z",
+    "embed": {
+      "record": {
+        "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3mahggfiuii2v",
+        "cid": "bafyreieervpw24kfs2oiej35se2wt7lg4r57i6ekip2iijwjtqxudhsaia",
+        "author": {
+          "did": "did:plc:zmxcnz6t2ktcy3g7x5y4ozvc",
+          "handle": "jiminynseries.bsky.social",
+          "displayName": "じみニー",
+          "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+          "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreigiijx66wfzjec7r2byeopaizihj4jtzm42yoe6uswkbrix3cvhje",
+          "associated": {
+            "chat": {
+              "allowIncoming": "following"
+            },
+            "activitySubscription": {
+              "allowSubscriptions": "followers"
+            }
+          },
+          "viewer": {
+            "muted": false,
+            "mutedOnlyReposts": false,
+            "mutedOnlyQuoteposts": false,
+            "blockedBy": false
+          },
+          "labels": [],
+          "createdAt": "2023-04-28T15:10:42.311Z"
+        },
+        "value": {
+          "$type": "app.bsky.feed.post",
+          "createdAt": "2025-12-21T00:07:29.917706Z",
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "$type": "app.bsky.embed.images#image",
+                "alt": "",
+                "aspectRatio": {
+                  "$type": "app.bsky.embed.defs#aspectRatio",
+                  "height": 2000,
+                  "width": 1500
+                },
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreiglbo6up7u6nrsm3lzw7e57n2odkfjdww67zs66wmgnloztmpz4ge"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 660921
+                }
+              }
+            ]
+          },
+          "facets": [
+            {
+              "$type": "app.bsky.richtext.facet",
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#tag",
+                  "tag": "ARIAカンパニー"
+                }
+              ],
+              "index": {
+                "$type": "app.bsky.richtext.facet#byteSlice",
+                "byteEnd": 261,
+                "byteStart": 241
+              }
+            }
+          ],
+          "langs": [
+            "ja"
+          ],
+          "text": "前売限定オリジナルノベルティ（アクリルクリップ）とアトラクション限定ノベルティ（プレミアムパス風カード）でヒメ社長と愛華ちゃんを一発で引いたのが昨日のハイライト\n#ARIAカンパニー",
+          "via": "skythrow"
+        },
+        "labels": [],
+        "likeCount": 1,
+        "replyCount": 0,
+        "repostCount": 0,
+        "quoteCount": 1,
+        "indexedAt": "2025-12-21T00:07:31.196Z",
+        "embeds": [
+          {
+            "images": [
+              {
+                "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreiglbo6up7u6nrsm3lzw7e57n2odkfjdww67zs66wmgnloztmpz4ge",
+                "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreiglbo6up7u6nrsm3lzw7e57n2odkfjdww67zs66wmgnloztmpz4ge",
+                "alt": "",
+                "aspectRatio": {
+                  "$type": "app.bsky.embed.defs#aspectRatio",
+                  "height": 2000,
+                  "width": 1500
+                }
+              }
+            ],
+            "$type": "app.bsky.embed.images#view"
+          }
+        ],
+        "$type": "app.bsky.embed.record#viewRecord"
+      },
+      "$type": "app.bsky.embed.record#view"
     },
     "isRepost": false
   }
