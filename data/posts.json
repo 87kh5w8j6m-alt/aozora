@@ -236557,7 +236557,7 @@
     "text": "本日のCOMITIA158会場内で発生した事案について\n\nwww.comitia.co.jp/pdf/158_noti...\n\n(A)",
     "createdAt": "2026-12-13T07:30:19.254Z",
     "replyCount": 4,
-    "repostCount": 2457,
+    "repostCount": 2456,
     "likeCount": 1661,
     "indexedAt": "2026-12-13T07:30:22.356Z",
     "embed": {
@@ -237420,7 +237420,7 @@
     "createdAt": "2026-12-17T05:36:46.861Z",
     "replyCount": 0,
     "repostCount": 113,
-    "likeCount": 451,
+    "likeCount": 452,
     "indexedAt": "2026-12-17T05:36:54.954Z",
     "embed": {
       "images": [
@@ -238393,8 +238393,8 @@
     "text": "",
     "createdAt": "2026-12-20T21:39:05.556Z",
     "replyCount": 0,
-    "repostCount": 107,
-    "likeCount": 541,
+    "repostCount": 110,
+    "likeCount": 556,
     "indexedAt": "2026-12-20T21:39:10.259Z",
     "embed": {
       "images": [
@@ -238421,8 +238421,8 @@
     "text": "",
     "createdAt": "2026-12-20T10:16:38.640Z",
     "replyCount": 2,
-    "repostCount": 111,
-    "likeCount": 482,
+    "repostCount": 112,
+    "likeCount": 484,
     "indexedAt": "2026-12-20T10:17:01.358Z",
     "embed": {
       "images": [
@@ -238751,6 +238751,52 @@
         "$type": "app.bsky.embed.record#viewRecord"
       },
       "$type": "app.bsky.embed.record#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n56r5ykkls2h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n56r5ykkls2h",
+    "cid": "bafyreidkbyhuqkax6vjttqeheqvoftkyckedu3ec4hbfu5tnto3peazn3i",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "ウマ娘130Rも見てきたよ #flickr flic.kr/p/2sTTakx",
+    "createdAt": "2026-12-21T14:36:19.091Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-21T14:36:21.155Z",
+    "embed": {
+      "external": {
+        "uri": "https://flic.kr/p/2sTTakx",
+        "title": "PB210295",
+        "description": "",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreiggl66n3bpmp325xf3xexzqolzzjj7e452zzqucps7fdvkl7pq2aq"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n56r3wx2ys2h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n56r3wx2ys2h",
+    "cid": "bafyreihsfv25cc2nvnbgphus3rab6uy3dahd5dqdxlx2cfreqxfoufgmde",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "やっとSUPER FORMULA Rd.11&12 鈴鹿の写真アップした #flickr flic.kr/p/2sTTces",
+    "createdAt": "2026-12-21T14:35:10.295Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-21T14:35:12.261Z",
+    "embed": {
+      "external": {
+        "uri": "https://flic.kr/p/2sTTces",
+        "title": "PB220735",
+        "description": "",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibp6piooqxgljbnundigc5pfod2k5ct25vhhthr6u5k2psgv3ieam"
+      },
+      "$type": "app.bsky.embed.external#view"
     },
     "isRepost": false
   }
