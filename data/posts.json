@@ -237576,8 +237576,8 @@
     "text": "投稿の編集機能を、誰でも使えるようになりました！\n\n投稿してから5分以内であれば、投稿の「…」メニューから本文を直せます。編集は1つの投稿につき1回までで、画像のALTテキストも編集できます。\n\nメニューに編集が表示されない場合は、アプリを完全に終了してから開き直すか、ブラウザで強制的に再読み込みしてみてください。\n\nなお、編集の履歴は公開され、誰でも見ることができます。",
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
-    "repostCount": 1832,
-    "likeCount": 2037,
+    "repostCount": 1833,
+    "likeCount": 2038,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -238393,8 +238393,8 @@
     "text": "",
     "createdAt": "2026-12-20T21:39:05.556Z",
     "replyCount": 0,
-    "repostCount": 87,
-    "likeCount": 411,
+    "repostCount": 91,
+    "likeCount": 432,
     "indexedAt": "2026-12-20T21:39:10.259Z",
     "embed": {
       "images": [
@@ -238421,8 +238421,8 @@
     "text": "",
     "createdAt": "2026-12-20T10:16:38.640Z",
     "replyCount": 2,
-    "repostCount": 106,
-    "likeCount": 459,
+    "repostCount": 109,
+    "likeCount": 464,
     "indexedAt": "2026-12-20T10:17:01.358Z",
     "embed": {
       "images": [
@@ -238449,8 +238449,8 @@
     "text": "「ひだまりスケッチ」20周年プロジェクトが始動　2027年1月よりアニメ第1期を再放送\r\nhttps://natalie.mu/comic/news/703950?utm_source=bluesky&utm_medium=social\r\n\r\n#ひだまりスケッチ",
     "createdAt": "2026-12-21T12:24:09+09:00",
     "replyCount": 0,
-    "repostCount": 7,
-    "likeCount": 3,
+    "repostCount": 12,
+    "likeCount": 9,
     "indexedAt": "2026-12-21T03:24:13.955Z",
     "embed": {
       "images": [
@@ -238490,6 +238490,29 @@
     "likeCount": 0,
     "indexedAt": "2026-12-21T03:30:27.159Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n55ohwvp352v": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n55ohwvp352v",
+    "cid": "bafyreidmthk66xmv35kv2kqgjoj6mxvlcnlrfk4bi2bwiw5fswtvx2m3ei",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "J SPORTSオンデマンド | 決勝 第11戦 鈴鹿サーキット スーパーフォーミュラ 2026 https://jod.jsports.co.jp/p/motor/super_formula/112817-V",
+    "createdAt": "2026-12-21T04:15:31.316652Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-21T04:15:32.554Z",
+    "embed": {
+      "external": {
+        "uri": "https://jod.jsports.co.jp/p/motor/super_formula/112817-V",
+        "title": "決勝 第11戦 鈴鹿サーキット スーパーフォーミュラ 2026｜視聴画面｜J SPORTSオンデマンド【公式】",
+        "description": "決勝 第11戦 鈴鹿サーキット スーパーフォーミュラ 2026を楽しむなら、J SPORTS（ジェイスポーツ）オンデマンドで。PC、スマホ、タブレット、スマートテレビ（Chromecastなど）で、スポーツをいつでもどこでも楽しもう。登録無料のJ SPORTS IDで今すぐログイン。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibntn37rxzp5lxv7ajwppcycf6vm5fpbyz3rnfrnzzvqubb3snhvi"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
     "isRepost": false
   }
 }
