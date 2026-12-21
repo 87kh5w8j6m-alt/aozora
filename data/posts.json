@@ -237648,9 +237648,9 @@
           "text": "投稿の編集機能を、ベータ版で公開しました！\n\n投稿してから5分以内であれば、本文を直せます。編集は1つの投稿につき1回までです。\n\n画像のALTテキストも編集できます。ただし、投稿したあとに画像や動画そのものを差し替えることはできません。\n\nまた、編集の履歴は公開され、誰でも見ることができます。\n\n「設定」＞「ベータ版の機能」から使えるようになります。ぜひ試して、ご意見をお聞かせください。"
         },
         "labels": [],
-        "likeCount": 2714,
+        "likeCount": 2715,
         "replyCount": 18,
-        "repostCount": 2732,
+        "repostCount": 2733,
         "quoteCount": 108,
         "indexedAt": "2026-12-15T22:11:31.154Z",
         "editedAt": "2026-12-15T22:12:43.153Z",
@@ -238393,8 +238393,8 @@
     "text": "",
     "createdAt": "2026-12-20T21:39:05.556Z",
     "replyCount": 0,
-    "repostCount": 76,
-    "likeCount": 365,
+    "repostCount": 87,
+    "likeCount": 411,
     "indexedAt": "2026-12-20T21:39:10.259Z",
     "embed": {
       "images": [
@@ -238422,7 +238422,7 @@
     "createdAt": "2026-12-20T10:16:38.640Z",
     "replyCount": 2,
     "repostCount": 106,
-    "likeCount": 457,
+    "likeCount": 459,
     "indexedAt": "2026-12-20T10:17:01.358Z",
     "embed": {
       "images": [
@@ -238439,5 +238439,57 @@
       "$type": "app.bsky.embed.images#view"
     },
     "isRepost": true
+  },
+  "at://did:plc:5ttg43yfww3kidboxtclpxct/app.bsky.feed.post/3n55lm6vgob2b": {
+    "uri": "at://did:plc:5ttg43yfww3kidboxtclpxct/app.bsky.feed.post/3n55lm6vgob2b",
+    "cid": "bafyreielg7gwefvlgp5zt2cjej6juiuxfium5m3brgt2vnwn6cony7aone",
+    "author": "comic.natalie.mu",
+    "authorName": "コミックナタリー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:5ttg43yfww3kidboxtclpxct/bafkreieeb7ggvw2ftc7ao2dl2cbdjzdcqubug5m5hii5khe7xsnxcgyd4e",
+    "text": "「ひだまりスケッチ」20周年プロジェクトが始動　2027年1月よりアニメ第1期を再放送\r\nhttps://natalie.mu/comic/news/703950?utm_source=bluesky&utm_medium=social\r\n\r\n#ひだまりスケッチ",
+    "createdAt": "2026-12-21T12:24:09+09:00",
+    "replyCount": 0,
+    "repostCount": 7,
+    "likeCount": 3,
+    "indexedAt": "2026-12-21T03:24:13.955Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5ttg43yfww3kidboxtclpxct/bafkreidipjrizqm2czx3cwzp3meibhfregef34therizlmuznqnl7nqhee",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:5ttg43yfww3kidboxtclpxct/bafkreidipjrizqm2czx3cwzp3meibhfregef34therizlmuznqnl7nqhee",
+          "alt": "",
+          "aspectRatio": {
+            "height": 675,
+            "width": 1200
+          }
+        },
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5ttg43yfww3kidboxtclpxct/bafkreid36lzc2bbtev7l7444gf5bewrhbkipamfd24aar3yeprzof745vm",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:5ttg43yfww3kidboxtclpxct/bafkreid36lzc2bbtev7l7444gf5bewrhbkipamfd24aar3yeprzof745vm",
+          "alt": "",
+          "aspectRatio": {
+            "height": 675,
+            "width": 1200
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n55lxcyatc2r": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n55lxcyatc2r",
+    "cid": "bafyreido6xauplmwyo66abx4i5em6utvn6zeaqlqkunrcztljgkq336k3q",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "お昼ごはんとする",
+    "createdAt": "2026-12-21T03:30:26.698Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-21T03:30:27.159Z",
+    "embed": null,
+    "isRepost": false
   }
 }
