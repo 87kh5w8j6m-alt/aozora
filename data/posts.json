@@ -229822,7 +229822,7 @@
     "createdAt": "2026-11-14T22:15:22.906Z",
     "replyCount": 0,
     "repostCount": 142,
-    "likeCount": 593,
+    "likeCount": 592,
     "indexedAt": "2026-11-14T22:15:29.859Z",
     "embed": {
       "images": [
@@ -230102,7 +230102,7 @@
     "createdAt": "2026-11-16T02:23:32.372Z",
     "replyCount": 0,
     "repostCount": 125,
-    "likeCount": 596,
+    "likeCount": 595,
     "indexedAt": "2026-11-16T02:23:41.457Z",
     "embed": {
       "images": [
@@ -230350,7 +230350,7 @@
     "createdAt": "2026-11-16T21:36:34.809Z",
     "replyCount": 0,
     "repostCount": 113,
-    "likeCount": 484,
+    "likeCount": 483,
     "indexedAt": "2026-11-16T21:36:43.554Z",
     "embed": {
       "images": [
@@ -230446,7 +230446,7 @@
     "createdAt": "2026-11-17T21:39:20.756Z",
     "replyCount": 0,
     "repostCount": 128,
-    "likeCount": 530,
+    "likeCount": 529,
     "indexedAt": "2026-11-17T21:39:27.456Z",
     "embed": {
       "images": [
@@ -230660,7 +230660,7 @@
     "createdAt": "2026-11-18T21:37:21.414Z",
     "replyCount": 0,
     "repostCount": 98,
-    "likeCount": 479,
+    "likeCount": 478,
     "indexedAt": "2026-11-18T21:37:27.461Z",
     "embed": {
       "images": [
@@ -237577,7 +237577,7 @@
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
     "repostCount": 1838,
-    "likeCount": 2052,
+    "likeCount": 2053,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -238011,8 +238011,8 @@
     "text": "",
     "createdAt": "2026-12-18T21:48:51.285Z",
     "replyCount": 0,
-    "repostCount": 111,
-    "likeCount": 450,
+    "repostCount": 113,
+    "likeCount": 453,
     "indexedAt": "2026-12-18T21:48:57.158Z",
     "embed": {
       "images": [
@@ -238394,7 +238394,7 @@
     "createdAt": "2026-12-20T21:39:05.556Z",
     "replyCount": 0,
     "repostCount": 120,
-    "likeCount": 600,
+    "likeCount": 601,
     "indexedAt": "2026-12-20T21:39:10.259Z",
     "embed": {
       "images": [
@@ -238421,8 +238421,8 @@
     "text": "",
     "createdAt": "2026-12-20T10:16:38.640Z",
     "replyCount": 2,
-    "repostCount": 119,
-    "likeCount": 497,
+    "repostCount": 121,
+    "likeCount": 500,
     "indexedAt": "2026-12-20T10:17:01.358Z",
     "embed": {
       "images": [
@@ -238840,7 +238840,7 @@
     "createdAt": "2026-12-21T21:36:19.117Z",
     "replyCount": 0,
     "repostCount": 146,
-    "likeCount": 558,
+    "likeCount": 559,
     "indexedAt": "2026-12-21T21:36:26.665Z",
     "embed": {
       "images": [
@@ -238890,8 +238890,8 @@
     "text": "",
     "createdAt": "2026-12-22T21:43:55.774Z",
     "replyCount": 1,
-    "repostCount": 52,
-    "likeCount": 157,
+    "repostCount": 62,
+    "likeCount": 203,
     "indexedAt": "2026-12-22T21:44:01.655Z",
     "embed": {
       "images": [
@@ -238921,6 +238921,21 @@
     "repostCount": 0,
     "likeCount": 4,
     "indexedAt": "2026-12-22T21:24:37.555Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5c73amv672h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5c73amv672h",
+    "cid": "bafyreicbx6hlfenx2aa3slpt6c64x3xlq7bwmqhzeh4nmffjfl6irtqira",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "今日は休みだった記憶がある",
+    "createdAt": "2026-12-22T23:23:17.871994Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-22T23:27:17.108Z",
     "embed": null,
     "isRepost": false
   }
