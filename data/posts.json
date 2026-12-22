@@ -229370,7 +229370,7 @@
     "text": "",
     "createdAt": "2026-11-12T21:59:03.210Z",
     "replyCount": 0,
-    "repostCount": 98,
+    "repostCount": 97,
     "likeCount": 439,
     "indexedAt": "2026-11-12T21:59:14.166Z",
     "embed": {
@@ -237577,7 +237577,7 @@
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
     "repostCount": 1836,
-    "likeCount": 2047,
+    "likeCount": 2048,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -238394,7 +238394,7 @@
     "createdAt": "2026-12-20T21:39:05.556Z",
     "replyCount": 0,
     "repostCount": 118,
-    "likeCount": 596,
+    "likeCount": 597,
     "indexedAt": "2026-12-20T21:39:10.259Z",
     "embed": {
       "images": [
@@ -238421,8 +238421,8 @@
     "text": "",
     "createdAt": "2026-12-20T10:16:38.640Z",
     "replyCount": 2,
-    "repostCount": 117,
-    "likeCount": 494,
+    "repostCount": 118,
+    "likeCount": 495,
     "indexedAt": "2026-12-20T10:17:01.358Z",
     "embed": {
       "images": [
@@ -238828,6 +238828,57 @@
     "likeCount": 0,
     "indexedAt": "2026-12-22T03:37:19.983Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n57imz6ews23": {
+    "uri": "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n57imz6ews23",
+    "cid": "bafyreigobvw2b7pvynnum7ij7pcc7ffrrqbyvblbvuyocw5wu6qdjuhy3a",
+    "author": "jyagi.bsky.social",
+    "authorName": "じゃぎ",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
+    "text": "",
+    "createdAt": "2026-12-21T21:36:19.117Z",
+    "replyCount": 0,
+    "repostCount": 138,
+    "likeCount": 516,
+    "indexedAt": "2026-12-21T21:36:26.665Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreicrzm5cj7etrqlmnkybwy6i4tsgcqtgij2dyx5wiv3rkhdaegbl34",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreicrzm5cj7etrqlmnkybwy6i4tsgcqtgij2dyx5wiv3rkhdaegbl34",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1391,
+            "width": 861
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5aw6iwkcs23": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5aw6iwkcs23",
+    "cid": "bafyreih4aroii7ei5urpkxirjvdnubrpqterdeo6cbxrpby6pieu7yxdhi",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "Jollaが8.4型タブレット「smartPad」予約開始、背面カバー交換で7型電子ペーパーを追加　649ユーロ、3000台の予約で生産へ www.techno-edge.net/article/2026... 懐かしい名前だ",
+    "createdAt": "2026-12-22T11:11:24.446Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-22T11:11:29.263Z",
+    "embed": {
+      "external": {
+        "uri": "https://www.techno-edge.net/article/2026/12/22/6108.html",
+        "title": "背面に7型電子ペーパーを付けられる8.4型タブレット「smartPad」予約開始、649ユーロ　Jollaが3000台の予約で生産へ | テクノエッジ TechnoEdge",
+        "description": "Jollaは、Sailfish OSを搭載する8.4型タブレット「smartPad」の予約を受け付けています。背面カバーを交換すると約7型の電子ペーパー画面を追加できます。予約価格は649ユーロで、出荷は2027年夏の見込みです。生産開始には3000台の予約が必要です。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreiazfyhim7ci3mjvxk57wvv42xmet3bqconw5kahvaaqaylioalusm"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
     "isRepost": false
   }
 }
