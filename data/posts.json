@@ -236380,7 +236380,7 @@
     "text": "",
     "createdAt": "2026-12-12T05:28:54.263Z",
     "replyCount": 1,
-    "repostCount": 138,
+    "repostCount": 139,
     "likeCount": 556,
     "indexedAt": "2026-12-12T05:28:59.758Z",
     "embed": {
@@ -237576,8 +237576,8 @@
     "text": "投稿の編集機能を、誰でも使えるようになりました！\n\n投稿してから5分以内であれば、投稿の「…」メニューから本文を直せます。編集は1つの投稿につき1回までで、画像のALTテキストも編集できます。\n\nメニューに編集が表示されない場合は、アプリを完全に終了してから開き直すか、ブラウザで強制的に再読み込みしてみてください。\n\nなお、編集の履歴は公開され、誰でも見ることができます。",
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
-    "repostCount": 1838,
-    "likeCount": 2055,
+    "repostCount": 1839,
+    "likeCount": 2056,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -238891,7 +238891,7 @@
     "createdAt": "2026-12-22T21:43:55.774Z",
     "replyCount": 1,
     "repostCount": 103,
-    "likeCount": 438,
+    "likeCount": 440,
     "indexedAt": "2026-12-22T21:44:01.655Z",
     "embed": {
       "images": [
@@ -239023,8 +239023,81 @@
     "createdAt": "2026-12-23T21:49:03.531208Z",
     "replyCount": 0,
     "repostCount": 0,
-    "likeCount": 0,
+    "likeCount": 1,
     "indexedAt": "2026-12-23T21:49:04.124Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5enah6vpo2h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5enah6vpo2h",
+    "cid": "bafyreig3wckuhd7xtsxd3myasnuhfewfeajpaq5spscf3laiohvbo54yxa",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "佐倉綾音 論理×ロンリー 第91回聴取終了 ゲスト：花澤香菜",
+    "createdAt": "2026-12-23T22:42:04.284425Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-23T22:42:05.118Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5en5ym5hk2a": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5en5ym5hk2a",
+    "cid": "bafyreiefucu5pgqcmfychu5lzcodba726k32kxip6lgwx2tzeohlgjsyma",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "なんかかわいい絵がいっぱい流れてくるようになってきている",
+    "createdAt": "2026-12-23T22:40:42.604Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-23T22:40:43.823Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n5ekqlxoec2w": {
+    "uri": "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n5ekqlxoec2w",
+    "cid": "bafyreieghedzc67piofwtrvbh2wrgjz5jjajin2tqvhzaiojgz4hixtm4i",
+    "author": "jyagi.bsky.social",
+    "authorName": "じゃぎ",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
+    "text": "",
+    "createdAt": "2026-12-23T21:57:25.659Z",
+    "replyCount": 0,
+    "repostCount": 86,
+    "likeCount": 241,
+    "indexedAt": "2026-12-23T21:57:34.218Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiagucbksf5q4vuwbssc2jifnphco7kqb7ru3ggsm3lqvp4ec7jyne",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiagucbksf5q4vuwbssc2jifnphco7kqb7ru3ggsm3lqvp4ec7jyne",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1391,
+            "width": 861
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5emvsxwhz2z": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5emvsxwhz2z",
+    "cid": "bafyreiaphmdthu7nw5pau57kicr4qvwrjpgcymrjxmmkaw2fhcvttuw2im",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "Apple Pencil忘れた。",
+    "createdAt": "2026-12-23T22:36:07.465478Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-23T22:36:08.317Z",
     "embed": null,
     "isRepost": false
   }
