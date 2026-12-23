@@ -237576,8 +237576,8 @@
     "text": "投稿の編集機能を、誰でも使えるようになりました！\n\n投稿してから5分以内であれば、投稿の「…」メニューから本文を直せます。編集は1つの投稿につき1回までで、画像のALTテキストも編集できます。\n\nメニューに編集が表示されない場合は、アプリを完全に終了してから開き直すか、ブラウザで強制的に再読み込みしてみてください。\n\nなお、編集の履歴は公開され、誰でも見ることができます。",
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
-    "repostCount": 1838,
-    "likeCount": 2054,
+    "repostCount": 1839,
+    "likeCount": 2055,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -238890,8 +238890,8 @@
     "text": "",
     "createdAt": "2026-12-22T21:43:55.774Z",
     "replyCount": 1,
-    "repostCount": 91,
-    "likeCount": 381,
+    "repostCount": 92,
+    "likeCount": 390,
     "indexedAt": "2026-12-22T21:44:01.655Z",
     "embed": {
       "images": [
@@ -238966,6 +238966,21 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-23T08:51:08.414Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5d6wpgda52j": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5d6wpgda52j",
+    "cid": "bafyreih2uhvgsshc2mx67fgtgisoqzza4s5uuujkmqn2rrpn2o3uwzsn3y",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "速攻入金",
+    "createdAt": "2026-12-23T08:53:17.127837Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-23T08:53:26.213Z",
     "embed": null,
     "isRepost": false
   }
