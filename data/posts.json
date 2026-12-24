@@ -228383,7 +228383,7 @@
     "text": "ぼっちざろっくのぼっちちゃんと喜多ちゃんを描きました～(*‘∀‘)",
     "createdAt": "2026-11-08T02:26:15.231Z",
     "replyCount": 2,
-    "repostCount": 211,
+    "repostCount": 210,
     "likeCount": 658,
     "indexedAt": "2026-11-08T02:26:19.963Z",
     "embed": {
@@ -233017,7 +233017,7 @@
     "text": "",
     "createdAt": "2026-11-26T22:18:23.654Z",
     "replyCount": 0,
-    "repostCount": 122,
+    "repostCount": 121,
     "likeCount": 533,
     "indexedAt": "2026-11-26T22:18:29.060Z",
     "embed": {
@@ -237065,7 +237065,7 @@
     "createdAt": "2026-12-15T21:48:55.941Z",
     "replyCount": 0,
     "repostCount": 128,
-    "likeCount": 561,
+    "likeCount": 562,
     "indexedAt": "2026-12-15T21:49:10.059Z",
     "embed": {
       "images": [
@@ -238890,8 +238890,8 @@
     "text": "",
     "createdAt": "2026-12-22T21:43:55.774Z",
     "replyCount": 1,
-    "repostCount": 106,
-    "likeCount": 451,
+    "repostCount": 107,
+    "likeCount": 452,
     "indexedAt": "2026-12-22T21:44:01.655Z",
     "embed": {
       "images": [
@@ -239067,8 +239067,8 @@
     "text": "",
     "createdAt": "2026-12-23T21:57:25.659Z",
     "replyCount": 2,
-    "repostCount": 214,
-    "likeCount": 705,
+    "repostCount": 215,
+    "likeCount": 706,
     "indexedAt": "2026-12-23T21:57:34.218Z",
     "embed": {
       "images": [
@@ -239173,6 +239173,21 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-24T13:08:54.414Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5gyibtej523": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5gyibtej523",
+    "cid": "bafyreibn5t5omcnyuzuvzlpcou2nrn5cl3g2twuhpzt7lv2kgob2ykbi4y",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "おはよ",
+    "createdAt": "2026-12-24T21:08:37.992876Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-24T21:08:38.617Z",
     "embed": null,
     "isRepost": false
   }
