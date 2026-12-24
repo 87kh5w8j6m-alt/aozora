@@ -235813,7 +235813,7 @@
     "createdAt": "2026-12-09T08:31:35.022Z",
     "replyCount": 0,
     "repostCount": 20,
-    "likeCount": 89,
+    "likeCount": 90,
     "indexedAt": "2026-12-09T08:31:35.959Z",
     "embed": null,
     "isRepost": true
@@ -237577,7 +237577,7 @@
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
     "repostCount": 1838,
-    "likeCount": 2056,
+    "likeCount": 2057,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -237648,7 +237648,7 @@
           "text": "投稿の編集機能を、ベータ版で公開しました！\n\n投稿してから5分以内であれば、本文を直せます。編集は1つの投稿につき1回までです。\n\n画像のALTテキストも編集できます。ただし、投稿したあとに画像や動画そのものを差し替えることはできません。\n\nまた、編集の履歴は公開され、誰でも見ることができます。\n\n「設定」＞「ベータ版の機能」から使えるようになります。ぜひ試して、ご意見をお聞かせください。"
         },
         "labels": [],
-        "likeCount": 2721,
+        "likeCount": 2720,
         "replyCount": 18,
         "repostCount": 2732,
         "quoteCount": 108,
@@ -239067,8 +239067,8 @@
     "text": "",
     "createdAt": "2026-12-23T21:57:25.659Z",
     "replyCount": 1,
-    "repostCount": 186,
-    "likeCount": 615,
+    "repostCount": 189,
+    "likeCount": 628,
     "indexedAt": "2026-12-23T21:57:34.218Z",
     "embed": {
       "images": [
