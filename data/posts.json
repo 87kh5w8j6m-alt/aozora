@@ -239066,9 +239066,9 @@
     "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
     "text": "",
     "createdAt": "2026-12-23T21:57:25.659Z",
-    "replyCount": 0,
-    "repostCount": 169,
-    "likeCount": 531,
+    "replyCount": 1,
+    "repostCount": 173,
+    "likeCount": 555,
     "indexedAt": "2026-12-23T21:57:34.218Z",
     "embed": {
       "images": [
@@ -239110,8 +239110,8 @@
     "text": "iPhone、AirPods Pro、Apple Watchの三種の神器は忘れないけど、最近加わったApple Pencilは忘れがち。あると地味に便利。なくてもなんとかなる",
     "createdAt": "2026-12-23T23:37:30.276619Z",
     "replyCount": 0,
-    "repostCount": 0,
-    "likeCount": 0,
+    "repostCount": 1,
+    "likeCount": 1,
     "indexedAt": "2026-12-23T23:37:31.216Z",
     "embed": null,
     "isRepost": false
@@ -239128,6 +239128,21 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-24T03:33:58.214Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5f77h6tde2j": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5f77h6tde2j",
+    "cid": "bafyreiaaubvl2onjuu4w3p3nm25jmsxwjboy3k5a3obqrl2e2fidk2xsii",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "武器化する経済 アメリカはいかにして世界経済を脅しの道具にしたのか 読了。随分なボリュームの本だなと思ったら後半は膨大な注釈だった。日本語版解説ありがてえ",
+    "createdAt": "2026-12-24T04:03:38.004625Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-24T04:03:38.917Z",
     "embed": null,
     "isRepost": false
   }
