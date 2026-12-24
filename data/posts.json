@@ -239067,8 +239067,8 @@
     "text": "",
     "createdAt": "2026-12-23T21:57:25.659Z",
     "replyCount": 1,
-    "repostCount": 192,
-    "likeCount": 648,
+    "repostCount": 194,
+    "likeCount": 655,
     "indexedAt": "2026-12-23T21:57:34.218Z",
     "embed": {
       "images": [
@@ -239143,6 +239143,36 @@
     "repostCount": 0,
     "likeCount": 1,
     "indexedAt": "2026-12-24T04:03:38.917Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5g5xwukes2r": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5g5xwukes2r",
+    "cid": "bafyreia4sh5j4ugjrjqjgbb7qmb2veuvgwkpfaf4kdx3qt4geh4ikfyrsa",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "寒冷地では折りたたみ画面・ヒンジの破損リスクが高まりまるって聞いちゃうと早くiPhone Handoff使えるようになって欲しい。スキーするときにiPhone Duo持っていくのは怖い",
+    "createdAt": "2026-12-24T13:14:12.807Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-24T13:14:13.219Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5g5oh3zl42h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5g5oh3zl42h",
+    "cid": "bafyreibpwd7zgbqjlfgokkagqrepdrk3m2pukjwwhv3pzvi5q2pwjln264",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "ほかた",
+    "createdAt": "2026-12-24T13:08:53.739016Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-24T13:08:54.414Z",
     "embed": null,
     "isRepost": false
   }
