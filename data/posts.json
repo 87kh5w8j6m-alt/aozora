@@ -236557,7 +236557,7 @@
     "text": "本日のCOMITIA158会場内で発生した事案について\n\nwww.comitia.co.jp/pdf/158_noti...\n\n(A)",
     "createdAt": "2026-12-13T07:30:19.254Z",
     "replyCount": 4,
-    "repostCount": 2454,
+    "repostCount": 2453,
     "likeCount": 1661,
     "indexedAt": "2026-12-13T07:30:22.356Z",
     "embed": {
@@ -237576,7 +237576,7 @@
     "text": "投稿の編集機能を、誰でも使えるようになりました！\n\n投稿してから5分以内であれば、投稿の「…」メニューから本文を直せます。編集は1つの投稿につき1回までで、画像のALTテキストも編集できます。\n\nメニューに編集が表示されない場合は、アプリを完全に終了してから開き直すか、ブラウザで強制的に再読み込みしてみてください。\n\nなお、編集の履歴は公開され、誰でも見ることができます。",
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
-    "repostCount": 1839,
+    "repostCount": 1840,
     "likeCount": 2058,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
@@ -238840,7 +238840,7 @@
     "createdAt": "2026-12-21T21:36:19.117Z",
     "replyCount": 0,
     "repostCount": 152,
-    "likeCount": 577,
+    "likeCount": 578,
     "indexedAt": "2026-12-21T21:36:26.665Z",
     "embed": {
       "images": [
@@ -238891,7 +238891,7 @@
     "createdAt": "2026-12-22T21:43:55.774Z",
     "replyCount": 1,
     "repostCount": 108,
-    "likeCount": 454,
+    "likeCount": 455,
     "indexedAt": "2026-12-22T21:44:01.655Z",
     "embed": {
       "images": [
@@ -239067,8 +239067,8 @@
     "text": "",
     "createdAt": "2026-12-23T21:57:25.659Z",
     "replyCount": 2,
-    "repostCount": 220,
-    "likeCount": 724,
+    "repostCount": 221,
+    "likeCount": 726,
     "indexedAt": "2026-12-23T21:57:34.218Z",
     "embed": {
       "images": [
@@ -239317,5 +239317,33 @@
     "indexedAt": "2026-12-25T11:42:03.213Z",
     "embed": null,
     "isRepost": false
+  },
+  "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n5igm25vis2d": {
+    "uri": "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n5igm25vis2d",
+    "cid": "bafyreigca6xlt76f77khc4vcxtse2twdesh55ingkjdvw6z32cdf6neweu",
+    "author": "jyagi.bsky.social",
+    "authorName": "じゃぎ",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
+    "text": "",
+    "createdAt": "2026-12-25T10:53:56.755Z",
+    "replyCount": 1,
+    "repostCount": 60,
+    "likeCount": 175,
+    "indexedAt": "2026-12-25T10:54:07.717Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreig3hqy77nxkaaxrw2o7s2fsjkovk5uoq6jk5sqosuq5hcavfvrkha",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreig3hqy77nxkaaxrw2o7s2fsjkovk5uoq6jk5sqosuq5hcavfvrkha",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1391,
+            "width": 861
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
   }
 }
