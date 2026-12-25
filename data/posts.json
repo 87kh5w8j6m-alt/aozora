@@ -239327,8 +239327,8 @@
     "text": "",
     "createdAt": "2026-12-25T10:53:56.755Z",
     "replyCount": 1,
-    "repostCount": 60,
-    "likeCount": 175,
+    "repostCount": 67,
+    "likeCount": 212,
     "indexedAt": "2026-12-25T10:54:07.717Z",
     "embed": {
       "images": [
@@ -239345,5 +239345,28 @@
       "$type": "app.bsky.embed.images#view"
     },
     "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5ipkbrk6i2d": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5ipkbrk6i2d",
+    "cid": "bafyreiehz4odnhfbagrnd75fqyti7cfv477htnkulff4z5czn6jtegnlx4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "映像の世紀バタフライエフェクト アニメーション 夢を追い続けた130年\nhttps://one.nhk/www.web.nhk/tv/an/butterfly/pl/series-tep-9N81M92LXV/ep/HQLVELR7FQ",
+    "createdAt": "2026-12-25T13:34:00.851525Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-25T13:34:01.720Z",
+    "embed": {
+      "external": {
+        "uri": "https://one.nhk/www.web.nhk/tv/an/butterfly/pl/series-tep-9N81M92LXV/ep/HQLVELR7FQ",
+        "title": "アニメーション 夢を追い続けた130年 | 映像の世紀バタフライエフェクト",
+        "description": "【NHK】1892年、フランスの発明家レイノーが美術館で動く絵を上映した。アニメーションの始まりである。20世紀、その夢をディズニーが受け継ぎ、動く絵に音と色、物語を与えた。戦争の時代、アニメは国家に利用されプロパガンダ作品が量産された。戦後の日本で手塚治虫は、毎週放送のテレビアニメという前例のない試みに挑戦、さらに宮﨑駿らは、その遺産を礎に新たな表現を切り開く。夢のバトンをつないだ人々の130年の物語。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreicrrfmlyaosigb7d7tye5na3ke5emtlscygzwdyu3zwnool2ceary"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
   }
 }
