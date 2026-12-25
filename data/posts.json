@@ -239244,7 +239244,7 @@
     "text": "向かいから来た人とすれ違うのに絶対同じ方向に踏み出しちゃうのやめたい。USBの裏表間違ってもいいから一発ですれ違えるようになりたい",
     "createdAt": "2026-12-25T03:49:37.613037Z",
     "replyCount": 0,
-    "repostCount": 0,
+    "repostCount": 1,
     "likeCount": 0,
     "indexedAt": "2026-12-25T03:49:38.616Z",
     "embed": null,
@@ -239263,6 +239263,29 @@
     "likeCount": 0,
     "indexedAt": "2026-12-25T03:41:48.818Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5hpnhxa3c2o": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5hpnhxa3c2o",
+    "cid": "bafyreibaczg3ubf74id37gug55p3pqgk5i6k6crv6re6hnoqkeal527nni",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "“フェルスタッペン効果”吹き荒れるデイトナ。チケット売上は74％増、新規ファン向け施策も www.as-web.jp/sports-car/1...",
+    "createdAt": "2026-12-25T04:03:08.712Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-25T04:03:15.014Z",
+    "embed": {
+      "external": {
+        "uri": "https://www.as-web.jp/sports-car/1386600",
+        "title": "“フェルスタッペン効果”吹き荒れるデイトナ。チケット売上は74％増、新規ファン向け施策も | ニュース | autosport web",
+        "description": "北米でスポーツカーレースを統括するIMSAのジョン・ドゥーナン会長は、マックス・フェルスタッペンが『ロレックス・デイトナ24時間レース』のグリッドに加わること",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibkzz4zmwutp4qr6w4eaohj5huufifu5pb2nhvaiasxuhqe6z25za"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
     "isRepost": false
   }
 }
