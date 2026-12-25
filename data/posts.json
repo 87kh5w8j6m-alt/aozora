@@ -238891,7 +238891,7 @@
     "createdAt": "2026-12-22T21:43:55.774Z",
     "replyCount": 1,
     "repostCount": 109,
-    "likeCount": 456,
+    "likeCount": 457,
     "indexedAt": "2026-12-22T21:44:01.655Z",
     "embed": {
       "images": [
@@ -239327,8 +239327,8 @@
     "text": "",
     "createdAt": "2026-12-25T10:53:56.755Z",
     "replyCount": 1,
-    "repostCount": 99,
-    "likeCount": 338,
+    "repostCount": 104,
+    "likeCount": 346,
     "indexedAt": "2026-12-25T10:54:07.717Z",
     "embed": {
       "images": [
@@ -239367,6 +239367,77 @@
       },
       "$type": "app.bsky.embed.external#view"
     },
+    "isRepost": false
+  },
+  "at://did:plc:7cvxgz5wzw5ip7sogougehp4/app.bsky.feed.post/3n5iulqyjbs27": {
+    "uri": "at://did:plc:7cvxgz5wzw5ip7sogougehp4/app.bsky.feed.post/3n5iulqyjbs27",
+    "cid": "bafyreigk4nzlap7qzwdfdsewbgo6s6rm2rkwfllce73ekelarcyjezb4p4",
+    "author": "mukaibiaoi.bsky.social",
+    "authorName": "向井弥葵",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7cvxgz5wzw5ip7sogougehp4/bafkreibe5rralnnnqmdshyqn3vs7hpmu7d4biqjnnypf6t5qdoofw6cffm",
+    "text": "サンタシャミ子",
+    "createdAt": "2026-12-25T15:04:19.516Z",
+    "replyCount": 1,
+    "repostCount": 85,
+    "likeCount": 184,
+    "indexedAt": "2026-12-25T15:04:22.616Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:7cvxgz5wzw5ip7sogougehp4/bafkreibyesdqkfkkyejzzgorhzxznlga3hei54zhsxqljmqah476adcrrm",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:7cvxgz5wzw5ip7sogougehp4/bafkreibyesdqkfkkyejzzgorhzxznlga3hei54zhsxqljmqah476adcrrm",
+          "alt": "",
+          "aspectRatio": {
+            "height": 2000,
+            "width": 1351
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:5ttg43yfww3kidboxtclpxct/app.bsky.feed.post/3n5ixpphjys2n": {
+    "uri": "at://did:plc:5ttg43yfww3kidboxtclpxct/app.bsky.feed.post/3n5ixpphjys2n",
+    "cid": "bafyreibbkiwnbwle3dlnv2k3wmu7m2lgiewmopeozngwmlqfmxd6mttbdu",
+    "author": "comic.natalie.mu",
+    "authorName": "コミックナタリー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:5ttg43yfww3kidboxtclpxct/bafkreieeb7ggvw2ftc7ao2dl2cbdjzdcqubug5m5hii5khe7xsnxcgyd4e",
+    "text": "「とある科学の超電磁砲」4期の特報公開　タイトルは「とある科学の超電磁砲F」（動画あり）\r\nhttps://natalie.mu/comic/news/704950?utm_source=bluesky&utm_medium=social\r\n\r\n#とある科学の超電磁砲 #超電磁砲4期",
+    "createdAt": "2026-12-26T01:00:11+09:00",
+    "replyCount": 0,
+    "repostCount": 7,
+    "likeCount": 13,
+    "indexedAt": "2026-12-25T16:00:14.329Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:5ttg43yfww3kidboxtclpxct/bafkreihaqvpojgxyuzokfkpmyylbzqiyej7flupzwmqkzohgf7d5bvr5ti",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:5ttg43yfww3kidboxtclpxct/bafkreihaqvpojgxyuzokfkpmyylbzqiyej7flupzwmqkzohgf7d5bvr5ti",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1200,
+            "width": 474
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5jfvbbqfg2q": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5jfvbbqfg2q",
+    "cid": "bafyreiaf5w6qxpacqlvbuqegrfjllw3f2udzc665z6iebdvos3bcszpvt4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "おはよ",
+    "createdAt": "2026-12-25T20:13:51.741166Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-25T20:13:52.318Z",
+    "embed": null,
     "isRepost": false
   }
 }
