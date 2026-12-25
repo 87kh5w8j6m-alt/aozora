@@ -237576,8 +237576,8 @@
     "text": "投稿の編集機能を、誰でも使えるようになりました！\n\n投稿してから5分以内であれば、投稿の「…」メニューから本文を直せます。編集は1つの投稿につき1回までで、画像のALTテキストも編集できます。\n\nメニューに編集が表示されない場合は、アプリを完全に終了してから開き直すか、ブラウザで強制的に再読み込みしてみてください。\n\nなお、編集の履歴は公開され、誰でも見ることができます。",
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
-    "repostCount": 1838,
-    "likeCount": 2057,
+    "repostCount": 1839,
+    "likeCount": 2058,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -238394,7 +238394,7 @@
     "createdAt": "2026-12-20T21:39:05.556Z",
     "replyCount": 0,
     "repostCount": 122,
-    "likeCount": 610,
+    "likeCount": 611,
     "indexedAt": "2026-12-20T21:39:10.259Z",
     "embed": {
       "images": [
@@ -238839,8 +238839,8 @@
     "text": "",
     "createdAt": "2026-12-21T21:36:19.117Z",
     "replyCount": 0,
-    "repostCount": 151,
-    "likeCount": 576,
+    "repostCount": 152,
+    "likeCount": 577,
     "indexedAt": "2026-12-21T21:36:26.665Z",
     "embed": {
       "images": [
@@ -238890,8 +238890,8 @@
     "text": "",
     "createdAt": "2026-12-22T21:43:55.774Z",
     "replyCount": 1,
-    "repostCount": 107,
-    "likeCount": 453,
+    "repostCount": 108,
+    "likeCount": 454,
     "indexedAt": "2026-12-22T21:44:01.655Z",
     "embed": {
       "images": [
@@ -239067,8 +239067,8 @@
     "text": "",
     "createdAt": "2026-12-23T21:57:25.659Z",
     "replyCount": 2,
-    "repostCount": 219,
-    "likeCount": 723,
+    "repostCount": 220,
+    "likeCount": 724,
     "indexedAt": "2026-12-23T21:57:34.218Z",
     "embed": {
       "images": [
@@ -239286,6 +239286,36 @@
       },
       "$type": "app.bsky.embed.external#view"
     },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5ijj7youk2p": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5ijj7youk2p",
+    "cid": "bafyreierbs6yqamg66lxquhhr3c2to7mvpqrrtz4fkmf73ajgucbtmzgni",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "「堀江由衣の天使のたまご」公開録音昼夜当選！！ #堀江由衣 #tentama",
+    "createdAt": "2026-12-25T11:46:03.442Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-25T11:46:03.815Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5ijc2p73i2t": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5ijc2p73i2t",
+    "cid": "bafyreidofsmvakrbloeaix3opel2rcl6ajtzin4szaoq7gt2prq4xgzmky",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "お仕事納めたー！年末年始休暇にチェックイン✅",
+    "createdAt": "2026-12-25T11:42:02.515556Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-25T11:42:03.213Z",
+    "embed": null,
     "isRepost": false
   }
 }
