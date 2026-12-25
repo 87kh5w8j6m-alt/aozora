@@ -237065,7 +237065,7 @@
     "createdAt": "2026-12-15T21:48:55.941Z",
     "replyCount": 0,
     "repostCount": 128,
-    "likeCount": 563,
+    "likeCount": 566,
     "indexedAt": "2026-12-15T21:49:10.059Z",
     "embed": {
       "images": [
@@ -239218,6 +239218,21 @@
       ],
       "$type": "app.bsky.embed.images#view"
     },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5hbqnifb22a": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5hbqnifb22a",
+    "cid": "bafyreiaaa72aetzymsevuvllnbe66zqdvwcyca2kycjqsmpqjqn6n6s3p4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "J SPORTSオンデマンド | 予選 第12戦 鈴鹿サーキット スーパーフォーミュラ 2026 jod.jsports.co.jp/p/motor/supe...",
+    "createdAt": "2026-12-24T23:54:22.795Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-24T23:54:23.116Z",
+    "embed": null,
     "isRepost": false
   }
 }
