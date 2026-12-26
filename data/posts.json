@@ -239494,7 +239494,7 @@
     "createdAt": "2026-12-26T11:01:24.704Z",
     "replyCount": 0,
     "repostCount": 98,
-    "likeCount": 409,
+    "likeCount": 412,
     "indexedAt": "2026-12-26T11:01:36.514Z",
     "embed": {
       "images": [
@@ -239521,8 +239521,8 @@
     "text": "",
     "createdAt": "2026-12-26T21:52:51.987Z",
     "replyCount": 0,
-    "repostCount": 58,
-    "likeCount": 164,
+    "repostCount": 69,
+    "likeCount": 230,
     "indexedAt": "2026-12-26T21:53:06.723Z",
     "embed": {
       "images": [
@@ -239550,8 +239550,23 @@
     "createdAt": "2026-12-26T22:42:04.717791Z",
     "replyCount": 0,
     "repostCount": 0,
-    "likeCount": 1,
+    "likeCount": 4,
     "indexedAt": "2026-12-26T22:42:05.316Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5mbernyeg2j": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5mbernyeg2j",
+    "cid": "bafyreigxup3tbelxut5mztweoh2bii5f676mtjjzgexk2cyf7jmxhutdgi",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "田村ゆかりの乙女心♡症候群 第493回聴取終了。",
+    "createdAt": "2026-12-26T23:31:02.703776Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-26T23:31:03.413Z",
     "embed": null,
     "isRepost": false
   }
