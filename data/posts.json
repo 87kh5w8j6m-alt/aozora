@@ -239493,8 +239493,8 @@
     "text": "",
     "createdAt": "2026-12-26T11:01:24.704Z",
     "replyCount": 0,
-    "repostCount": 96,
-    "likeCount": 401,
+    "repostCount": 98,
+    "likeCount": 409,
     "indexedAt": "2026-12-26T11:01:36.514Z",
     "embed": {
       "images": [
@@ -239511,5 +239511,48 @@
       "$type": "app.bsky.embed.images#view"
     },
     "isRepost": true
+  },
+  "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n5m3v7e3l22b": {
+    "uri": "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n5m3v7e3l22b",
+    "cid": "bafyreia4mpms7kbzbofyvwpdielkge5qqlrfhby6wlwft3i2chapaeb3ju",
+    "author": "jyagi.bsky.social",
+    "authorName": "じゃぎ",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
+    "text": "",
+    "createdAt": "2026-12-26T21:52:51.987Z",
+    "replyCount": 0,
+    "repostCount": 58,
+    "likeCount": 164,
+    "indexedAt": "2026-12-26T21:53:06.723Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreihoxjndt2256krrqapk2rn2gw2l4yq6hv4h7g6s57m5es6ds7hwme",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreihoxjndt2256krrqapk2rn2gw2l4yq6hv4h7g6s57m5es6ds7hwme",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1391,
+            "width": 861
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5m6n7r7k72v": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5m6n7r7k72v",
+    "cid": "bafyreid3u4yrheedm6ucwd6ylifo4flqpglm7ow6hfovfrztv2h4c2qkeu",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "おはよ",
+    "createdAt": "2026-12-26T22:42:04.717791Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-26T22:42:05.316Z",
+    "embed": null,
+    "isRepost": false
   }
 }
