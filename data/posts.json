@@ -239328,7 +239328,7 @@
     "createdAt": "2026-12-25T10:53:56.755Z",
     "replyCount": 1,
     "repostCount": 117,
-    "likeCount": 394,
+    "likeCount": 400,
     "indexedAt": "2026-12-25T10:54:07.717Z",
     "embed": {
       "images": [
@@ -239379,7 +239379,7 @@
     "createdAt": "2026-12-25T15:04:19.516Z",
     "replyCount": 2,
     "repostCount": 118,
-    "likeCount": 269,
+    "likeCount": 276,
     "indexedAt": "2026-12-25T15:04:22.616Z",
     "embed": {
       "images": [
@@ -239407,7 +239407,7 @@
     "createdAt": "2026-12-26T01:00:11+09:00",
     "replyCount": 0,
     "repostCount": 9,
-    "likeCount": 16,
+    "likeCount": 17,
     "indexedAt": "2026-12-25T16:00:14.329Z",
     "embed": {
       "images": [
@@ -239438,6 +239438,50 @@
     "likeCount": 0,
     "indexedAt": "2026-12-25T20:13:52.318Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5k4v6xj6g2q": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5k4v6xj6g2q",
+    "cid": "bafyreicnqt4wteun4sd2pdw4geku65ijvmqxnyjdmel55kapskx4jkq46e",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "またswarmの仕様変わってるし",
+    "createdAt": "2026-12-26T03:05:25.060502Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-26T03:05:26.016Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5k4u6iqqy2l": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5k4u6iqqy2l",
+    "cid": "bafyreicolwtarodwp2eq7czjjedw7rd2qg2xyiui7iugcitgffjx763ywq",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "Swarmでの私の2026年のふりかえり！ https://app.foursquare.com/share/user/541479014/year-in-review/2026?s=D8JVQ1k7DpEcLdskMXOMa8DXh-Y",
+    "createdAt": "2026-12-26T03:04:51.341975Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-26T03:04:52.218Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreidnl56dlk4rlpmdlhv2txjc2k3fzttbrtknzictmzjkhoxrbzzrbu",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreidnl56dlk4rlpmdlhv2txjc2k3fzttbrtknzictmzjkhoxrbzzrbu",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 1612,
+            "width": 1098
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
     "isRepost": false
   }
 }
