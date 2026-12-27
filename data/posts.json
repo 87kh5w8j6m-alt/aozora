@@ -238891,7 +238891,7 @@
     "createdAt": "2026-12-22T21:43:55.774Z",
     "replyCount": 1,
     "repostCount": 109,
-    "likeCount": 460,
+    "likeCount": 461,
     "indexedAt": "2026-12-22T21:44:01.655Z",
     "embed": {
       "images": [
@@ -239494,7 +239494,7 @@
     "createdAt": "2026-12-26T11:01:24.704Z",
     "replyCount": 0,
     "repostCount": 107,
-    "likeCount": 460,
+    "likeCount": 461,
     "indexedAt": "2026-12-26T11:01:36.514Z",
     "embed": {
       "images": [
@@ -239522,7 +239522,7 @@
     "createdAt": "2026-12-26T21:52:51.987Z",
     "replyCount": 0,
     "repostCount": 114,
-    "likeCount": 476,
+    "likeCount": 477,
     "indexedAt": "2026-12-26T21:53:06.723Z",
     "embed": {
       "images": [
@@ -239606,6 +239606,43 @@
     "likeCount": 0,
     "indexedAt": "2026-12-27T05:16:22.117Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5oltmekcc2t": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5oltmekcc2t",
+    "cid": "bafyreidihr3tt7dcwh4odtlrz6kf2exyhgh3ugwxfsgpod65bi2diuwnii",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "おはよ",
+    "createdAt": "2026-12-27T21:43:37.261698Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-27T21:43:37.918Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5olsavp4o2j": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5olsavp4o2j",
+    "cid": "bafyreifomulpcmpmxd7rcqzwztlxhye5zcek7wufxbpbqhnhzcvsfukwya",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "I'm at 東京国際空港 in 羽田空港) (HND)（東京 東京都\nhttps://app.foursquare.com/share/checkin/6b31860732a1a17392a8b4b4?s=TcU7wYj3U4ygFyNnrAdDW_Zniyk&lang=ja",
+    "createdAt": "2026-12-27T21:42:51.715395Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-27T21:42:52.415Z",
+    "embed": {
+      "external": {
+        "uri": "https://app.foursquare.com/share/checkin/6b31860732a1a17392a8b4b4?s=TcU7wYj3U4ygFyNnrAdDW_Zniyk&lang=ja",
+        "title": "jiminy nseries's check in at 東京国際空港 (羽田空港)",
+        "description": "https://app.foursquare.com/share/checkin/6b31860732a1a17392a8b4b4?s=TcU7wYj3U4ygFyNnrAdDW_Zniyk&lang=ja"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
     "isRepost": false
   }
 }
