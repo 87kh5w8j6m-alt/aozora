@@ -237419,8 +237419,8 @@
     "text": "",
     "createdAt": "2026-12-17T05:36:46.861Z",
     "replyCount": 0,
-    "repostCount": 115,
-    "likeCount": 458,
+    "repostCount": 116,
+    "likeCount": 459,
     "indexedAt": "2026-12-17T05:36:54.954Z",
     "embed": {
       "images": [
@@ -237549,7 +237549,7 @@
     "createdAt": "2026-12-17T22:31:27.254Z",
     "replyCount": 0,
     "repostCount": 133,
-    "likeCount": 594,
+    "likeCount": 595,
     "indexedAt": "2026-12-17T22:31:32.256Z",
     "embed": {
       "images": [
@@ -238012,7 +238012,7 @@
     "createdAt": "2026-12-18T21:48:51.285Z",
     "replyCount": 0,
     "repostCount": 116,
-    "likeCount": 459,
+    "likeCount": 460,
     "indexedAt": "2026-12-18T21:48:57.158Z",
     "embed": {
       "images": [
@@ -239698,8 +239698,8 @@
     "text": "",
     "createdAt": "2026-12-28T00:18:29.309Z",
     "replyCount": 0,
-    "repostCount": 100,
-    "likeCount": 400,
+    "repostCount": 101,
+    "likeCount": 406,
     "indexedAt": "2026-12-28T00:18:47.717Z",
     "embed": {
       "images": [
@@ -239877,7 +239877,7 @@
     "createdAt": "2026-12-28T10:26:38.379659Z",
     "replyCount": 1,
     "repostCount": 0,
-    "likeCount": 3,
+    "likeCount": 4,
     "indexedAt": "2026-12-28T10:26:39.814Z",
     "embed": {
       "images": [
@@ -240067,6 +240067,36 @@
       },
       "$type": "app.bsky.embed.external#view"
     },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5q5cmhfne2d": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5q5cmhfne2d",
+    "cid": "bafyreid3atjdzhjw4ekk67jee3kxjp2awoimykhzwdvgmh4hhfxbsjxhvu",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": " \n男社会がしんどい ～痴漢だとか子育てだとか炎上だとか～ 読了。",
+    "createdAt": "2026-12-28T12:28:53.997560Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-28T12:28:54.813Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5q47ks3ot2d": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5q47ks3ot2d",
+    "cid": "bafyreidz4q2kgnpbwhxgqcfyoy7wl7wr3l44blrhc553rwhzieqp46yxwi",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "今からでもできることだけれど、来年はもっと軽率に本を買って読んでいきたい",
+    "createdAt": "2026-12-28T12:09:17.868301Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-28T12:09:18.517Z",
+    "embed": null,
     "isRepost": false
   }
 }
