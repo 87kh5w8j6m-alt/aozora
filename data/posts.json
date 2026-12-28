@@ -237648,7 +237648,7 @@
           "text": "投稿の編集機能を、ベータ版で公開しました！\n\n投稿してから5分以内であれば、本文を直せます。編集は1つの投稿につき1回までです。\n\n画像のALTテキストも編集できます。ただし、投稿したあとに画像や動画そのものを差し替えることはできません。\n\nまた、編集の履歴は公開され、誰でも見ることができます。\n\n「設定」＞「ベータ版の機能」から使えるようになります。ぜひ試して、ご意見をお聞かせください。"
         },
         "labels": [],
-        "likeCount": 2722,
+        "likeCount": 2723,
         "replyCount": 18,
         "repostCount": 2729,
         "quoteCount": 109,
@@ -239698,8 +239698,8 @@
     "text": "",
     "createdAt": "2026-12-28T00:18:29.309Z",
     "replyCount": 0,
-    "repostCount": 85,
-    "likeCount": 334,
+    "repostCount": 87,
+    "likeCount": 349,
     "indexedAt": "2026-12-28T00:18:47.717Z",
     "embed": {
       "images": [
@@ -239802,6 +239802,28 @@
         "uri": "https://app.foursquare.com/share/checkin/6b31c5a39c27e8142afa2f86?s=E29YEm9oWITncqf1bmk69zxA0kg&lang=ja",
         "title": "jiminy nseries's check in at 那覇空港",
         "description": "https://app.foursquare.com/share/checkin/6b31c5a39c27e8142afa2f86?s=E29YEm9oWITncqf1bmk69zxA0kg&lang=ja"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5pji3culk2v": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5pji3culk2v",
+    "cid": "bafyreicvzzc2t6t4twmprvs5qvabih2ouzfqzsrj53hxnp2oryufwp3vnu",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "I'm at 首里城 正殿 in 那覇市 沖縄県\nhttps://app.foursquare.com/share/checkin/6b3202c60df7d90f7eb56f80?s=UH7aVW35Sa2hM4WwJsNl2pYQXSg&lang=ja",
+    "createdAt": "2026-12-28T06:34:02.343432Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-28T06:34:03.218Z",
+    "embed": {
+      "external": {
+        "uri": "https://app.foursquare.com/share/checkin/6b3202c60df7d90f7eb56f80?s=UH7aVW35Sa2hM4WwJsNl2pYQXSg&lang=ja",
+        "title": "jiminy nseries's check in at 首里城 正殿",
+        "description": "https://app.foursquare.com/share/checkin/6b3202c60df7d90f7eb56f80?s=UH7aVW35Sa2hM4WwJsNl2pYQXSg&lang=ja"
       },
       "$type": "app.bsky.embed.external#view"
     },
