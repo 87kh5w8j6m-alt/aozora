@@ -237577,7 +237577,7 @@
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
     "repostCount": 1841,
-    "likeCount": 2059,
+    "likeCount": 2060,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -237648,7 +237648,7 @@
           "text": "投稿の編集機能を、ベータ版で公開しました！\n\n投稿してから5分以内であれば、本文を直せます。編集は1つの投稿につき1回までです。\n\n画像のALTテキストも編集できます。ただし、投稿したあとに画像や動画そのものを差し替えることはできません。\n\nまた、編集の履歴は公開され、誰でも見ることができます。\n\n「設定」＞「ベータ版の機能」から使えるようになります。ぜひ試して、ご意見をお聞かせください。"
         },
         "labels": [],
-        "likeCount": 2720,
+        "likeCount": 2721,
         "replyCount": 18,
         "repostCount": 2729,
         "quoteCount": 109,
@@ -238394,7 +238394,7 @@
     "createdAt": "2026-12-20T21:39:05.556Z",
     "replyCount": 0,
     "repostCount": 122,
-    "likeCount": 612,
+    "likeCount": 611,
     "indexedAt": "2026-12-20T21:39:10.259Z",
     "embed": {
       "images": [
@@ -239493,8 +239493,8 @@
     "text": "",
     "createdAt": "2026-12-26T11:01:24.704Z",
     "replyCount": 0,
-    "repostCount": 107,
-    "likeCount": 462,
+    "repostCount": 109,
+    "likeCount": 465,
     "indexedAt": "2026-12-26T11:01:36.514Z",
     "embed": {
       "images": [
@@ -239522,7 +239522,7 @@
     "createdAt": "2026-12-26T21:52:51.987Z",
     "replyCount": 0,
     "repostCount": 114,
-    "likeCount": 481,
+    "likeCount": 482,
     "indexedAt": "2026-12-26T21:53:06.723Z",
     "embed": {
       "images": [
@@ -239672,6 +239672,102 @@
       ],
       "$type": "app.bsky.embed.images#view"
     },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5ovqx7xxb23": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5ovqx7xxb23",
+    "cid": "bafyreidfropjtwog6252dznbnvqpkxzlxyazwlt4m7scovqyccekf3dnye",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "飛行機3列シートの隣2つが空いててめっちゃ楽",
+    "createdAt": "2026-12-28T00:41:03.497531Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-28T00:41:06.315Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n5ouijeqlk2a": {
+    "uri": "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n5ouijeqlk2a",
+    "cid": "bafyreiazxs2b6nyx2kgbng3iypeqi2fmhieseblpllsgotjf5luy4qhwvm",
+    "author": "jyagi.bsky.social",
+    "authorName": "じゃぎ",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
+    "text": "",
+    "createdAt": "2026-12-28T00:18:29.309Z",
+    "replyCount": 0,
+    "repostCount": 32,
+    "likeCount": 117,
+    "indexedAt": "2026-12-28T00:18:47.717Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreigaiyoaqddse6ykfublpl4tmmizmi66uadz4lixj5dmg4cir5xana",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreigaiyoaqddse6ykfublpl4tmmizmi66uadz4lixj5dmg4cir5xana",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1391,
+            "width": 861
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5ouudj3jk2b": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5ouudj3jk2b",
+    "cid": "bafyreigsdmwu6zf35fj2typfewc2uor63pnrc33b3xdvxop5wuytom4r5m",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "ホンダF1、2026年大苦戦の原因は”高速燃焼”を使えなくなったことだと明かす。折原エンジニア「現在は別の燃焼方式を開発している」 jp.motorsport.com/f1/news/hond...",
+    "createdAt": "2026-12-28T00:25:05.814Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-28T00:25:11.014Z",
+    "embed": {
+      "external": {
+        "uri": "https://jp.motorsport.com/f1/news/honda-reveals-why-its-unique-technology-no-longer-worked-under-f1s-new-rules/10885087/?utm_source=RSS",
+        "title": "ホンダF1、2026年大苦戦の原因は”高速燃焼”を使えなくなったことだと明かす。折原エンジニア「現在は別の燃焼方式を開発している」",
+        "description": "ホンダF1の折原伸太郎チーフエンジニアに、2026年にパワーユニットの面で苦戦した理由を尋ねた。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreiascb5nwrsvmj5dl5cp2xplrw65obc3sncxmc4vao4g5aqu4jjm24"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5ouaufgwf2q": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5ouaufgwf2q",
+    "cid": "bafyreidsxcg6dbbghs5n24xqccehjugd2caof4zmrtrvtujzeyx6z34dgy",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "堀江由衣の天使のたまご 第1265回聴取終了。",
+    "createdAt": "2026-12-28T00:14:10.951284Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-28T00:14:12.514Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5ou7aitir2z": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5ou7aitir2z",
+    "cid": "bafyreihevx7s6tl2thogk5muipo7wu6hah5xjc4hdy2fgcvhhttr7qhk6y",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "お空の上からこにゃにゃちは",
+    "createdAt": "2026-12-28T00:13:16.558546Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-28T00:13:18.115Z",
+    "embed": null,
     "isRepost": false
   }
 }
