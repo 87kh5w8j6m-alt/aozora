@@ -239698,8 +239698,8 @@
     "text": "",
     "createdAt": "2026-12-28T00:18:29.309Z",
     "replyCount": 0,
-    "repostCount": 96,
-    "likeCount": 393,
+    "repostCount": 100,
+    "likeCount": 400,
     "indexedAt": "2026-12-28T00:18:47.717Z",
     "embed": {
       "images": [
@@ -239875,9 +239875,9 @@
     "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
     "text": "今年最後の旅行は沖縄！初日は首里城！思ってた以上に坂が多くて城！って感じ。復元されたばかりの正殿が見られたのはよかった。",
     "createdAt": "2026-12-28T10:26:38.379659Z",
-    "replyCount": 0,
+    "replyCount": 1,
     "repostCount": 0,
-    "likeCount": 2,
+    "likeCount": 3,
     "indexedAt": "2026-12-28T10:26:39.814Z",
     "embed": {
       "images": [
@@ -239962,6 +239962,110 @@
         }
       ],
       "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5q23kmxsi2v": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5q23kmxsi2v",
+    "cid": "bafyreicwc6jgprj73ypj6zz7orzoqbvbcjpgpkekzmv4bz2oicgk7m373a",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "重たいMacBook Proを持っていかなくてもiPhone Duoでblogも更新できるし、自宅のMacBook Proに接続できるからParallelsのWindows11にもアクセスできる！",
+    "createdAt": "2026-12-28T11:31:16.063525Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-28T11:31:17.314Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreifoufodiis7fgoerfkyxvwvrwicbkzhssdsmxoc7got2w3mgoxcg4",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreifoufodiis7fgoerfkyxvwvrwicbkzhssdsmxoc7got2w3mgoxcg4",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 3000,
+            "width": 4000
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5pzumoia72h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5pzumoia72h",
+    "cid": "bafyreihq5qhulg3rlmztetj5siot3iwlx4j2dc3f6rgpfgnqoj6oczsmva",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "ついに旅行のモバイルセットがスマホ1台に！めちゃ軽！",
+    "createdAt": "2026-12-28T11:27:23.295324Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-28T11:27:24.517Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreicrfx77l45mk5mi3bzi6hpflst6anlo2pagj25z3umd35ggkmp5wy",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreicrfx77l45mk5mi3bzi6hpflst6anlo2pagj25z3umd35ggkmp5wy",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 3000,
+            "width": 4000
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5pzpgwvu22p": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5pzpgwvu22p",
+    "cid": "bafyreifkrt4p7hxnkklhazb72f2uuaiady5uucmej4cbks2tssfxct3no4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "はてなブログに投稿しました\n全日本スーパーフォーミュラ選手権2026 第11戦 第12戦 第25回 JAFグランプリに行ってきました - Jiminy Nseries jiminynseries.hatenablog.com/entry/2026/1...\n#はてなブログ",
+    "createdAt": "2026-12-28T11:24:30.088Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-28T11:24:32.115Z",
+    "embed": {
+      "external": {
+        "uri": "https://jiminynseries.hatenablog.com/entry/2026/12/28/202351",
+        "title": "全日本スーパーフォーミュラ選手権2026 第11戦 第12戦 第25回 JAFグランプリに行ってきました - Jiminy Nseries",
+        "description": "スーパーフォーミュラを観戦しに鈴鹿サーキットに行ってきました。鈴鹿サーキットでの観戦は初めてです。早朝に家を出てギリギリ予選開始に間に合いました。この週末は1DAYフォーマットのため朝イチで予選が行なわれ、午後に決勝レースが行われます。 念願の鈴鹿サーキットでの観戦ですが、テレビで見ていたよりもかなり狭く感じました。特に最終コーナーは出口が狭さにビックリ！富士スピードウェイと比べるとコースとの距離...",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreih32bkvtw356vtjlpocdcgo55vdmsrhytqy4drqq5yt3sywcibhd4"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5py24jnos23": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5py24jnos23",
+    "cid": "bafyreic4tmeofqkpcy7r56bsbx677gvp3ohoasl6pcim722svs5rjwtxjy",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "はてなブログに投稿しました\nWEC 2026 Rd.6 6HOURS OF FUJIに行ってきました\t - Jiminy Nseries jiminynseries.hatenablog.com/entry/2026/1...\n#はてなブログ",
+    "createdAt": "2026-12-28T10:54:40.783Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-28T10:54:43.216Z",
+    "embed": {
+      "external": {
+        "uri": "https://jiminynseries.hatenablog.com/entry/2026/12/28/195408",
+        "title": "WEC 2026 Rd.6 6HOURS OF FUJIに行ってきました\t - Jiminy Nseries",
+        "description": "9月25日、26日にWEC富士に行ってきました。 土曜日の予選はあいにくの雨。午前中のFP3はかろうじて行われましたが、午後の予選はキャンセルに。 キャンセルが決まった瞬間にサーキットを後にしたのでかなり早めにホテルにチェックインできました。雨の中の観戦だったので冷えた体に温泉が染み渡ります。 翌日の日曜日は天候が回復したので決勝レースは無事行われました。 レース終盤に導入されたセーフティーカーが...",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreifuukbs2c2aborvbvf3eba4om2bhlvscveolfy4wsdyybekyzxdjq"
+      },
+      "$type": "app.bsky.embed.external#view"
     },
     "isRepost": false
   }
