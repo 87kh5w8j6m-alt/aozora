@@ -237577,7 +237577,7 @@
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
     "repostCount": 1841,
-    "likeCount": 2061,
+    "likeCount": 2062,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -239698,8 +239698,8 @@
     "text": "",
     "createdAt": "2026-12-28T00:18:29.309Z",
     "replyCount": 0,
-    "repostCount": 94,
-    "likeCount": 385,
+    "repostCount": 96,
+    "likeCount": 393,
     "indexedAt": "2026-12-28T00:18:47.717Z",
     "embed": {
       "images": [
@@ -239865,6 +239865,104 @@
     "likeCount": 0,
     "indexedAt": "2026-12-28T08:12:47.917Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5pwhymkf72v": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5pwhymkf72v",
+    "cid": "bafyreifxjaz72z4t3z2vjvqko763wa4avsijkh5tsbydby33zmytvwpvbu",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "今年最後の旅行は沖縄！初日は首里城！思ってた以上に坂が多くて城！って感じ。復元されたばかりの正殿が見られたのはよかった。",
+    "createdAt": "2026-12-28T10:26:38.379659Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 2,
+    "indexedAt": "2026-12-28T10:26:39.814Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreihnidtr4hkj5sls3guncwevccgggewu6n5nsrri6wsdlxozkiovpu",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreihnidtr4hkj5sls3guncwevccgggewu6n5nsrri6wsdlxozkiovpu",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 3000,
+            "width": 4000
+          }
+        },
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreigyjpqjlnexijmaa2gsnophlgfhuyigwuv5cjvryztj5ijvaqn54q",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreigyjpqjlnexijmaa2gsnophlgfhuyigwuv5cjvryztj5ijvaqn54q",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 3000,
+            "width": 4000
+          }
+        },
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreidkbeyy7bq4ezilvt5hwkeagura6wla5uxnsvsrqmx46tsq7iqufi",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreidkbeyy7bq4ezilvt5hwkeagura6wla5uxnsvsrqmx46tsq7iqufi",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 3000,
+            "width": 4000
+          }
+        },
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreihwrpyptjjka2s4b7b2tpg66srucj5cchb2pkvgayujrbxwcrl4ze",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreihwrpyptjjka2s4b7b2tpg66srucj5cchb2pkvgayujrbxwcrl4ze",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 3000,
+            "width": 4000
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5puw7vwiw2z": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5puw7vwiw2z",
+    "cid": "bafyreifwwodjg4oe4inwet3uid7eh3fsfxzqvwuxlhh7ckim3rqnl3vzya",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "お夕飯！沖縄そば！うまい！",
+    "createdAt": "2026-12-28T09:58:48.244066Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-28T09:58:49.415Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreig5bkdrjcpu4ye3mohmkv4h26zr5o73c3kzr4mkhwl3zzeec5coxe",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreig5bkdrjcpu4ye3mohmkv4h26zr5o73c3kzr4mkhwl3zzeec5coxe",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 4000,
+            "width": 3000
+          }
+        },
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreig4sbi4r3xnzdzfi6v2ak7ua6f3fflm4vx7bhcue2bv2ug22td2zq",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreig4sbi4r3xnzdzfi6v2ak7ua6f3fflm4vx7bhcue2bv2ug22td2zq",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 3000,
+            "width": 4000
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
     "isRepost": false
   }
 }
