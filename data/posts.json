@@ -239522,7 +239522,7 @@
     "createdAt": "2026-12-26T21:52:51.987Z",
     "replyCount": 0,
     "repostCount": 121,
-    "likeCount": 494,
+    "likeCount": 495,
     "indexedAt": "2026-12-26T21:53:06.723Z",
     "embed": {
       "images": [
@@ -239698,8 +239698,8 @@
     "text": "",
     "createdAt": "2026-12-28T00:18:29.309Z",
     "replyCount": 0,
-    "repostCount": 87,
-    "likeCount": 349,
+    "repostCount": 89,
+    "likeCount": 366,
     "indexedAt": "2026-12-28T00:18:47.717Z",
     "embed": {
       "images": [
@@ -239824,6 +239824,29 @@
         "uri": "https://app.foursquare.com/share/checkin/6b3202c60df7d90f7eb56f80?s=UH7aVW35Sa2hM4WwJsNl2pYQXSg&lang=ja",
         "title": "jiminy nseries's check in at 首里城 正殿",
         "description": "https://app.foursquare.com/share/checkin/6b3202c60df7d90f7eb56f80?s=UH7aVW35Sa2hM4WwJsNl2pYQXSg&lang=ja"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5pkuzbsia2n": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5pkuzbsia2n",
+    "cid": "bafyreic43cllgflxvkzubrfdujfr5jbbumun7l52ydpdrbgely3qsanvci",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "首里城特集 | 声たび 碧ちゃんの音声ガイド嬉しい！ちょうど配信開始されたばかりみたい\nhttps://koe-tabi.com/special/shurijo",
+    "createdAt": "2026-12-28T06:59:10.191517Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-28T06:59:11.317Z",
+    "embed": {
+      "external": {
+        "uri": "https://koe-tabi.com/special/shurijo",
+        "title": "首里城特集 | 声たび",
+        "description": "旅をして音声ガイドを聴くことで、日本の文化と声優を応援、支援できる声たびへようこそ。奈良の興福寺、薬師寺のガイドを野沢雅子さん、羊宮妃那さんお二人の音声ガイドから始まります。",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreiewlbcyap5j77xpwmrij4ekihasevz63n2d55hbd2ieebg2qrvv5i"
       },
       "$type": "app.bsky.embed.external#view"
     },
