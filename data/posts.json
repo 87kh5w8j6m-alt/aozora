@@ -237576,7 +237576,7 @@
     "text": "投稿の編集機能を、誰でも使えるようになりました！\n\n投稿してから5分以内であれば、投稿の「…」メニューから本文を直せます。編集は1つの投稿につき1回までで、画像のALTテキストも編集できます。\n\nメニューに編集が表示されない場合は、アプリを完全に終了してから開き直すか、ブラウザで強制的に再読み込みしてみてください。\n\nなお、編集の履歴は公開され、誰でも見ることができます。",
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
-    "repostCount": 1841,
+    "repostCount": 1842,
     "likeCount": 2065,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
@@ -239494,7 +239494,7 @@
     "createdAt": "2026-12-26T11:01:24.704Z",
     "replyCount": 0,
     "repostCount": 115,
-    "likeCount": 481,
+    "likeCount": 482,
     "indexedAt": "2026-12-26T11:01:36.514Z",
     "embed": {
       "images": [
@@ -239699,7 +239699,7 @@
     "createdAt": "2026-12-28T00:18:29.309Z",
     "replyCount": 0,
     "repostCount": 114,
-    "likeCount": 463,
+    "likeCount": 464,
     "indexedAt": "2026-12-28T00:18:47.717Z",
     "embed": {
       "images": [
@@ -240245,8 +240245,23 @@
     "createdAt": "2026-12-29T21:26:01.583710Z",
     "replyCount": 0,
     "repostCount": 0,
-    "likeCount": 0,
+    "likeCount": 1,
     "indexedAt": "2026-12-29T21:26:02.218Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5tqclrr452c": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5tqclrr452c",
+    "cid": "bafyreihvlfqffnl62fmgfxw5skriqjtn5x7q2eqsh6udwie7rfgm2kldfi",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "長らく読んできたサイトの書きぶりがAIっぽく変わってしまってゲンナリ。AI使ってもらって全然構わんが、そこは変えないで欲しかったなあ。",
+    "createdAt": "2026-12-29T22:46:53.617042Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-29T22:46:54.316Z",
     "embed": null,
     "isRepost": false
   }
