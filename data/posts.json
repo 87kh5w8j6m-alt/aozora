@@ -231717,7 +231717,7 @@
     "createdAt": "2026-11-21T21:47:57.595Z",
     "replyCount": 2,
     "repostCount": 151,
-    "likeCount": 623,
+    "likeCount": 624,
     "indexedAt": "2026-11-21T21:48:05.256Z",
     "embed": {
       "images": [
@@ -239699,7 +239699,7 @@
     "createdAt": "2026-12-28T00:18:29.309Z",
     "replyCount": 0,
     "repostCount": 112,
-    "likeCount": 457,
+    "likeCount": 458,
     "indexedAt": "2026-12-28T00:18:47.717Z",
     "embed": {
       "images": [
@@ -240173,6 +240173,21 @@
       ],
       "$type": "app.bsky.embed.images#view"
     },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5sa26vloa2j": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5sa26vloa2j",
+    "cid": "bafyreidnxryxewhckem5f3wvt7tnl77pybbb4gdn6slnnypou2qqn6irfq",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "はいどう！ 1巻読了。",
+    "createdAt": "2026-12-29T08:23:12.145340Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-29T08:23:12.916Z",
+    "embed": null,
     "isRepost": false
   }
 }
