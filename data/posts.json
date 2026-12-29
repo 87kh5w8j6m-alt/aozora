@@ -240234,5 +240234,20 @@
     "indexedAt": "2026-12-29T11:20:49.414Z",
     "embed": null,
     "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5tlryixhs2l": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5tlryixhs2l",
+    "cid": "bafyreieep2xzqru5ucvp3msjy2sxvrf7cpvnex3mclhzbggj257yhxgeay",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "おはよ",
+    "createdAt": "2026-12-29T21:26:01.583710Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-29T21:26:02.218Z",
+    "embed": null,
+    "isRepost": false
   }
 }
