@@ -236711,8 +236711,8 @@
     "text": "",
     "createdAt": "2026-12-13T09:43:04.669Z",
     "replyCount": 1,
-    "repostCount": 152,
-    "likeCount": 600,
+    "repostCount": 151,
+    "likeCount": 599,
     "indexedAt": "2026-12-13T09:43:12.857Z",
     "embed": {
       "images": [
@@ -239699,7 +239699,7 @@
     "createdAt": "2026-12-28T00:18:29.309Z",
     "replyCount": 0,
     "repostCount": 112,
-    "likeCount": 449,
+    "likeCount": 453,
     "indexedAt": "2026-12-28T00:18:47.717Z",
     "embed": {
       "images": [
@@ -240112,6 +240112,28 @@
     "likeCount": 1,
     "indexedAt": "2026-12-28T21:20:23.318Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5rgg5o2lm2v": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5rgg5o2lm2v",
+    "cid": "bafyreicmkaysl3uemccys5okd7i4rzxhravau7pwqbjc4itjlqkadmiyem",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "I'm at 沖縄美ら海水族館 in 本部町 沖縄県\nhttps://app.foursquare.com/share/checkin/6b33025db8ceea374a86a15c?s=KEwRSe-enTbXXmWTkvL3M-abi-Y&lang=ja",
+    "createdAt": "2026-12-29T00:44:35.982488Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-29T00:44:36.818Z",
+    "embed": {
+      "external": {
+        "uri": "https://app.foursquare.com/share/checkin/6b33025db8ceea374a86a15c?s=KEwRSe-enTbXXmWTkvL3M-abi-Y&lang=ja",
+        "title": "jiminy nseries's check in at 沖縄美ら海水族館",
+        "description": "https://app.foursquare.com/share/checkin/6b33025db8ceea374a86a15c?s=KEwRSe-enTbXXmWTkvL3M-abi-Y&lang=ja"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
     "isRepost": false
   }
 }
