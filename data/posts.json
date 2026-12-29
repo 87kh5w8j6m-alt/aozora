@@ -235976,7 +235976,7 @@
     "createdAt": "2026-12-10T21:45:30.300Z",
     "replyCount": 0,
     "repostCount": 118,
-    "likeCount": 491,
+    "likeCount": 492,
     "indexedAt": "2026-12-10T21:45:36.158Z",
     "embed": {
       "images": [
@@ -236381,7 +236381,7 @@
     "createdAt": "2026-12-12T05:28:54.263Z",
     "replyCount": 1,
     "repostCount": 146,
-    "likeCount": 601,
+    "likeCount": 602,
     "indexedAt": "2026-12-12T05:28:59.758Z",
     "embed": {
       "images": [
@@ -236946,7 +236946,7 @@
     "createdAt": "2026-12-14T21:56:20.211Z",
     "replyCount": 0,
     "repostCount": 97,
-    "likeCount": 405,
+    "likeCount": 406,
     "indexedAt": "2026-12-14T21:56:30.354Z",
     "embed": {
       "images": [
@@ -237065,7 +237065,7 @@
     "createdAt": "2026-12-15T21:48:55.941Z",
     "replyCount": 0,
     "repostCount": 128,
-    "likeCount": 572,
+    "likeCount": 573,
     "indexedAt": "2026-12-15T21:49:10.059Z",
     "embed": {
       "images": [
@@ -237420,7 +237420,7 @@
     "createdAt": "2026-12-17T05:36:46.861Z",
     "replyCount": 0,
     "repostCount": 116,
-    "likeCount": 459,
+    "likeCount": 460,
     "indexedAt": "2026-12-17T05:36:54.954Z",
     "embed": {
       "images": [
@@ -237576,7 +237576,7 @@
     "text": "投稿の編集機能を、誰でも使えるようになりました！\n\n投稿してから5分以内であれば、投稿の「…」メニューから本文を直せます。編集は1つの投稿につき1回までで、画像のALTテキストも編集できます。\n\nメニューに編集が表示されない場合は、アプリを完全に終了してから開き直すか、ブラウザで強制的に再読み込みしてみてください。\n\nなお、編集の履歴は公開され、誰でも見ることができます。",
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
-    "repostCount": 1841,
+    "repostCount": 1840,
     "likeCount": 2063,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
@@ -238421,8 +238421,8 @@
     "text": "",
     "createdAt": "2026-12-20T10:16:38.640Z",
     "replyCount": 2,
-    "repostCount": 124,
-    "likeCount": 510,
+    "repostCount": 125,
+    "likeCount": 511,
     "indexedAt": "2026-12-20T10:17:01.358Z",
     "embed": {
       "images": [
@@ -238840,7 +238840,7 @@
     "createdAt": "2026-12-21T21:36:19.117Z",
     "replyCount": 0,
     "repostCount": 153,
-    "likeCount": 581,
+    "likeCount": 582,
     "indexedAt": "2026-12-21T21:36:26.665Z",
     "embed": {
       "images": [
@@ -238891,7 +238891,7 @@
     "createdAt": "2026-12-22T21:43:55.774Z",
     "replyCount": 1,
     "repostCount": 109,
-    "likeCount": 462,
+    "likeCount": 463,
     "indexedAt": "2026-12-22T21:44:01.655Z",
     "embed": {
       "images": [
@@ -239328,7 +239328,7 @@
     "createdAt": "2026-12-25T10:53:56.755Z",
     "replyCount": 1,
     "repostCount": 124,
-    "likeCount": 444,
+    "likeCount": 445,
     "indexedAt": "2026-12-25T10:54:07.717Z",
     "embed": {
       "images": [
@@ -239494,7 +239494,7 @@
     "createdAt": "2026-12-26T11:01:24.704Z",
     "replyCount": 0,
     "repostCount": 114,
-    "likeCount": 477,
+    "likeCount": 479,
     "indexedAt": "2026-12-26T11:01:36.514Z",
     "embed": {
       "images": [
@@ -239522,7 +239522,7 @@
     "createdAt": "2026-12-26T21:52:51.987Z",
     "replyCount": 0,
     "repostCount": 123,
-    "likeCount": 498,
+    "likeCount": 500,
     "indexedAt": "2026-12-26T21:53:06.723Z",
     "embed": {
       "images": [
@@ -239699,7 +239699,7 @@
     "createdAt": "2026-12-28T00:18:29.309Z",
     "replyCount": 0,
     "repostCount": 112,
-    "likeCount": 454,
+    "likeCount": 455,
     "indexedAt": "2026-12-28T00:18:47.717Z",
     "embed": {
       "images": [
@@ -240133,6 +240133,45 @@
         "description": "https://app.foursquare.com/share/checkin/6b33025db8ceea374a86a15c?s=KEwRSe-enTbXXmWTkvL3M-abi-Y&lang=ja"
       },
       "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5rp4zlyql2t": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5rp4zlyql2t",
+    "cid": "bafyreidwmci63f7k6qr3pber55ftjxhyuq4emai7fq3plfgnkpjriblipa",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "イルカショー見てランチ",
+    "createdAt": "2026-12-29T03:20:33.333980Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-29T03:20:34.919Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreiae6jzqg53susb66ylohbtqzlee2e4e3yc3ykfp2pnbust5kzlffa",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreiae6jzqg53susb66ylohbtqzlee2e4e3yc3ykfp2pnbust5kzlffa",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 3000,
+            "width": 4000
+          }
+        },
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibkuqrq4kqxcizjnwlxm37do746bz27n4ehhohqnnnfzbqpwwvjoi",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibkuqrq4kqxcizjnwlxm37do746bz27n4ehhohqnnnfzbqpwwvjoi",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 3000,
+            "width": 4000
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
     },
     "isRepost": false
   }
