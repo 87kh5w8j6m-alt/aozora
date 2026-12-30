@@ -238840,7 +238840,7 @@
     "createdAt": "2026-12-21T21:36:19.117Z",
     "replyCount": 0,
     "repostCount": 153,
-    "likeCount": 584,
+    "likeCount": 585,
     "indexedAt": "2026-12-21T21:36:26.665Z",
     "embed": {
       "images": [
@@ -238891,7 +238891,7 @@
     "createdAt": "2026-12-22T21:43:55.774Z",
     "replyCount": 1,
     "repostCount": 109,
-    "likeCount": 464,
+    "likeCount": 465,
     "indexedAt": "2026-12-22T21:44:01.655Z",
     "embed": {
       "images": [
@@ -239068,7 +239068,7 @@
     "createdAt": "2026-12-23T21:57:25.659Z",
     "replyCount": 2,
     "repostCount": 226,
-    "likeCount": 742,
+    "likeCount": 743,
     "indexedAt": "2026-12-23T21:57:34.218Z",
     "embed": {
       "images": [
@@ -239494,7 +239494,7 @@
     "createdAt": "2026-12-26T11:01:24.704Z",
     "replyCount": 0,
     "repostCount": 115,
-    "likeCount": 483,
+    "likeCount": 484,
     "indexedAt": "2026-12-26T11:01:36.514Z",
     "embed": {
       "images": [
@@ -239522,7 +239522,7 @@
     "createdAt": "2026-12-26T21:52:51.987Z",
     "replyCount": 0,
     "repostCount": 124,
-    "likeCount": 503,
+    "likeCount": 504,
     "indexedAt": "2026-12-26T21:53:06.723Z",
     "embed": {
       "images": [
@@ -239699,7 +239699,7 @@
     "createdAt": "2026-12-28T00:18:29.309Z",
     "replyCount": 0,
     "repostCount": 114,
-    "likeCount": 465,
+    "likeCount": 466,
     "indexedAt": "2026-12-28T00:18:47.717Z",
     "embed": {
       "images": [
@@ -240558,8 +240558,8 @@
     "text": "",
     "createdAt": "2026-12-30T09:26:06.318Z",
     "replyCount": 0,
-    "repostCount": 54,
-    "likeCount": 206,
+    "repostCount": 63,
+    "likeCount": 247,
     "indexedAt": "2026-12-30T09:26:14.217Z",
     "embed": {
       "images": [
@@ -240587,7 +240587,7 @@
     "createdAt": "2026-12-29T03:34:32.828Z",
     "replyCount": 0,
     "repostCount": 92,
-    "likeCount": 390,
+    "likeCount": 391,
     "indexedAt": "2026-12-29T03:34:55.314Z",
     "embed": {
       "images": [
@@ -240626,6 +240626,80 @@
       },
       "$type": "app.bsky.embed.external#view"
     },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5v6rw3aow2t": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5v6rw3aow2t",
+    "cid": "bafyreigof537x7ted5ydoec3hh2gpmqhqlemumfg753vbl4xpia5pmus7y",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "モバイルセットのバッテリー状態が全部見えて便利！",
+    "createdAt": "2026-12-30T12:38:39.861624Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-30T12:38:40.916Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreihwet4qlipa2kcycsh5avroa2eq5tgf4jrwvtufhybnplowuhdwey",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreihwet4qlipa2kcycsh5avroa2eq5tgf4jrwvtufhybnplowuhdwey",
+          "alt": "iPhoneのバッテリーウィジェットのスクリーンショット。",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 1150,
+            "width": 1087
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5v65ideef2z": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5v65ideef2z",
+    "cid": "bafyreihlw3uvnooi6lgrdmz3wysr366dy2yfnf27jnoh746cave3pvcpnu",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "なんだろ、IS01とかNokia N900を触っていたころの懐かしい感じ",
+    "createdAt": "2026-12-30T12:27:14.386765Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 2,
+    "indexedAt": "2026-12-30T12:27:15.119Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5v62q2xt72v": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5v62q2xt72v",
+    "cid": "bafyreidnmqggwb6npmky6dofdkl475lrjnaao74zftjhatlxf45jmmzh2u",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "HDMIケーブルも持ってきたけど、結局インナーディスプレイだけでもなんとかなったな。外部出力がイマイチだからというのもあるけれど。",
+    "createdAt": "2026-12-30T12:25:41.815483Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-30T12:25:42.518Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5v5xl3b2d2n": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5v5xl3b2d2n",
+    "cid": "bafyreib33v5cf4vsmmcolm7355xr4lbhmlamvh6sksouuc732z6ppbb3he",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "iPhone Duoのおかげで旅行中にホテルで4本もblog記事書けちゃった。",
+    "createdAt": "2026-12-30T12:23:55.824346Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-30T12:23:56.714Z",
+    "embed": null,
     "isRepost": false
   }
 }
