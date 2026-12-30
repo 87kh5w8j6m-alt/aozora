@@ -240558,8 +240558,8 @@
     "text": "",
     "createdAt": "2026-12-30T09:26:06.318Z",
     "replyCount": 0,
-    "repostCount": 98,
-    "likeCount": 398,
+    "repostCount": 103,
+    "likeCount": 412,
     "indexedAt": "2026-12-30T09:26:14.217Z",
     "embed": {
       "images": [
@@ -240586,8 +240586,8 @@
     "text": "",
     "createdAt": "2026-12-29T03:34:32.828Z",
     "replyCount": 0,
-    "repostCount": 93,
-    "likeCount": 394,
+    "repostCount": 94,
+    "likeCount": 395,
     "indexedAt": "2026-12-29T03:34:55.314Z",
     "embed": {
       "images": [
@@ -240699,6 +240699,71 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-30T12:23:56.714Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n5w536srrc2p": {
+    "uri": "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n5w536srrc2p",
+    "cid": "bafyreiaba33htuluj7nw67drryq42s2zgoxfseh7m3uxi4cea3a65z5vya",
+    "author": "jyagi.bsky.social",
+    "authorName": "じゃぎ",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
+    "text": "",
+    "createdAt": "2026-12-30T21:40:43.871Z",
+    "replyCount": 1,
+    "repostCount": 37,
+    "likeCount": 73,
+    "indexedAt": "2026-12-30T21:40:49.120Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreifgi6pvxjexuljkpamne4ozzynrolwlwvla2vm54itmo6rasajro4",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreifgi6pvxjexuljkpamne4ozzynrolwlwvla2vm54itmo6rasajro4",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1391,
+            "width": 861
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5w5ju3ev72q": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5w5ju3ev72q",
+    "cid": "bafyreifklmwqkyoizcwjsw4l4rvrl2jghh65cnv3jvkmjig7ntkldb4gu4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "I'm at ダブルツリーby ヒルトン那覇首里城 in 那覇市 沖縄県\nhttps://app.foursquare.com/share/checkin/6b357c318b376649dac3dc0e?s=fO3U6z84m2wyYNtBMN7ELhLcKuA&lang=ja",
+    "createdAt": "2026-12-30T21:48:55.355302Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-30T21:48:56.023Z",
+    "embed": {
+      "external": {
+        "uri": "https://app.foursquare.com/share/checkin/6b357c318b376649dac3dc0e?s=fO3U6z84m2wyYNtBMN7ELhLcKuA&lang=ja",
+        "title": "jiminy nseries's check in at ダブルツリーby ヒルトン那覇首里城",
+        "description": "https://app.foursquare.com/share/checkin/6b357c318b376649dac3dc0e?s=fO3U6z84m2wyYNtBMN7ELhLcKuA&lang=ja"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5w5hz3ecj2t": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5w5hz3ecj2t",
+    "cid": "bafyreickai5y6cmlagnbvlng4wyojsbmq45xhytw3ikxed5zutto5osbbq",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "おはよ",
+    "createdAt": "2026-12-30T21:47:53.488573Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-30T21:47:54.118Z",
     "embed": null,
     "isRepost": false
   }
