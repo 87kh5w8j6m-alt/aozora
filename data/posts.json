@@ -237577,7 +237577,7 @@
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
     "repostCount": 1843,
-    "likeCount": 2065,
+    "likeCount": 2066,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -239068,7 +239068,7 @@
     "createdAt": "2026-12-23T21:57:25.659Z",
     "replyCount": 2,
     "repostCount": 227,
-    "likeCount": 745,
+    "likeCount": 746,
     "indexedAt": "2026-12-23T21:57:34.218Z",
     "embed": {
       "images": [
@@ -239328,7 +239328,7 @@
     "createdAt": "2026-12-25T10:53:56.755Z",
     "replyCount": 1,
     "repostCount": 126,
-    "likeCount": 449,
+    "likeCount": 450,
     "indexedAt": "2026-12-25T10:54:07.717Z",
     "embed": {
       "images": [
@@ -240558,8 +240558,8 @@
     "text": "",
     "createdAt": "2026-12-30T09:26:06.318Z",
     "replyCount": 0,
-    "repostCount": 104,
-    "likeCount": 421,
+    "repostCount": 110,
+    "likeCount": 431,
     "indexedAt": "2026-12-30T09:26:14.217Z",
     "embed": {
       "images": [
@@ -240637,7 +240637,7 @@
     "text": "モバイルセットのバッテリー状態が全部見えて便利！",
     "createdAt": "2026-12-30T12:38:39.861624Z",
     "replyCount": 0,
-    "repostCount": 0,
+    "repostCount": 1,
     "likeCount": 0,
     "indexedAt": "2026-12-30T12:38:40.916Z",
     "embed": {
@@ -240710,9 +240710,9 @@
     "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
     "text": "",
     "createdAt": "2026-12-30T21:40:43.871Z",
-    "replyCount": 2,
-    "repostCount": 75,
-    "likeCount": 214,
+    "replyCount": 3,
+    "repostCount": 97,
+    "likeCount": 295,
     "indexedAt": "2026-12-30T21:40:49.120Z",
     "embed": {
       "images": [
@@ -240764,6 +240764,36 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-30T21:47:54.118Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wdswhosg2d": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wdswhosg2d",
+    "cid": "bafyreiey4xtnkszmpddf3pnv5welni7bzgyradisipuvrngjrbk2cge52a",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "ホテルの朝食ビュッフェってあれもこれもついつい取りすぎちゃうんだけれど、今回は三泊したので初日はパン、明日はカレー、明後日は沖縄そばと毎日違った朝食をとれて良かった。",
+    "createdAt": "2026-12-30T23:41:22.209841Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-30T23:41:23.015Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wcygyiy42v": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wcygyiy42v",
+    "cid": "bafyreifismivssnr2aq2z4nc73jk3obenjsf4wjsggqeftsae3biwjuufq",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "今回の沖縄旅行で現地に来て分かったこと\n・坂道が多い\n・那覇市内の道路は意外と狭い\n・時間帯によって中央線が移動する道路がある\n・青看板の文字が退色・剥離して見づらい\n・クルマがないと移動がかなり大変",
+    "createdAt": "2026-12-30T23:26:33.451452Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-30T23:26:34.414Z",
     "embed": null,
     "isRepost": false
   }
