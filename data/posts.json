@@ -236558,7 +236558,7 @@
     "createdAt": "2026-12-13T07:30:19.254Z",
     "replyCount": 4,
     "repostCount": 2450,
-    "likeCount": 1659,
+    "likeCount": 1660,
     "indexedAt": "2026-12-13T07:30:22.356Z",
     "embed": {
       "images": [
@@ -240297,7 +240297,7 @@
     "createdAt": "2026-12-30T01:24:47.876836Z",
     "replyCount": 0,
     "repostCount": 0,
-    "likeCount": 2,
+    "likeCount": 3,
     "indexedAt": "2026-12-30T01:24:49.517Z",
     "embed": {
       "images": [
@@ -240356,7 +240356,7 @@
     "createdAt": "2026-12-30T02:36:36.528312Z",
     "replyCount": 0,
     "repostCount": 1,
-    "likeCount": 1,
+    "likeCount": 2,
     "indexedAt": "2026-12-30T02:36:38.081Z",
     "embed": {
       "images": [
@@ -240395,7 +240395,7 @@
     "createdAt": "2026-12-30T02:30:29.787651Z",
     "replyCount": 0,
     "repostCount": 0,
-    "likeCount": 0,
+    "likeCount": 1,
     "indexedAt": "2026-12-30T02:30:31.317Z",
     "embed": {
       "images": [
@@ -240424,7 +240424,7 @@
     "createdAt": "2026-12-30T02:09:08.953589Z",
     "replyCount": 0,
     "repostCount": 0,
-    "likeCount": 0,
+    "likeCount": 1,
     "indexedAt": "2026-12-30T02:09:09.817Z",
     "embed": null,
     "isRepost": false
@@ -240439,13 +240439,50 @@
     "createdAt": "2026-12-30T02:08:52.012277Z",
     "replyCount": 0,
     "repostCount": 0,
-    "likeCount": 0,
+    "likeCount": 1,
     "indexedAt": "2026-12-30T02:08:52.914Z",
     "embed": {
       "external": {
         "uri": "https://app.foursquare.com/share/checkin/6b34679f7931b2444f75022e?s=QovtTIsmamjVVkne2ftFfUcf6Zk&lang=ja",
         "title": "jiminy nseries's check in at 倉敷ダム",
         "description": "https://app.foursquare.com/share/checkin/6b34679f7931b2444f75022e?s=QovtTIsmamjVVkne2ftFfUcf6Zk&lang=ja"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5u7lbl2ph2j": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5u7lbl2ph2j",
+    "cid": "bafyreidxreguxsszib3o6olng4wgew73atmbptsbkg64xjbhgyiyipkoh4",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "沖縄のダム活2基目！",
+    "createdAt": "2026-12-30T03:20:10.919566Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-30T03:20:11.716Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5u7kldspp2l": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5u7kldspp2l",
+    "cid": "bafyreicv47iukf43wp5ehhgfpnu4vnvmvahj3zs5x42uogmlknybtebb6a",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "I'm at 金城ダム in 那覇市 沖縄県\nhttps://app.foursquare.com/share/checkin/6b34784332a1a17392ec0ed3?s=XxITL-uRAZlCoDyH2Tg_rX2t_Ko&lang=ja",
+    "createdAt": "2026-12-30T03:19:47.651807Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-30T03:19:48.415Z",
+    "embed": {
+      "external": {
+        "uri": "https://app.foursquare.com/share/checkin/6b34784332a1a17392ec0ed3?s=XxITL-uRAZlCoDyH2Tg_rX2t_Ko&lang=ja",
+        "title": "jiminy nseries's check in at 金城ダム",
+        "description": "https://app.foursquare.com/share/checkin/6b34784332a1a17392ec0ed3?s=XxITL-uRAZlCoDyH2Tg_rX2t_Ko&lang=ja"
       },
       "$type": "app.bsky.embed.external#view"
     },
