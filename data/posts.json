@@ -240264,5 +240264,27 @@
     "indexedAt": "2026-12-29T22:46:54.316Z",
     "embed": null,
     "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5twt76fvq2d": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5twt76fvq2d",
+    "cid": "bafyreifwt4jhllbnqq7fo4pkp3k322k2ko6waypbs5qrm3r5jmj5lrf2ja",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "I'm at 残波岬灯台 in 読谷村 沖縄県\nhttps://app.foursquare.com/share/checkin/6b3453a1c137810d58f02fec?s=nOIx9P18EPuCLE2ax9PmVfO4pIA&lang=ja",
+    "createdAt": "2026-12-30T00:43:33.097333Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-30T00:43:34.019Z",
+    "embed": {
+      "external": {
+        "uri": "https://app.foursquare.com/share/checkin/6b3453a1c137810d58f02fec?s=nOIx9P18EPuCLE2ax9PmVfO4pIA&lang=ja",
+        "title": "jiminy nseries's check in at 残波岬灯台",
+        "description": "https://app.foursquare.com/share/checkin/6b3453a1c137810d58f02fec?s=nOIx9P18EPuCLE2ax9PmVfO4pIA&lang=ja"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
   }
 }
