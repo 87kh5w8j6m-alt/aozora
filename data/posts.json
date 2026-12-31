@@ -240558,8 +240558,8 @@
     "text": "",
     "createdAt": "2026-12-30T09:26:06.318Z",
     "replyCount": 0,
-    "repostCount": 116,
-    "likeCount": 441,
+    "repostCount": 118,
+    "likeCount": 446,
     "indexedAt": "2026-12-30T09:26:14.217Z",
     "embed": {
       "images": [
@@ -240710,9 +240710,9 @@
     "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
     "text": "",
     "createdAt": "2026-12-30T21:40:43.871Z",
-    "replyCount": 3,
-    "repostCount": 112,
-    "likeCount": 360,
+    "replyCount": 4,
+    "repostCount": 123,
+    "likeCount": 401,
     "indexedAt": "2026-12-30T21:40:49.120Z",
     "embed": {
       "images": [
@@ -240874,6 +240874,67 @@
         "uri": "https://app.foursquare.com/share/checkin/6b359bd20df7d90f7e380e94?s=dL9IcYG01CyYimo1clFfjPVy_xw&lang=ja",
         "title": "jiminy nseries's check in at 那覇空港",
         "description": "https://app.foursquare.com/share/checkin/6b359bd20df7d90f7e380e94?s=dL9IcYG01CyYimo1clFfjPVy_xw&lang=ja"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wj7zoqp22s": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wj7zoqp22s",
+    "cid": "bafyreihjx6h3xbmbsyeik7y7k24dxmw5dbeormi5m3hha6renjpss3g2am",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "11年前にContinuum for Phoneを使っていたのを思うとiPhone Duo +Magic Keyboardは感慨深いよ……。 jiminynseries.hatenablog.com/entry/431041...",
+    "createdAt": "2026-12-31T01:18:11.168Z",
+    "replyCount": 0,
+    "repostCount": 1,
+    "likeCount": 1,
+    "indexedAt": "2026-12-31T01:18:14.216Z",
+    "embed": {
+      "external": {
+        "uri": "https://jiminynseries.hatenablog.com/entry/431041920.html",
+        "title": "外出先でもContinuum for Phoneを使いたい！ - Jiminy Nseries",
+        "description": "外では950XLを使って、家では950XLをモニターにつないでデスクトップPC感覚で使えるWindows 10 Mobileの目玉機能。せっかくなら出先でもContinuum for Phoneを使いたい！ --というわけで、早速チャレンジ。 結果から言うと一応成功。この組み合わせで外出先どこでもContinuum for Phoneを実現出来ます。 このために購入したGeChicのモバイルモニタ...",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreiccvyxucherate3qv6ctkl6ynprdcqjjbercgn6dq3pdqbygr6dce"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wixnuavl2n": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wixnuavl2n",
+    "cid": "bafyreiglkyrsuronomqh5o27as4opunodv534uvkrkkgri6t2h5vgmxtnu",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "iPhone DuoのおかげでAIなんかより自分のやりたいことが捗る。代わりにやってもらうことじゃなくて私がやりたいことを助けてくれてる！",
+    "createdAt": "2026-12-31T01:13:29.540577Z",
+    "replyCount": 0,
+    "repostCount": 2,
+    "likeCount": 0,
+    "indexedAt": "2026-12-31T01:13:30.417Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wimlfj2s2b": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wimlfj2s2b",
+    "cid": "bafyreibw5ytdxq2u32lvinyicmkfxw5armyybc7moz2sy2welk5ev2oocq",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "はてなブログに投稿しました\n沖縄旅行に行ってきました - Jiminy Nseries jiminynseries.hatenablog.com/entry/2026/1...\n#はてなブログ",
+    "createdAt": "2026-12-31T01:07:18.655Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-31T01:07:23.018Z",
+    "embed": {
+      "external": {
+        "uri": "https://jiminynseries.hatenablog.com/entry/2026/12/31/100642",
+        "title": "沖縄旅行に行ってきました - Jiminy Nseries",
+        "description": "年末休暇を利用して12月28日から31日の3泊4日で沖縄旅行に行ってきました。沖縄は訪問は初めてです。 初日は午前中の飛行機でお昼すぎにホテルに到着。レストランでランチビュッフェをいただいてから首里城を見学。復元が完了したばかりの正殿を内部まで見ることができました。事前にNHKのプロジェクトXの首里城復元の回を見ていたので、テレビで見たものを実際にも見ることができたのは実際の体験とつながって理解が...",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreif4fy4dk55ijh57fb6j45pe2bupnz56mk5i3fafrn3s5ljxnnyusi"
       },
       "$type": "app.bsky.embed.external#view"
     },
