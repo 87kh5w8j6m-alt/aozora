@@ -238012,7 +238012,7 @@
     "createdAt": "2026-12-18T21:48:51.285Z",
     "replyCount": 0,
     "repostCount": 116,
-    "likeCount": 460,
+    "likeCount": 461,
     "indexedAt": "2026-12-18T21:48:57.158Z",
     "embed": {
       "images": [
@@ -238394,7 +238394,7 @@
     "createdAt": "2026-12-20T21:39:05.556Z",
     "replyCount": 0,
     "repostCount": 122,
-    "likeCount": 615,
+    "likeCount": 616,
     "indexedAt": "2026-12-20T21:39:10.259Z",
     "embed": {
       "images": [
@@ -238422,7 +238422,7 @@
     "createdAt": "2026-12-20T10:16:38.640Z",
     "replyCount": 2,
     "repostCount": 125,
-    "likeCount": 512,
+    "likeCount": 513,
     "indexedAt": "2026-12-20T10:17:01.358Z",
     "embed": {
       "images": [
@@ -238840,7 +238840,7 @@
     "createdAt": "2026-12-21T21:36:19.117Z",
     "replyCount": 0,
     "repostCount": 153,
-    "likeCount": 585,
+    "likeCount": 586,
     "indexedAt": "2026-12-21T21:36:26.665Z",
     "embed": {
       "images": [
@@ -238891,7 +238891,7 @@
     "createdAt": "2026-12-22T21:43:55.774Z",
     "replyCount": 1,
     "repostCount": 109,
-    "likeCount": 465,
+    "likeCount": 466,
     "indexedAt": "2026-12-22T21:44:01.655Z",
     "embed": {
       "images": [
@@ -239068,7 +239068,7 @@
     "createdAt": "2026-12-23T21:57:25.659Z",
     "replyCount": 2,
     "repostCount": 227,
-    "likeCount": 746,
+    "likeCount": 747,
     "indexedAt": "2026-12-23T21:57:34.218Z",
     "embed": {
       "images": [
@@ -239328,7 +239328,7 @@
     "createdAt": "2026-12-25T10:53:56.755Z",
     "replyCount": 1,
     "repostCount": 126,
-    "likeCount": 450,
+    "likeCount": 451,
     "indexedAt": "2026-12-25T10:54:07.717Z",
     "embed": {
       "images": [
@@ -239494,7 +239494,7 @@
     "createdAt": "2026-12-26T11:01:24.704Z",
     "replyCount": 0,
     "repostCount": 115,
-    "likeCount": 484,
+    "likeCount": 485,
     "indexedAt": "2026-12-26T11:01:36.514Z",
     "embed": {
       "images": [
@@ -239522,7 +239522,7 @@
     "createdAt": "2026-12-26T21:52:51.987Z",
     "replyCount": 0,
     "repostCount": 124,
-    "likeCount": 504,
+    "likeCount": 505,
     "indexedAt": "2026-12-26T21:53:06.723Z",
     "embed": {
       "images": [
@@ -239699,7 +239699,7 @@
     "createdAt": "2026-12-28T00:18:29.309Z",
     "replyCount": 0,
     "repostCount": 114,
-    "likeCount": 468,
+    "likeCount": 469,
     "indexedAt": "2026-12-28T00:18:47.717Z",
     "embed": {
       "images": [
@@ -240559,7 +240559,7 @@
     "createdAt": "2026-12-30T09:26:06.318Z",
     "replyCount": 1,
     "repostCount": 122,
-    "likeCount": 473,
+    "likeCount": 474,
     "indexedAt": "2026-12-30T09:26:14.217Z",
     "embed": {
       "images": [
@@ -240587,7 +240587,7 @@
     "createdAt": "2026-12-29T03:34:32.828Z",
     "replyCount": 0,
     "repostCount": 97,
-    "likeCount": 399,
+    "likeCount": 400,
     "indexedAt": "2026-12-29T03:34:55.314Z",
     "embed": {
       "images": [
@@ -240711,8 +240711,8 @@
     "text": "",
     "createdAt": "2026-12-30T21:40:43.871Z",
     "replyCount": 5,
-    "repostCount": 159,
-    "likeCount": 584,
+    "repostCount": 163,
+    "likeCount": 596,
     "indexedAt": "2026-12-30T21:40:49.120Z",
     "embed": {
       "images": [
@@ -241284,6 +241284,36 @@
     "repostCount": 0,
     "likeCount": 0,
     "indexedAt": "2026-12-31T14:42:10.019Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5xywl733q2q": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5xywl733q2q",
+    "cid": "bafyreifmzfoi7zjaqanvvfvcbnbbene6awc27lpbkusjb7ajqheqajdvtm",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "午前中は那覇にいたのに、夜には東京の氏神様に初詣に来てるの不思議な感じ。",
+    "createdAt": "2026-12-31T15:31:53.078274Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-31T15:31:53.722Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5xx5qxfhn2v": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5xx5qxfhn2v",
+    "cid": "bafyreifxqjzkzapwwh6oexcykqh33okokkv23ndpxnuqgayofeyrep55my",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "アウグーリ・ボナンノ！Auguri di Buon anno！つまり明けましておめでとう！！今年もよろしくお願いします。 ",
+    "createdAt": "2026-12-31T15:00:06.303375Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 2,
+    "indexedAt": "2026-12-31T15:00:07.118Z",
     "embed": null,
     "isRepost": false
   }
