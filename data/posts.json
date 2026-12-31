@@ -240559,7 +240559,7 @@
     "createdAt": "2026-12-30T09:26:06.318Z",
     "replyCount": 0,
     "repostCount": 118,
-    "likeCount": 446,
+    "likeCount": 449,
     "indexedAt": "2026-12-30T09:26:14.217Z",
     "embed": {
       "images": [
@@ -240587,7 +240587,7 @@
     "createdAt": "2026-12-29T03:34:32.828Z",
     "replyCount": 0,
     "repostCount": 95,
-    "likeCount": 397,
+    "likeCount": 398,
     "indexedAt": "2026-12-29T03:34:55.314Z",
     "embed": {
       "images": [
@@ -240710,9 +240710,9 @@
     "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
     "text": "",
     "createdAt": "2026-12-30T21:40:43.871Z",
-    "replyCount": 4,
-    "repostCount": 123,
-    "likeCount": 401,
+    "replyCount": 5,
+    "repostCount": 127,
+    "likeCount": 425,
     "indexedAt": "2026-12-30T21:40:49.120Z",
     "embed": {
       "images": [
@@ -240938,6 +240938,50 @@
       },
       "$type": "app.bsky.embed.external#view"
     },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wmtwq3wr2v": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wmtwq3wr2v",
+    "cid": "bafyreias5tvq6bv2ka352ir2qqrphwnmglxvkpaqoovp6botimamycq7zy",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "東京に帰るぞ",
+    "createdAt": "2026-12-31T02:22:59.684746Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-31T02:23:01.219Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreifhfssix4xg5c3ngv775vsxjaiz3vdbxxwohb3pvs2hea4gknwt2a",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreifhfssix4xg5c3ngv775vsxjaiz3vdbxxwohb3pvs2hea4gknwt2a",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 3000,
+            "width": 4000
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wm4wh5in2h": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wm4wh5in2h",
+    "cid": "bafyreiclmwwjfk6vkkgrrf36dvr33kznfhxc5y3neporimaqtjn7tpvcem",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "はいどう！ 3巻読了。もっと読みたい！",
+    "createdAt": "2026-12-31T02:10:07.706237Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-31T02:10:08.415Z",
+    "embed": null,
     "isRepost": false
   }
 }
