@@ -239068,7 +239068,7 @@
     "createdAt": "2026-12-23T21:57:25.659Z",
     "replyCount": 2,
     "repostCount": 227,
-    "likeCount": 747,
+    "likeCount": 748,
     "indexedAt": "2026-12-23T21:57:34.218Z",
     "embed": {
       "images": [
@@ -239494,7 +239494,7 @@
     "createdAt": "2026-12-26T11:01:24.704Z",
     "replyCount": 0,
     "repostCount": 115,
-    "likeCount": 485,
+    "likeCount": 486,
     "indexedAt": "2026-12-26T11:01:36.514Z",
     "embed": {
       "images": [
@@ -240711,8 +240711,8 @@
     "text": "",
     "createdAt": "2026-12-30T21:40:43.871Z",
     "replyCount": 5,
-    "repostCount": 183,
-    "likeCount": 658,
+    "repostCount": 184,
+    "likeCount": 663,
     "indexedAt": "2026-12-30T21:40:49.120Z",
     "embed": {
       "images": [
@@ -241315,6 +241315,73 @@
     "likeCount": 3,
     "indexedAt": "2026-12-31T15:00:07.118Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5yqhysocc2b": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5yqhysocc2b",
+    "cid": "bafyreifczkamglhpc3akqzwglzkbj6u6m4augy2o6uefzf5xjc3sndt7dq",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "はてなブログに投稿しました\nあけましておめでとうございます2027 - Jiminy Nseries jiminynseries.hatenablog.com/entry/2027/0...\n#はてなブログ",
+    "createdAt": "2026-12-31T22:33:14.358Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-31T22:33:16.720Z",
+    "embed": {
+      "external": {
+        "uri": "https://jiminynseries.hatenablog.com/entry/2027/01/01/073000",
+        "title": "あけましておめでとうございます2027 - Jiminy Nseries",
+        "description": "昨年はiPhone Duoでモバイル熱が高まったので今年はこれをもっと活用できるように使い込んでいきたい。Duoを開いてkindleが読みやすくなったのでもっと軽率に本を買って、読んでいきたいと思います。 今年もよろしくお願いします。 2027年 元旦",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreifhzkdjhpv3moeomilhzvhy4uijm2ao2ghpnnt7hb6zkimevz7sre"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5yqccmkec2n": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5yqccmkec2n",
+    "cid": "bafyreieml7ugpv7gukdndecuszwpxu6buconahfnrusggf76rich5uhejm",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "おはようございます",
+    "createdAt": "2026-12-31T22:30:02.813778Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-31T22:30:03.413Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5yqbw5jnp2q": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5yqbw5jnp2q",
+    "cid": "bafyreifkxv3kgppowkz4s2t52jadcott5tnvtz2ygwryv3uslxcxdf4weu",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "謹賀新年\n今年もよろしくお願いします！",
+    "createdAt": "2026-12-31T22:29:49.737709Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-31T22:29:50.720Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreicnhy7utm4j7wos4oao63se5pk7pfog5vlx3jijssg4uwtroua3aa",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreicnhy7utm4j7wos4oao63se5pk7pfog5vlx3jijssg4uwtroua3aa",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 1923,
+            "width": 1442
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
     "isRepost": false
   }
 }
