@@ -237577,7 +237577,7 @@
     "createdAt": "2026-12-17T22:04:37.055Z",
     "replyCount": 3,
     "repostCount": 1843,
-    "likeCount": 2066,
+    "likeCount": 2067,
     "indexedAt": "2026-12-17T22:04:37.558Z",
     "embed": {
       "record": {
@@ -240558,8 +240558,8 @@
     "text": "",
     "createdAt": "2026-12-30T09:26:06.318Z",
     "replyCount": 0,
-    "repostCount": 118,
-    "likeCount": 462,
+    "repostCount": 121,
+    "likeCount": 465,
     "indexedAt": "2026-12-30T09:26:14.217Z",
     "embed": {
       "images": [
@@ -240586,8 +240586,8 @@
     "text": "",
     "createdAt": "2026-12-29T03:34:32.828Z",
     "replyCount": 0,
-    "repostCount": 95,
-    "likeCount": 398,
+    "repostCount": 96,
+    "likeCount": 399,
     "indexedAt": "2026-12-29T03:34:55.314Z",
     "embed": {
       "images": [
@@ -240711,8 +240711,8 @@
     "text": "",
     "createdAt": "2026-12-30T21:40:43.871Z",
     "replyCount": 5,
-    "repostCount": 147,
-    "likeCount": 524,
+    "repostCount": 148,
+    "likeCount": 532,
     "indexedAt": "2026-12-30T21:40:49.120Z",
     "embed": {
       "images": [
@@ -241150,6 +241150,80 @@
         "description": "https://app.foursquare.com/share/checkin/6b35e23b9ef16b60064d9621?s=fiUWziiAcY22A4mhLval4uLV8Yk&lang=ja"
       },
       "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5x7xsobuu2t": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5x7xsobuu2t",
+    "cid": "bafyreid5tft2n3swrbuv2yajvssrhbdoegnlywbp3uweewpa5prc3d4b3u",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "佐倉綾音 論理×ロンリー 第92回聴取終了",
+    "createdAt": "2026-12-31T08:05:10.932226Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-31T08:05:11.515Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5x7wvurfr2v": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5x7wvurfr2v",
+    "cid": "bafyreieyrw4b5pr3kjkfr5r3gzqnu3vqmzrpoexjp7bu7zrfqaaxfns2pq",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "復元された首里城正殿と美ら海水族館のイルカショー、残波岬灯台に登ったり倉敷ダムを巡る沖縄旅行から無事帰宅！良いお年を！",
+    "createdAt": "2026-12-31T08:04:40.750423Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2026-12-31T08:04:41.820Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreihnidtr4hkj5sls3guncwevccgggewu6n5nsrri6wsdlxozkiovpu",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreihnidtr4hkj5sls3guncwevccgggewu6n5nsrri6wsdlxozkiovpu",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 3000,
+            "width": 4000
+          }
+        },
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreidmpzafq4harl6jxqybeq4v7qtq3q75fz4w4wdzralgy2z7vgwbcy",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreidmpzafq4harl6jxqybeq4v7qtq3q75fz4w4wdzralgy2z7vgwbcy",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 3000,
+            "width": 4000
+          }
+        },
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibkesycfwjp5buuo23ifhicube33wnxgxodprguagzbsm6j7iqaze",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibkesycfwjp5buuo23ifhicube33wnxgxodprguagzbsm6j7iqaze",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 2195,
+            "width": 1646
+          }
+        },
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreieol2zpd7eidluavd6rba3xt7eazvpkk5xgpjdhmv4fjk6y5skhda",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreieol2zpd7eidluavd6rba3xt7eazvpkk5xgpjdhmv4fjk6y5skhda",
+          "alt": "",
+          "aspectRatio": {
+            "$type": "app.bsky.embed.defs#aspectRatio",
+            "height": 4000,
+            "width": 3000
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
     },
     "isRepost": false
   }
