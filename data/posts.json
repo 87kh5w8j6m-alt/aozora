@@ -240558,8 +240558,8 @@
     "text": "",
     "createdAt": "2026-12-30T09:26:06.318Z",
     "replyCount": 0,
-    "repostCount": 110,
-    "likeCount": 431,
+    "repostCount": 116,
+    "likeCount": 441,
     "indexedAt": "2026-12-30T09:26:14.217Z",
     "embed": {
       "images": [
@@ -240587,7 +240587,7 @@
     "createdAt": "2026-12-29T03:34:32.828Z",
     "replyCount": 0,
     "repostCount": 95,
-    "likeCount": 396,
+    "likeCount": 397,
     "indexedAt": "2026-12-29T03:34:55.314Z",
     "embed": {
       "images": [
@@ -240711,8 +240711,8 @@
     "text": "",
     "createdAt": "2026-12-30T21:40:43.871Z",
     "replyCount": 3,
-    "repostCount": 97,
-    "likeCount": 295,
+    "repostCount": 112,
+    "likeCount": 360,
     "indexedAt": "2026-12-30T21:40:49.120Z",
     "embed": {
       "images": [
@@ -240795,6 +240795,88 @@
     "likeCount": 0,
     "indexedAt": "2026-12-30T23:26:34.414Z",
     "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wg3wb53c2p": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wg3wb53c2p",
+    "cid": "bafyreiebq775fvkx3tzihoppdsvvpqdjcdt2ifqxiyygqyuifpm5il6lmm",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "はてなブログに投稿しました\nBlogで振り返る2026年 - Jiminy Nseries jiminynseries.hatenablog.com/entry/2026/1...\n#はてなブログ",
+    "createdAt": "2026-12-31T00:22:12.137Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-31T00:22:14.016Z",
+    "embed": {
+      "external": {
+        "uri": "https://jiminynseries.hatenablog.com/entry/2026/12/31/083000",
+        "title": "Blogで振り返る2026年 - Jiminy Nseries",
+        "description": "年末恒例の振り返り記事です。 上半期はあまり記事更新がありませんでしたが、下半期は例年並みには更新出来たと思います。 8月にTGR Haas F1 Team 2026のTCPを見に行っています。イベントのデモ走行以外でF1マシンが走行するのを見たのは初めてでした。 jiminynseries.hatenablog.com 10月は富山・金沢旅行に行っています。行き帰りは北陸新幹線のグランクラスで移...",
+        "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreicxwcoldmkitwn65dfurtokvruuy7izavd5qus22wafrzhonfamaa"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wf75upll2d": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wf75upll2d",
+    "cid": "bafyreiao73jvng6zgnsifxz4tf725mjtgqqoolwdnz2vc4kx2fkcnnasci",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "想定より早く空港に着いたのでラウンジでまったりする時間とれた",
+    "createdAt": "2026-12-31T00:06:06.254718Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-31T00:06:07.114Z",
+    "embed": null,
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wf62ibcu2v": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wf62ibcu2v",
+    "cid": "bafyreidmumw4ga2lqf73aowmekxdcrxeeknl3w6pinuprhvbozb3iscdnu",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "I'm at LOUNGE HANA in 那覇市 沖縄県\nhttps://app.foursquare.com/share/checkin/6b359c31b80dc102ce943fc6?s=j1B0CDriCP1fDRj5OoEmMdi2uoQ&lang=ja",
+    "createdAt": "2026-12-31T00:05:29.178931Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-31T00:05:30.015Z",
+    "embed": {
+      "external": {
+        "uri": "https://app.foursquare.com/share/checkin/6b359c31b80dc102ce943fc6?s=j1B0CDriCP1fDRj5OoEmMdi2uoQ&lang=ja",
+        "title": "jiminy nseries's check in at LOUNGE HANA",
+        "description": "https://app.foursquare.com/share/checkin/6b359c31b80dc102ce943fc6?s=j1B0CDriCP1fDRj5OoEmMdi2uoQ&lang=ja"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wf35cceo2q": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5wf35cceo2q",
+    "cid": "bafyreiaqxuvl4pllytsfnhsocnet6sir7wh4sjv373fxegbtj2u72ijqcq",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "I'm at 那覇空港 in OKA)（那覇市 沖縄県\nhttps://app.foursquare.com/share/checkin/6b359bd20df7d90f7e380e94?s=dL9IcYG01CyYimo1clFfjPVy_xw&lang=ja",
+    "createdAt": "2026-12-31T00:03:51.496214Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-31T00:03:52.319Z",
+    "embed": {
+      "external": {
+        "uri": "https://app.foursquare.com/share/checkin/6b359bd20df7d90f7e380e94?s=dL9IcYG01CyYimo1clFfjPVy_xw&lang=ja",
+        "title": "jiminy nseries's check in at 那覇空港",
+        "description": "https://app.foursquare.com/share/checkin/6b359bd20df7d90f7e380e94?s=dL9IcYG01CyYimo1clFfjPVy_xw&lang=ja"
+      },
+      "$type": "app.bsky.embed.external#view"
+    },
     "isRepost": false
   }
 }
