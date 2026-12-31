@@ -240559,7 +240559,7 @@
     "createdAt": "2026-12-30T09:26:06.318Z",
     "replyCount": 0,
     "repostCount": 121,
-    "likeCount": 465,
+    "likeCount": 468,
     "indexedAt": "2026-12-30T09:26:14.217Z",
     "embed": {
       "images": [
@@ -240586,7 +240586,7 @@
     "text": "",
     "createdAt": "2026-12-29T03:34:32.828Z",
     "replyCount": 0,
-    "repostCount": 96,
+    "repostCount": 97,
     "likeCount": 399,
     "indexedAt": "2026-12-29T03:34:55.314Z",
     "embed": {
@@ -240711,8 +240711,8 @@
     "text": "",
     "createdAt": "2026-12-30T21:40:43.871Z",
     "replyCount": 5,
-    "repostCount": 148,
-    "likeCount": 532,
+    "repostCount": 150,
+    "likeCount": 546,
     "indexedAt": "2026-12-30T21:40:49.120Z",
     "embed": {
       "images": [
@@ -241178,7 +241178,7 @@
     "createdAt": "2026-12-31T08:04:40.750423Z",
     "replyCount": 0,
     "repostCount": 0,
-    "likeCount": 1,
+    "likeCount": 3,
     "indexedAt": "2026-12-31T08:04:41.820Z",
     "embed": {
       "images": [
@@ -241225,6 +241225,21 @@
       ],
       "$type": "app.bsky.embed.images#view"
     },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5xdalytoa2t": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5xdalytoa2t",
+    "cid": "bafyreicmewsoxdbhtgbp77nrounnoff5uenead63arn2bdyerub6nyfkli",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "iOS27で共有アルバムの仕様変わったんか。むしろ遅かったくらいだが",
+    "createdAt": "2026-12-31T09:03:47.129482Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2026-12-31T09:03:47.815Z",
+    "embed": null,
     "isRepost": false
   }
 }
