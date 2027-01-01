@@ -241502,8 +241502,8 @@
     "text": "",
     "createdAt": "2027-01-01T04:35:54.611Z",
     "replyCount": 3,
-    "repostCount": 141,
-    "likeCount": 401,
+    "repostCount": 145,
+    "likeCount": 417,
     "indexedAt": "2027-01-01T04:36:06.215Z",
     "embed": {
       "images": [
@@ -241520,5 +241520,20 @@
       "$type": "app.bsky.embed.images#view"
     },
     "isRepost": true
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n626yd3jlg2t": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n626yd3jlg2t",
+    "cid": "bafyreibl36rexf64gase65odfedhymsw6kghdlmh32krvy4vx2k4xl37im",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "めちゃうますき焼きを食べた",
+    "createdAt": "2027-01-01T12:25:33.556834Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 1,
+    "indexedAt": "2027-01-01T12:25:34.215Z",
+    "embed": null,
+    "isRepost": false
   }
 }
