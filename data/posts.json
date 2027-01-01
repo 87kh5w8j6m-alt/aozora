@@ -240711,8 +240711,8 @@
     "text": "",
     "createdAt": "2026-12-30T21:40:43.871Z",
     "replyCount": 5,
-    "repostCount": 186,
-    "likeCount": 665,
+    "repostCount": 187,
+    "likeCount": 670,
     "indexedAt": "2026-12-30T21:40:49.120Z",
     "embed": {
       "images": [
@@ -241382,6 +241382,21 @@
       ],
       "$type": "app.bsky.embed.images#view"
     },
+    "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5z2phvhyf2c": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5z2phvhyf2c",
+    "cid": "bafyreie46j5nrnoqqpliju57g72oevpp65wvjyu34cupdvfyvodrgvnspm",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "元旦からせっせと掃除するロボット掃除機",
+    "createdAt": "2027-01-01T01:36:21.846629Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "indexedAt": "2027-01-01T01:36:22.619Z",
+    "embed": null,
     "isRepost": false
   }
 }
