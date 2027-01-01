@@ -241441,5 +241441,33 @@
       "$type": "app.bsky.embed.images#view"
     },
     "isRepost": false
+  },
+  "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5zfpw2bgk26": {
+    "uri": "at://did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/app.bsky.feed.post/3n5zfpw2bgk26",
+    "cid": "bafyreiaibpbitcgyxxny77vpbeeyc7fodtrukeis4nirai72ts26vlyf4y",
+    "author": "jiminynseries.bsky.social",
+    "authorName": "じみニー",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreibezpqayvrdh5bzny37n7jaubujsuuu6igerpqovrakqnvga76pme",
+    "text": "本年のBluesky……。",
+    "createdAt": "2027-01-01T04:53:28.474Z",
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 4,
+    "indexedAt": "2027-01-01T04:53:33.816Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreihy6krbm6ves7smgqkpc62pe32p5heqxrqthv753nbaugssc54zt4",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:zmxcnz6t2ktcy3g7x5y4ozvc/bafkreihy6krbm6ves7smgqkpc62pe32p5heqxrqthv753nbaugssc54zt4",
+          "alt": "",
+          "aspectRatio": {
+            "height": 3000,
+            "width": 4000
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": false
   }
 }
