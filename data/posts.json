@@ -241492,5 +241492,33 @@
       "$type": "app.bsky.embed.external#view"
     },
     "isRepost": false
+  },
+  "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n5zeqiyycc2k": {
+    "uri": "at://did:plc:z2sj6a2kzzpoagqzezypodos/app.bsky.feed.post/3n5zeqiyycc2k",
+    "cid": "bafyreihjpwftfke3d2xaqsn56k7qvqx7cjn2mfx3nmyaxkyzsfhosogn3i",
+    "author": "jyagi.bsky.social",
+    "authorName": "じゃぎ",
+    "authorAvatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreiaeg6bjnklpye7qwhtgir2mjc7nonrxy4wrcknxemvafqf7sjebqi",
+    "text": "",
+    "createdAt": "2027-01-01T04:35:54.611Z",
+    "replyCount": 3,
+    "repostCount": 137,
+    "likeCount": 383,
+    "indexedAt": "2027-01-01T04:36:06.215Z",
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreihep56dvdxmii4u5aimje7xrond7c57zjnhr5y3xxlj6ysda3hizu",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:z2sj6a2kzzpoagqzezypodos/bafkreihep56dvdxmii4u5aimje7xrond7c57zjnhr5y3xxlj6ysda3hizu",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1391,
+            "width": 861
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "isRepost": true
   }
 }
